@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_status_badge_green.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_status_badge_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\color_switch_orange.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\color\\switch_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_action_countdown.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_action_countdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\layout_item_ad_rule.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\layout\\item_ad_rule.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_scene_instant.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_scene_instant.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\layout_item_app_tab.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\layout\\item_app_tab.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_scene_card_orange.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_scene_card_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_primary_button.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_primary_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_action_instant.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_action_instant.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_fab.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_fab.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_outline_button.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_outline_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_scene_icon_orange.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_scene_icon_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_action_countdown.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_action_countdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_scene_notice.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_scene_notice.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_scene_card_purple.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_scene_card_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_warning.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_warning.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_action_instant.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_action_instant.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_warning_hint.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_warning_hint.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_scene_countdown.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_scene_countdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\layout_dialog_add_app.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\layout\\dialog_add_app.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_status_badge_red.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_status_badge_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_tab_normal.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_tab_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_tab_selected.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_tab_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_copy_logs.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_copy_logs.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\color_switch_purple.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\color\\switch_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\xml_accessibility_service_config.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\xml\\accessibility_service_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "com.example.dramaassist.app-debug-24:/layout_activity_main.xml.flat",
+        "source": "com.example.dramaassist.app-main-26:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_scene_icon_purple.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_scene_icon_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-debug-24:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\lzp\\.gradle\\daemon\\9.6.0\\com.example.dramaassist.app-main-26:\\drawable\\bg_card.xml"
+    }
+]

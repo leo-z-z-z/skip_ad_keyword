@@ -1,0 +1,26 @@
+    <long name="rules_com.phoenix.read_1_firstDelay" value="4500" />
+    <boolean name="scene_com.phoenix.read_instant_retry" value="true" />
+    <string name="scene_com.phoenix.read_countdown_keyword">s后可继续/秒后可继续</string>
+    <boolean name="scene_com.phoenix.read_countdown_initialized" value="true" />
+    <string name="target_packages">com.phoenix.read</string>
+    <boolean name="rules_com.phoenix.read_initialized" value="true" />
+    <string name="rules_com.phoenix.read_0_keyword">上滑继续观看短剧</string>
+    <string name="managed_packages">com.phoenix.read,com.ss.android.ugc.aweme</string>
+    <boolean name="rules_com.phoenix.read_1_enabled" value="true" />
+    <boolean name="scene_com.phoenix.read_instant_enabled" value="false" />
+    <boolean name="scene_com.phoenix.read_countdown_retry" value="true" />
+    <string name="scene_com.phoenix.read_instant_keyword">上滑继续观看短剧/上滑继续观看/上滑继续看短剧/上滑继续</string>
+    <string name="rules_com.phoenix.read_1_keyword">s后可继续</string>
+    <boolean name="scene_com.phoenix.read_instant_initialized" value="true" />
+    <boolean name="rules_com.phoenix.read_0_enabled" value="false" />
+    <long name="rules_com.phoenix.read_0_firstDelay" value="0" />
+    <int name="rules_com.phoenix.read_1_actionType" value="1" />
+    <boolean name="scene_com.phoenix.read_countdown_enabled" value="false" />
+    <float name="scene_com.phoenix.read_countdown_wait" value="1.0" />
+    <int name="rules_com.phoenix.read_0_actionType" value="1" />
+    <float name="scene_com.phoenix.read_instant_wait" value="4.5" />
+    <float name="scene_com.phoenix.read_countdown_retry_delay" value="1.5" />
+    <float name="scene_com.phoenix.read_instant_retry_delay" value="1.5" />
+    <int name="rules_com.phoenix.read_count" value="2" />
+    <long name="rules_com.phoenix.read_1_secondDelay" value="5500" />
+    <long name="rules_com.phoenix.read_0_secondDelay" value="0" />

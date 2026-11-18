@@ -1,0 +1,116 @@
+--------- beginning of main
+11-18 21:33:16.128 I/MMKV    (28709): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [app_learning_switch] has flag [0]
+11-18 21:33:16.128 I/MMKV    (28709): <MemoryFile.cpp:98::open> open fd[0x82], /data/user_de/0/com.vivo.aiengine/files/mmkv/app_learning_switch
+11-18 21:33:16.128 I/MMKV    (28709): <MemoryFile.cpp:203::mmap> mmap to address [0x729620f000], oldPtr [0x0], [/data/user_de/0/com.vivo.aiengine/files/mmkv/app_learning_switch]
+11-18 21:33:16.128 I/MMKV    (28709): <MMKV_IO.cpp:84::loadFromFile> loading [app_learning_switch] with 925 actual size, file size 4096, InterProcess 1, meta info version:4
+11-18 21:33:16.128 I/MMKV    (28709): <MMKV_IO.cpp:89::loadFromFile> loading [app_learning_switch] with crc 89965924 sequence 4 version 4
+11-18 21:33:16.132 D/EventBus(17377): No subscribers registered for event class com.vivo.vtouch.events.ActivityChangeEvent
+11-18 21:33:16.132 D/EventBus(17377): No subscribers registered for event class qj.h
+11-18 21:33:16.133 I/MMKV    (28709): <MMKV_IO.cpp:133::loadFromFile> loaded [app_learning_switch] with 37 key-values
+--------- beginning of system
+11-18 21:33:16.299 V/ActivityThread(20303): updateVmProcessStateForGc sceneId =2 state=197376
+11-18 21:33:16.299 I/ple.dramaassist(20303): Open vivo delay for GC JIT .
+11-18 21:33:16.330 W/binder:20303_5(20303): type=1400 audit(0.0:36062501): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c31,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.example.dramaassist
+11-18 21:33:16.406 V/ActivityThread(20303): updateVmProcessStateForGc sceneId =2 state=196608
+11-18 21:33:16.406 I/ple.dramaassist(20303): Close vivo delay for GC JIT .
+11-18 21:33:16.448 I/ple.dramaassist(20303): AssetManager2(0xb400007040486e38) locale list changing from [] to [zh-CN]
+11-18 21:33:16.449 I/DramaAssist(20303): [21:33:16.448] ════ 前台：系统桌面（未管理 · 静默） ════
+11-18 21:33:17.190 W/binder:20303_5(20303): type=1400 audit(0.0:36062616): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c31,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.example.dramaassist
+11-18 21:33:17.289 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:33:17.289 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:33:17.289 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:33:17.289 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@7a05451 ipAddress = /224.0.0.251
+11-18 21:33:17.289 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:33:17.291 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:33:17.291 W/AOSP-MdnsDiscoveryManag(  923): Error while decoding multicast packet (6063): 1 [CONTEXT service_id=168 ]
+11-18 21:33:17.292 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@9ac4b6 ipAddress = /ff02::fb
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): Failed to send a multicast mDNS packet. [CONTEXT service_id=168 ]
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): java.io.IOException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:721)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:688)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.PlainDatagramSocketImpl.send(PlainDatagramSocketImpl.java:126)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.DatagramSocket.send(DatagramSocket.java:769)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at ifgb.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):101)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): Caused by: android.system.ErrnoException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendtoBytes(Native Method)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendto(Linux.java:274)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.BlockGuardOs.sendto(BlockGuardOs.java:398)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:686)
+11-18 21:33:17.294 E/AOSP-MdnsDiscoveryManag(  923): 	... 4 more
+11-18 21:33:17.996 I/Finsky:background(23236): [128] muu.run(45): Stats for Executor: bgExecutor rko@155d22f[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 342]
+11-18 21:33:17.997 I/Finsky:background(23236): [128] muu.run(45): Stats for Executor: LightweightExecutor rko@6ef003c[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 127]
+11-18 21:33:18.618 I/DramaAssist(20303): [21:33:18.618] 已更新监听范围：全部应用（监测 2 个受管 App）
+11-18 21:33:18.621 I/DramaAssist(20303): [21:33:18.621] 已更新监听范围：全部应用（监测 2 个受管 App）
+11-18 21:33:18.621 D/VRI[MainActivity,type=1](20303): visibilityChanged oldVisibility=true newVisibility=false
+11-18 21:33:18.630 I/HWUI    (20303): [destroy] CanvasContext will be destroyed.
+11-18 21:33:18.634 D/ViewRootImpl(20303): AppSizeAfterRelayout, size: Point(1260, 2800), rotation: ROTATION_0
+11-18 21:33:18.636 D/BLASTBufferQueue(20303): [VRI[MainActivity,type=1]#0](f:0,a:2) destructor()
+11-18 21:33:18.636 D/BufferQueueConsumer(20303): [VRI[MainActivity,type=1]#0(BLAST Consumer)0](id:4f4f00000000,api:0,p:-1,c:20303) disconnect
+11-18 21:33:18.638 I/HWUI    (20303): [setStopped] CanvasContext will be destroyed.
+11-18 21:33:18.689 I/Choreographer(28048): Skipped 792 frames!  The application may be doing too much work on its main thread.
+11-18 21:33:18.700 D/EventBus(17377): No subscribers registered for event class com.vivo.vtouch.events.ActivityChangeEvent
+11-18 21:33:18.700 D/EventBus(17377): No subscribers registered for event class qj.h
+11-18 21:33:18.702 W/Choreographer(28048): Frame time is 0.196611 ms in the future!  Check that graphics HAL is generating vsync timestamps using the correct timebase.
+11-18 21:33:18.724 D/ViewRootImpl(28048): Skipping stats log for color mode
+11-18 21:33:18.726 I/watson_assist(28048): get optFlag:1
+11-18 21:33:18.732 D/TaskScheduler(28048): clear task tid=20865 affinity
+11-18 21:33:18.732 D/TaskScheduler(28048): clear_task_cpu_affinity:20865
+11-18 21:33:18.732 I/watson_assist(28048): setCareThreadList:[]
+11-18 21:33:18.732 I/watson_assist(28048): get optFlag:1
+11-18 21:33:18.732 I/watson_assist(28048): get thread id from care list
+11-18 21:33:18.780 D/AudioManager(28048): isWiredHeadsetOn()false
+11-18 21:33:18.780 I/AudioManager(28048): In isBluetoothScoOn(), calling application: com.ss.android.ugc.aweme
+11-18 21:33:18.780 D/AudioManager(28048): isBluetoothScoOn()=false calling application: com.ss.android.ugc.aweme
+11-18 21:33:18.780 D/AudioManager(28048): isBluetoothA2dpOn()false
+11-18 21:33:18.786 D/TaskScheduler(28048): clear task tid=20878 affinity
+11-18 21:33:18.786 D/TaskScheduler(28048): clear_task_cpu_affinity:20878
+11-18 21:33:18.801 D/ViewRootImpl(28048): AppSizeAfterRelayout, size: Point(1260, 2800), rotation: ROTATION_0
+11-18 21:33:18.801 D/BufferQueueConsumer(28048): [](id:6d900000020b,api:0,p:-1,c:28048) connect: controlledByApp=false
+11-18 21:33:18.801 D/BLASTBufferQueue(28048): [VRI[PlayletVideoPlayActivity,type=1]#452](f:0,a:0) constructor()
+11-18 21:33:18.801 D/BLASTBufferQueue(28048): [VRI[PlayletVideoPlayActivity,type=1]#452](f:0,a:0) update width=1260 height=2800 format=-3 mTransformHint=0
+11-18 21:33:18.803 D/BufferQueueConsumer(28048): [](id:6d900000020c,api:0,p:-1,c:28048) connect: controlledByApp=false
+11-18 21:33:18.803 D/BLASTBufferQueue(28048): [a7e690a SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#453](f:0,a:0) constructor()
+11-18 21:33:18.803 D/BLASTBufferQueue(28048): [a7e690a SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#453](f:0,a:0) update width=1436 height=2502 format=4 mTransformHint=0
+11-18 21:33:18.807 D/BufferQueueConsumer(28048): [](id:6d900000020d,api:0,p:-1,c:28048) connect: controlledByApp=false
+11-18 21:33:18.807 D/BLASTBufferQueue(28048): [a49abbf SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#454](f:0,a:0) constructor()
+11-18 21:33:18.807 D/BLASTBufferQueue(28048): [a49abbf SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#454](f:0,a:0) update width=1436 height=2502 format=4 mTransformHint=0
+11-18 21:33:18.810 D/BufferQueueConsumer(28048): [](id:6d900000020e,api:0,p:-1,c:28048) connect: controlledByApp=false
+11-18 21:33:18.810 D/BLASTBufferQueue(28048): [82af665 SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#455](f:0,a:0) constructor()
+11-18 21:33:18.810 D/BLASTBufferQueue(28048): [82af665 SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#455](f:0,a:0) update width=1407 height=2502 format=4 mTransformHint=0
+11-18 21:33:18.812 D/AudioManager(28048): getDevices, flags = 3
+11-18 21:33:18.812 I/AudioManager(28048): In isBluetoothScoOn(), calling application: com.ss.android.ugc.aweme
+11-18 21:33:18.813 D/BluetoothAdapter(28048): 117259419: getState(). Returning OFF
+11-18 21:33:18.817 V/PlayerBase(28048): baseStart() piid=69231 deviceId=[]
+11-18 21:33:18.821 I/AudioTrack(28048): start(8562): 0x7032cf9440 , prior state:STATE_PAUSED,sessionId:61793, calling package is:com.ss.android.ugc.aweme
+11-18 21:33:18.823 D/AudioManager(28048): isBluetoothScoOn()=false calling application: com.ss.android.ugc.aweme
+11-18 21:33:18.824 D/AudioManager(28048): isBluetoothA2dpOn()false
+11-18 21:33:18.827 D/BluetoothAdapter(28048): 117259419: getState(). Returning OFF
+11-18 21:33:18.834 I/POWER_SAVE(28048): get new power mode level:0, now level:0,start:false, end:false,reason:
+11-18 21:33:18.874 V/ActivityThread(20303): updateVmProcessStateForGc sceneId =1001 state=-2080374784
+11-18 21:33:18.874 I/ple.dramaassist(20303): vart_impl, update 67108864, state=75497472
+11-18 21:33:18.893 I/droid.ugc.aweme(28048): AssetManager2(0x70409df0d8) locale list changing from [] to [zh-CN]
+11-18 21:33:18.904 V/ActivityThread(28048): updateVmProcessStateForGc sceneId =1000 state=-2038431744
+11-18 21:33:18.904 I/droid.ugc.aweme(28048): vart_impl, update 109051904, state=125829120
+11-18 21:33:18.913 D/BatteryStatsService( 1794): noteVideoSurfaceChanged  noteWhich: 49,arg1: 1407, arg2: 2502, arg3: 28048, arg4: 72178059280679251, name: com.ss.android.ugc.aweme
+11-18 21:33:18.922 D/BatteryStatsService( 1794): noteVideoSurfaceChanged  noteWhich: 49,arg1: 1436, arg2: 2502, arg3: 28048, arg4: 72178059280675700, name: com.ss.android.ugc.aweme
+11-18 21:33:19.014 D/DramaAssist(20303): 收到目标应用窗口事件，累计 1 次
+11-18 21:33:19.018 D/BLASTBufferQueue(28048): [VRI[PlayletVideoPlayActivity,type=1]#452](f:0,a:1) acquireNextBufferLocked size=1260x2800 mFrameNumber=1 applyTransaction=true mTimestamp=508892500907485(auto) mPendingTransactions.size=0 graphicBufferId=120465242722988 transform=0
+11-18 21:33:19.021 D/BLASTBufferQueue(28048): [a7e690a SurfaceView[com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.playlet.videodetail.PlayletVideoPlayActivity]#453](f:0,a:1) acquireNextBufferLocked size=1436x2502 mFrameNumber=1 applyTransaction=true mTimestamp=508892504339177(auto) mPendingTransactions.size=0 graphicBufferId=120465242722989 transform=0
+11-18 21:33:19.047 I/POWER_SAVE(28048): get new power mode level:0, now level:0,start:false, end:false,reason:
+11-18 21:33:19.056 V/ImeFocusController(28048): onWindowFocus: com.android.internal.policy.DecorView{57063b3 V.E...... R....... 0,0-1260,2800 aid=7}[PlayletVideoPlayActivity] softInputMode=STATE_UNSPECIFIED|ADJUST_NOTHING|IS_FORWARD_NAVIGATION
+11-18 21:33:19.060 I/ImeTracker(28048): com.ss.android.ugc.aweme:c7ab1379: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+11-18 21:33:19.182 I/DramaAssist(20303): [21:33:19.181] [抖音] 诊断·窗口文字 61 条：关注 ｜ 得闲饮茶短剧 ｜ 未点赞，喜欢4358，按钮 ｜ 评论评论，按钮 ｜ 评论评论，按钮 ｜ 评论 ｜ 未选中，收藏974，按钮 ｜ 分享32，按钮 ｜ 音乐，@得闲饮茶短剧创作的原声，按钮 ｜ @得闲饮茶短剧 ｜  · 10月04日 ｜ 发布时间：10月04日
+11-18 21:33:19.182 D/DramaAssist(20303): 诊断 pkg=com.ss.android.ugc.aweme texts=[关注, 得闲饮茶短剧, 未点赞，喜欢4358，按钮, 评论评论，按钮, 评论评论，按钮, 评论, 未选中，收藏974，按钮, 分享32，按钮, 音乐，@得闲饮茶短剧创作的原声，按钮, @得闲饮茶短剧,  · 10月04日, 发布时间：10月04日, 第46集 | 言情虐恋 | 阮一诺与曾文豪秘密相恋三年，怀孕六周却始终... 展开, 作者声明：内容由 AI 生成, 播放视频，按钮, 关注, 得闲饮茶短剧, 未点赞，喜欢3631，按钮, 评论1，按钮, 评论1，按钮, 1, 未选中，收藏813，按钮, 分享23，按钮, 音乐，@得闲饮茶短剧创作的原声，按钮, @得闲饮茶短剧,  · 10月04日, 发布时间：10月04日, 第47集 | 言情虐恋 | 阮一诺与曾文豪秘密相恋三年，怀孕六周却始终... 展开, 作者声明：内容由 AI 生成, 暂停视频，按钮, 关注, 是Abby和Wan呀, 未点赞，喜欢1.1万，按钮, 评论650，按钮, 评论650，按钮, 650, 未选中，收藏511，按钮, 分享125，按钮, 音乐，@是Abby和Wan呀创作的原声，按钮, @是Abby和Wan呀,  · 5天前, 发布时间：5天前, 广州终于入秋啦！ #角瓶嗨棒 #三得利角瓶 #三得利威士忌角瓶 ... 广告 展开, 播放视频，按钮, 返回, 搜索, 进度条, 短剧 · 相恋四年他说不认识我, 86集全, 免费, 用户头像, 用户头像, 获赞, 关注, 粉丝, 背景图片, 返回顶部, 返回, 关注, 搜索, 更多]
+11-18 21:33:19.188 I/DramaAssist(20303): [21:33:19.188] [抖音] 诊断·提示场景未命中，关键词=[上滑继续观看 / 上滑继续观看短剧]
+11-18 21:33:19.189 I/DramaAssist(20303): [21:33:19.189] ════ 前台：抖音（监测中） ════
+11-18 21:33:19.186 W/binder:28048_4(28048): type=1400 audit(0.0:36062825): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c211,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.ss.android.ugc.aweme
+11-18 21:33:19.194 W/binder:28048_4(28048): type=1400 audit(0.0:36062827): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c211,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.ss.android.ugc.aweme
+11-18 21:33:19.285 D/InsetsAnimationCtrlImpl(28048): notify control request finished for types: 1
+11-18 21:33:19.285 I/ANDR-VIVO-PERF(28048): vivo inside perf_lock_rel of client
+11-18 21:33:19.710 I/Finsky:background(23236): [128] muu.run(45): Stats for Executor: BlockingExecutor rko@3d91c5[Running, pool size = 2, active threads = 0, queued tasks = 0, completed tasks = 202]
+11-18 21:33:20.218 W/binder:28048_4(28048): type=1400 audit(0.0:36062900): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c211,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.ss.android.ugc.aweme
+11-18 21:33:20.254 W/binder:28048_4(28048): type=1400 audit(0.0:36062901): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c211,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.ss.android.ugc.aweme
+11-18 21:33:20.254 W/binder:28048_4(28048): type=1400 audit(0.0:36062902): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c211,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.ss.android.ugc.aweme

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌主色（紫色系） -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC6</color>
+    <color name="colorPrimaryLight">#EDE7F6</color>
+
+    <!-- 背景与表面 -->
+    <color name="colorBackground">#F4F3F7</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorDivider">#ECEAF1</color>
+
+    <!-- 文字 -->
+    <color name="colorTextPrimary">#1C1B1F</color>
+    <color name="colorTextSecondary">#6E6B7A</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- 语义色 -->
+    <color name="colorError">#B00020</color>
+    <color name="colorSuccess">#2E7D32</color>
+    <color name="colorWarning">#E65100</color>
+
+    <!-- 规则场景配色 -->
+    <color name="colorScenePurple">#6200EE</color>
+    <color name="colorSceneOrange">#E08A1E</color>
+    <color name="colorScenePurpleLight">#F1EDFB</color>
+    <color name="colorSceneOrangeLight">#FBF1E3</color>
+    <color name="colorSceneHint">#8B8896</color>
+    <color name="colorActionPurple">#534AB7</color>
+    <color name="colorActionOrange">#854F0B</color>
+
+    <!-- 无障碍未开启时的警示态 -->
+    <color name="colorWarningPageBg">#FFF8EC</color>
+    <color name="colorWarningHintBg">#FDEBD0</color>
+    <color name="colorWarningHintBorder">#F0C080</color>
+    <color name="colorWarningHintText">#8A4B08</color>
+</resources>

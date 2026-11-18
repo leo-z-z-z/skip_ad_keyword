@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="rule_2_secondDelay" value="5500" />
+    <long name="rule_1_secondDelay" value="0" />
+    <long name="rule_0_secondDelay" value="0" />
+    <string name="scene_com.ss.android.ugc.aweme_countdown_keyword">全剧免广告</string>
+    <string name="rule_5_keyword">第60集</string>
+    <long name="rules_com.phoenix.read_1_firstDelay" value="4500" />
+    <long name="rule_1_firstDelay" value="0" />
+    <string name="rules_com.android.vending_0_keyword">s后可继续</string>
+    <boolean name="rule_0_enabled" value="true" />
+    <boolean name="scene_com.phoenix.read_instant_retry" value="true" />
+    <string name="scene_com.phoenix.read_countdown_keyword">s后可继续/秒后可继续</string>
+    <boolean name="scene_com.phoenix.read_countdown_initialized" value="true" />
+    <string name="target_packages">com.phoenix.read</string>
+    <boolean name="rule_4_enabled" value="true" />
+    <string name="rule_2_keyword">s后可继续</string>
+    <boolean name="scene_com.ss.android.ugc.aweme_instant_retry" value="true" />
+    <int name="rules_com.android.vending_count" value="1" />
+    <boolean name="rules_com.phoenix.read_initialized" value="true" />
+    <int name="rules_com.netease.mail_0_actionType" value="1" />
+    <long name="rule_2_firstDelay" value="4500" />
+    <long name="rules_com.android.vending_0_firstDelay" value="4500" />
+    <string name="rules_com.phoenix.read_0_keyword">上滑继续观看短剧</string>
+    <string name="managed_packages">com.phoenix.read,com.ss.android.ugc.aweme</string>
+    <long name="rule_3_secondDelay" value="0" />
+    <boolean name="rules_com.android.vending_initialized" value="true" />
+    <boolean name="rules_initialized" value="true" />
+    <string name="rule_3_id">rule_default_3</string>
+    <int name="rule_5_actionType" value="1" />
+    <long name="rule_4_secondDelay" value="0" />
+    <long name="rule_5_secondDelay" value="0" />
+    <float name="scene_com.ss.android.ugc.aweme_instant_retry_delay" value="1.5" />
+    <float name="scene_com.ss.android.ugc.aweme_countdown_wait" value="5.0" />
+    <boolean name="rules_com.phoenix.read_1_enabled" value="true" />
+    <boolean name="scene_com.phoenix.read_instant_enabled" value="false" />
+    <string name="rule_4_id">rule_test_click</string>
+    <boolean name="rules_com.netease.mail_1_enabled" value="true" />
+    <boolean name="scene_com.phoenix.read_countdown_retry" value="true" />
+    <string name="rule_1_id">rule_default_1</string>
+    <long name="rules_com.netease.mail_1_firstDelay" value="4500" />
+    <string name="rule_1_keyword">上滑继续观看短剧</string>
+    <boolean name="rule_5_enabled" value="true" />
+    <long name="rules_com.android.vending_0_secondDelay" value="5500" />
+    <string name="rules_com.netease.mail_1_keyword">s后可继续</string>
+    <boolean name="scene_com.ss.android.ugc.aweme_countdown_initialized" value="true" />
+    <long name="rules_com.netease.mail_0_firstDelay" value="0" />
+    <int name="rules_com.netease.mail_count" value="2" />
+    <string name="scene_com.phoenix.read_instant_keyword">上滑继续观看短剧/上滑继续观看/上滑继续看短剧/上滑继续</string>
+    <string name="rules_com.phoenix.read_1_keyword">s后可继续</string>
+    <string name="selected_package">com.ss.android.ugc.aweme</string>
+    <boolean name="rule_1_enabled" value="true" />
+    <boolean name="master_switch" value="true" />
+    <int name="rule_1_actionType" value="1" />
+    <string name="scene_com.ss.android.ugc.aweme_instant_keyword">上滑继续观看/上滑继续观看短剧</string>
+    <boolean name="legacy_rules_migrated_v2" value="true" />
+    <long name="rules_revision" value="1795008935097" />
+    <boolean name="scene_com.phoenix.read_instant_initialized" value="true" />
+    <long name="rule_3_firstDelay" value="0" />
+    <int name="rule_4_actionType" value="2" />
+    <boolean name="rules_com.netease.mail_initialized" value="true" />
+    <long name="rule_0_firstDelay" value="0" />
+    <int name="rules_com.android.vending_0_actionType" value="1" />
+    <boolean name="rules_com.netease.mail_0_enabled" value="true" />
+    <boolean name="scene_com.ss.android.ugc.aweme_countdown_retry" value="true" />
+    <boolean name="rules_com.phoenix.read_0_enabled" value="false" />
+    <boolean name="scene_com.ss.android.ugc.aweme_instant_initialized" value="true" />
+    <string name="rule_2_id">rule_default_2</string>
+    <boolean name="rules_com.android.vending_0_enabled" value="true" />
+    <long name="rules_com.netease.mail_1_secondDelay" value="5500" />
+    <long name="rules_com.phoenix.read_0_firstDelay" value="0" />
+    <string name="rule_4_keyword">选集</string>
+    <int name="rules_com.phoenix.read_1_actionType" value="1" />
+    <boolean name="scene_com.phoenix.read_countdown_enabled" value="false" />
+    <string name="rule_0_keyword">跳过</string>
+    <boolean name="rule_2_enabled" value="true" />
+    <long name="rules_com.netease.mail_0_secondDelay" value="0" />
+    <int name="rules_com.netease.mail_1_actionType" value="1" />
+    <float name="scene_com.phoenix.read_countdown_wait" value="1.0" />
+    <string name="rule_0_id">rule_default_0</string>
+    <boolean name="scene_com.ss.android.ugc.aweme_instant_enabled" value="false" />
+    <int name="rules_com.phoenix.read_0_actionType" value="1" />
+    <float name="scene_com.ss.android.ugc.aweme_countdown_retry_delay" value="5.0" />
+    <float name="scene_com.phoenix.read_instant_wait" value="4.5" />
+    <string name="rules_com.netease.mail_0_keyword">上滑继续观看短剧</string>
+    <int name="rule_2_actionType" value="1" />
+    <float name="scene_com.phoenix.read_countdown_retry_delay" value="1.5" />
+    <float name="scene_com.phoenix.read_instant_retry_delay" value="1.5" />
+    <int name="ad_rules_count" value="6" />
+    <long name="rule_4_firstDelay" value="0" />
+    <int name="rule_3_actionType" value="2" />
+    <string name="rule_3_keyword">下一集</string>
+    <boolean name="rule_3_enabled" value="false" />
+    <int name="rules_com.phoenix.read_count" value="2" />
+    <int name="rule_0_actionType" value="2" />
+    <long name="rule_5_firstDelay" value="0" />
+    <boolean name="scene_com.ss.android.ugc.aweme_countdown_enabled" value="true" />
+    <float name="scene_com.ss.android.ugc.aweme_instant_wait" value="4.5" />
+    <string name="rule_5_id">rule_test_swipe</string>
+    <long name="rules_com.phoenix.read_1_secondDelay" value="5500" />
+    <long name="rules_com.phoenix.read_0_secondDelay" value="0" />
+</map>
