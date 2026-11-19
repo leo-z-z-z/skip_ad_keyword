@@ -1,12 +1,12 @@
 <resources>
     <!-- 应用名称 -->
-    <string name="app_name">短剧助手</string>
+    <string name="app_name">短剧自动助手</string>
 
     <!-- 主界面 -->
-    <string name="app_subtitle">纯本地离线的观看自动化辅助工具</string>
+    <string name="app_subtitle">纯本地观看自动化辅助工具</string>
     <string name="section_target_app">选择目标应用</string>
     <string name="target_app_desc">从下拉框选择一个 App，下方规则只对该 App 生效</string>
-    <string name="section_managed_apps">管理的 App</string>
+    <string name="section_managed_apps">目标应用</string>
     <string name="managed_apps_desc">点击标签切换规则，点小叉删除；左右滑动查看更多</string>
     <string name="no_apps_hint">还没有添加 App。点击右下角 + 按钮添加</string>
     <string name="section_rules">广告跳过规则</string>
@@ -16,7 +16,12 @@
     <string name="select_app_first">请先选择一个应用</string>
     <string name="selected_package_format">当前规则：%1$s</string>
     <string name="footer_note">本工具仅用于用户操作自动化辅助，请遵守平台用户协议</string>
+    <string name="language_selector">语言选择</string>
+    <!-- 语言切换按钮上的文字标识，各语言通用，不做翻译 -->
+    <string name="language_short_label" translatable="false">L</string>
     <string name="switch_master">总开关</string>
+    <string name="switch_on">开启</string>
+    <string name="switch_off">关闭</string>
     <string name="wait_time_label">动作等待(秒)</string>
     <string name="wait_time_hint">例如 0.8</string>
     <string name="copy_logs">复制日志</string>
@@ -25,16 +30,19 @@
     <string name="accessibility_disabled_status">无障碍服务：未开启</string>
 
     <!-- 无障碍服务 -->
-    <string name="accessibility_service_description">轻量短剧自动辅助工具无障碍服务，仅在红果短剧前台时执行广告跳过与下一集点击。</string>
+    <string name="accessibility_service_description">轻量自动化辅助工具，在用户选定的应用前台时基于关键词匹配执行广告跳过等自动化手势。</string>
     <string name="accessibility_not_enabled">无障碍服务未开启</string>
     <string name="go_settings">去设置开启</string>
-    <string name="accessibility_guide">请在系统设置中开启“短剧助手”的无障碍服务权限，工具才能自动识别广告并执行操作。</string>
+    <string name="open_accessibility">开启无障碍服务</string>
+    <string name="accessibility_enabled">无障碍服务已开启 ✓</string>
+    <string name="accessibility_hint">建议将本工具加入电池优化白名单与自启动，确保后台常驻</string>
+    <string name="accessibility_guide">请在系统设置中开启无障碍服务，工具才能自动识别广告并执行操作。</string>
+    <string name="copy_logs_icon_desc">复制诊断日志</string>
 
     <!-- 无障碍卡片内的可折叠说明区：使用说明 + 合规声明 -->
     <string name="guide_toggle_title">使用说明与合规声明</string>
     <string name="guide_expand">展开 ▾</string>
     <string name="guide_collapse">收起 ▴</string>
-    <string name="copy_logs_icon_desc">复制诊断日志</string>
 
     <!-- 广告规则（两类固定场景） -->
     <string name="ad_rules_title">广告匹配规则</string>
@@ -46,7 +54,7 @@
     <!-- 场景一：提示型广告 -->
     <string name="scene_instant_title">提示型广告</string>
     <string name="scene_instant_desc">识别到广告页关键字立即跳过</string>
-    <string name="action_instant">执行：跳过广告，切下一条</string>
+    <string name="action_instant">执行：上滑手势跳过广告</string>
 
     <!-- 场景二：倒计时广告 -->
     <string name="scene_countdown_title">倒计时广告</string>
@@ -59,12 +67,12 @@
     <string name="scene_retry_delay_label">补滑延时</string>
     <string name="scene_retry_helper">首滑后经过设定时间，若广告仍在页面上则再滑一次</string>
     <string name="scene_countdown_keyword_example">s后可继续</string>
-    <string name="action_countdown">执行：等待后跳过广告</string>
+    <string name="action_countdown">执行：等待后上滑跳过广告</string>
 
     <!-- 目标应用 -->
     <string name="target_packages_title">目标应用</string>
     <string name="target_packages_desc">仅当这些应用位于前台时才会执行自动化操作，包名以英文逗号分隔。</string>
-    <string name="target_packages_hint">例如 com.phoenix.read</string>
+    <string name="target_packages_hint">例如应用包名</string>
     <string name="target_packages_empty">请至少填写一个目标应用包名</string>
 
     <!-- 通知 -->
@@ -76,6 +84,7 @@
 
     <!-- App 管理操作 -->
     <string name="add_app">添加 App</string>
+    <string name="fab_watch_ad">看广告免费用</string>
     <string name="search_app_hint">搜索应用名称或包名</string>
     <string name="no_app_match">没有找到匹配的应用</string>
     <string name="delete_app">删除 App</string>
@@ -94,14 +103,13 @@
     <string name="usage_title">使用说明</string>
     <string name="usage_content">
 1. 请将本工具加入系统电池优化白名单，避免后台被清理。
-2. 部分国产ROM需将本工具加入自启动白名单，以保证无障碍服务常驻。
-3. 仅在打开红果短剧并观看时，本工具才会自动执行广告跳过与下一集点击。
-4. 切换至其他应用或关闭总开关时，自动化操作会立即停止。
+2. 部分中国大陆ROM需将本工具加入自启动白名单，以保证无障碍服务常驻。
+3. 仅在打开指定短剧APP并观看时，本工具才会自动执行广告跳过与下一集点击。
     </string>
     <string name="compliance_title">合规声明</string>
     <string name="compliance_content">
 本工具仅作为用户操作自动化辅助，通过系统标准无障碍服务（AccessibilityService）实现。
-本工具不修改任何第三方应用数据，不篡改平台广告逻辑，无任何联网权限，所有数据仅在本地存储。
+本工具不修改任何第三方应用数据，不篡改平台广告逻辑，所有数据仅在本地存储。
 用户需自行遵守对应平台（如红果短剧）的用户协议及相关规定。
 开发者不对因使用本工具产生的任何平台封号、争议或损失承担责任。
     </string>
@@ -110,4 +118,88 @@
     <string name="default_keyword_swipe">上滑继续观看短剧</string>
     <string name="default_keyword_countdown">s后可继续</string>
     <string name="default_next_episode">下一集</string>
+
+    <!-- ===== 广告奖励模块 ===== -->
+    <!-- 奖励广告弹窗 -->
+    <string name="reward_ad_title">看广告免费用 24 小时</string>
+    <string name="reward_ad_desc">观看一段短视频广告，即可免费使用 24 小时\n无需登录、无需付费</string>
+    <string name="reward_ad_watch">立即观看广告</string>
+    <string name="reward_ad_retry">重试</string>
+    <string name="reward_ad_auto_dismiss">%1$d 秒后自动关闭</string>
+    <string name="reward_ad_success">广告观看成功，已解锁 24 小时！</string>
+
+    <!-- 跳过权限横幅（核心入口）：第一行=身份+剩余时长，第二行=引导/进度 -->
+    <string name="skip_perm_unlocked">已解锁 · 剩余 %1$s</string>
+    <string name="skip_perm_unlocked_progress">已看 %1$d/2 个广告，再看可累计 24 小时</string>
+    <string name="skip_perm_unlocked_full">已看 2/2 个广告，已达最长时长</string>
+    <string name="skip_perm_temp_pass">临时权限 · 剩余 %1$s</string>
+    <string name="skip_perm_temp_pass_action">看广告可解锁 12 小时</string>
+    <string name="skip_perm_locked">跳过权限已过期</string>
+    <string name="skip_perm_locked_action">点击看广告免费得 24h 跳过权限</string>
+    <string name="skip_perm_loading">正在获取跳过权限…</string>
+    <string name="skip_perm_unavailable">跳过权限暂不可用</string>
+    <string name="skip_perm_retry">点击重试</string>
+
+    <!-- 隐私协议授权 -->
+    <string name="privacy_consent_title">隐私协议与用户协议</string>
+    <string name="privacy_consent_content">为了提供免费广告奖励功能，我们需要接入第三方广告 SDK（穿山甲/AdMob）。\n请仔细阅读并同意以下协议：\n\n• 《%1$s》：我们如何收集、使用和保护您的信息\n• 《%2$s》：服务条款与使用规范\n\n同意后将初始化广告 SDK，您可随时在设置中撤回授权。\n不同意将无法使用广告奖励功能（仅保留基础配置功能）。</string>
+    <string name="privacy_policy_link">隐私政策</string>
+    <string name="user_agreement_link">用户协议</string>
+    <string name="privacy_agree">同意并继续</string>
+    <string name="privacy_disagree">暂不同意</string>
+    <!-- 上线前请将 your-domain.com 替换为已备案并部署了 02_隐私政策模板.html / 11_用户协议.html 的真实域名 -->
+    <string name="url_privacy_policy">https://your-domain.com/privacy.html</string>
+    <string name="url_user_agreement">https://your-domain.com/terms.html</string>
+
+    <!-- 更新检查 -->
+    <string name="update_available_title">发现新版本 %1$s</string>
+    <string name="update_now">立即更新</string>
+    <string name="update_later">稍后更新</string>
+
+    <!-- 许可证状态（预留） -->
+    <string name="license_free_ad">免费广告版</string>
+    <string name="license_trial">试用中</string>
+    <string name="license_permanent">永久授权</string>
+    <string name="license_subscription">订阅中</string>
+    <string name="license_expired">已过期</string>
+
+    <!-- 菜单设置 -->
+    <string name="privacy_settings">隐私设置</string>
+    <string name="rewards_center">奖励中心</string>
+    <string name="about">关于</string>
+
+    <!-- 设置页面 -->
+    <string name="settings_general">常规</string>
+    <string name="settings_privacy">隐私</string>
+    <string name="settings_notifications">通知</string>
+    <string name="settings_ads">广告奖励</string>
+
+    <!-- 隐私设置 -->
+    <string name="privacy_consent_status_agreed">已同意隐私协议（版本 %1$d）</string>
+    <string name="privacy_consent_status_declined">未同意隐私协议</string>
+    <string name="privacy_revoke_consent">撤回授权</string>
+    <string name="privacy_revoke_confirm">确定要撤回隐私协议授权吗？撤回后将无法使用广告奖励功能（看广告免费用）。</string>
+    <string name="privacy_consent_revoked">已撤回授权，广告功能已禁用</string>
+
+    <!-- 通知设置 -->
+    <string name="notify_unlock_expiring">解锁即将到期提醒</string>
+    <string name="notify_unlock_expiring_desc">免费时效不足 30 分钟时发送通知</string>
+    <string name="notify_ad_ready">广告就绪提醒</string>
+    <string name="notify_ad_ready_desc">广告加载完成可观看时发送通知</string>
+
+    <!-- 广告奖励设置（简化：1个广告=12h，2个广告=24h） -->
+    <string name="ads_reward_title">广告奖励设置</string>
+    <string name="ads_reward_desc">观看激励视频广告解锁免费时长：第1个广告12小时，第2个广告累计24小时</string>
+    <string name="ads_status_ready">广告就绪</string>
+    <string name="ads_status_loading">正在加载…</string>
+    <string name="ads_status_unavailable">暂不可用</string>
+    <string name="ads_status_temp_pass">临时畅用 1h</string>
+
+    <!-- 关于页面 -->
+    <string name="about_title">关于短剧自动助手</string>
+    <string name="about_version">版本 %1$s (%2$d)</string>
+    <string name="about_desc">纯本地短剧观看自动化辅助工具\n\n核心功能：\n• 多应用广告跳过规则配置\n• 无障碍服务自动化手势\n• 看广告免费用 24 小时\n• 隐私合规双模式（PIPL / GDPR）\n\n开源协议：MIT License\n第三方库致谢：Kotlin Coroutines, Serialization, AndroidX</string>
+    <string name="about_github">GitHub 仓库</string>
+    <string name="about_privacy_policy">隐私政策</string>
+    <string name="about_user_agreement">用户协议</string>
 </resources>

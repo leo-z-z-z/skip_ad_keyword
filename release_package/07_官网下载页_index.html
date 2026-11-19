@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Drama Auto Assist - 短剧观看辅助工具，基于无障碍服务按关键词自动跳过广告提示，支持提示型/倒计时型双场景、多应用管理、11国语言。">
+    <meta name="keywords" content="短剧广告跳过,自动化工具,无障碍服务,短剧助手,免费解锁,11国语言">
+    <meta name="theme-color" content="#4A90D9">
+    <title>Drama Auto Assist - 纯本地短剧广告跳过助手</title>
+    <link rel="icon" href="assets/icon_192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="assets/icon_192.png">
+    <link rel="manifest" href="manifest.json">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #4A90D9;
+            --primary-dark: #357ABD;
+            --bg: #F8FAFC;
+            --card: #FFFFFF;
+            --text: #1E293B;
+            --text-secondary: #64748B;
+            --border: #E2E8F0;
+            --success: #10B981;
+            --warning: #F59E0B;
+            --shadow: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-hover: 0 8px 30px rgba(0,0,0,0.12);
+            --radius: 16px;
+            --radius-sm: 10px;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0F172A;
+                --card: #1E293B;
+                --text: #F1F5F9;
+                --text-secondary: #94A3B8;
+                --border: #334155;
+            }
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "MiSans", "Microsoft YaHei", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: inherit; text-decoration: none; }
+        img { max-width: 100%; height: auto; display: block; }
+        .container { max-width: 720px; margin: 0 auto; padding: 24px 16px; }
+        
+        /* Hero */
+        .hero { text-align: center; padding: 40px 0 24px; }
+        .hero-icon { width: 100px; height: 100px; border-radius: 24px; margin: 0 auto 20px; box-shadow: var(--shadow); background: linear-gradient(135deg, var(--primary), #6B8EFF); display: flex; align-items: center; justify-content: center; }
+        .hero-icon svg { width: 56px; height: 56px; color: white; }
+        .hero h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 8px; }
+        .hero .subtitle { color: var(--text-secondary); font-size: 16px; max-width: 480px; margin: 0 auto; }
+        .hero .badges { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+        .badge { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-weight: 500; background: var(--card); border: 1px solid var(--border); color: var(--text-secondary); }
+        .badge.primary { background: var(--primary); color: white; border-color: var(--primary); }
+        .badge svg { width: 14px; height: 14px; }
+        
+        /* Download Card */
+        .download-card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 28px; margin-bottom: 24px; border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
+        .download-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+        .download-main { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+        .download-icon { width: 64px; height: 64px; border-radius: 16px; flex-shrink: 0; background: linear-gradient(135deg, var(--primary), #6B8EFF); display: flex; align-items: center; justify-content: center; }
+        .download-icon svg { width: 32px; height: 32px; color: white; }
+        .download-info { flex: 1; min-width: 0; }
+        .download-name { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+        .download-meta { display: flex; gap: 16px; font-size: 13px; color: var(--text-secondary); }
+        .download-meta span { display: flex; align-items: center; gap: 4px; }
+        .download-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 16px; background: var(--primary); color: white; border: none; border-radius: var(--radius-sm); font-size: 16px; font-weight: 600; cursor: pointer; transition: background 0.2s, transform 0.1s; }
+        .download-btn:hover { background: var(--primary-dark); }
+        .download-btn:active { transform: scale(0.98); }
+        .download-btn:disabled { background: var(--border); color: var(--text-secondary); cursor: not-allowed; }
+        .download-btn svg { width: 20px; height: 20px; }
+        .download-note { text-align: center; margin-top: 12px; font-size: 12px; color: var(--text-secondary); }
+        .download-note a { color: var(--primary); font-weight: 500; }
+        
+        /* Features */
+        .section-title { font-size: 20px; font-weight: 700; margin-bottom: 16px; padding-left: 4px; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 32px; }
+        .feature-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; text-align: center; transition: border-color 0.2s, box-shadow 0.2s; }
+        .feature-card:hover { border-color: var(--primary); box-shadow: var(--shadow); }
+        .feature-icon { width: 44px; height: 44px; border-radius: 12px; margin: 0 auto 12px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--primary), #6B8EFF); }
+        .feature-icon svg { width: 22px; height: 22px; color: white; }
+        .feature-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+        .feature-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.5; }
+        
+        /* Screenshots */
+        .screenshots { margin-bottom: 32px; }
+        .screenshots-carousel { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+        .screenshots-carousel::-webkit-scrollbar { display: none; }
+        .screenshot-item { flex: 0 0 85%; max-width: 320px; scroll-snap-align: start; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: var(--card); box-shadow: var(--shadow); }
+        .screenshot-item img { width: 100%; height: auto; display: block; }
+        
+        /* Guide Steps */
+        .guide { margin-bottom: 32px; }
+        .guide-steps { display: flex; flex-direction: column; gap: 12px; }
+        .step { display: flex; gap: 16px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; transition: border-color 0.2s; }
+        .step:hover { border-color: var(--primary); }
+        .step-num { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--primary), #6B8EFF); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; flex-shrink: 0; }
+        .step-content { flex: 1; }
+        .step-title { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+        .step-desc { font-size: 13px; color: var(--text-secondary); }
+        
+        /* Compliance */
+        .compliance { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 24px; }
+        .compliance-title { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; margin-bottom: 12px; }
+        .compliance-title svg { width: 20px; height: 20px; color: var(--success); }
+        .compliance-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 13px; color: var(--text-secondary); }
+        .compliance-item { display: flex; align-items: flex-start; gap: 8px; }
+        .compliance-item svg { width: 16px; height: 16px; color: var(--success); flex-shrink: 0; margin-top: 2px; }
+        
+        /* FAQ */
+        .faq { margin-bottom: 32px; }
+        .faq-item { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 8px; }
+        .faq-question { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; background: transparent; border: none; cursor: pointer; font-size: 15px; font-weight: 500; text-align: left; color: var(--text); }
+        .faq-question svg { width: 20px; height: 20px; color: var(--text-secondary); transition: transform 0.2s; flex-shrink: 0; margin-left: 12px; }
+        .faq-item[open] .faq-question svg { transform: rotate(180deg); }
+        .faq-answer { padding: 0 20px 16px; font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+        
+        /* Footer */
+        .footer { text-align: center; padding: 32px 0 16px; color: var(--text-secondary); font-size: 13px; border-top: 1px solid var(--border); margin-top: 8px; }
+        .footer-links { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 12px; }
+        .footer-links a { color: var(--text-secondary); transition: color 0.2s; }
+        .footer-links a:hover { color: var(--primary); }
+        .qr-section { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); }
+        .qr-item { text-align: center; }
+        .qr-code { width: 120px; height: 120px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; margin: 0 auto 8px; }
+        .qr-code img { width: 100px; height: 100px; }
+        .qr-label { font-size: 12px; color: var(--text-secondary); }
+        
+        /* Toast */
+        .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--text); color: var(--bg); padding: 12px 24px; border-radius: var(--radius-sm); box-shadow: var(--shadow-hover); font-size: 14px; font-weight: 500; opacity: 0; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); z-index: 1000; }
+        .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+        .toast.success { background: var(--success); }
+        .toast.error { background: #EF4444; }
+        
+        /* Responsive */
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 24px; }
+            .download-main { flex-direction: column; text-align: center; }
+            .download-meta { justify-content: center; }
+            .compliance-list { grid-template-columns: 1fr; }
+            .step { flex-direction: column; align-items: flex-start; gap: 12px; }
+            .qr-section { gap: 16px; }
+        }
+        
+        /* Reduced motion */
+        @media (prefers-reduced-motion: reduce) {
+            * { animation: none !important; transition: none !important; }
+            html { scroll-behavior: auto; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero -->
+        <header class="hero">
+            <div class="hero-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="18" rx="2" ry="2"></rect>
+                    <path d="M8 12h8M12 8v8"></path>
+                    <path d="M16 8l4 4-4 4"></path>
+                </svg>
+            </div>
+            <h1>Drama Auto Assist</h1>
+            <p class="subtitle">短剧观看辅助工具 · 本地配置 · 授权可控</p>
+            <div class="badges">
+                <span class="badge primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>本地配置存储</span>
+                <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>免费看广告解锁</span>
+                <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>11 国语言</span>
+            </div>
+        </header>
+
+        <!-- Download Card -->
+        <section class="download-card" aria-labelledby="download-title">
+            <div class="download-main">
+                <div class="download-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
+                    </svg>
+                </div>
+                <div class="download-info">
+                    <div class="download-name" id="download-title">Drama Auto Assist v1.0.0</div>
+                    <div class="download-meta">
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg> 安全签名 · 建议加固</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg> Android 10+ (API 29+)</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg> 约 3.2 MB</span>
+                    </div>
+                </div>
+            </div>
+            <button class="download-btn" id="downloadBtn" aria-label="下载 APK 安装包">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"></path></svg>
+                <span>免费下载 APK</span>
+            </button>
+            <p class="download-note">需开启“允许安装未知来源应用” · <a href="privacy.html" target="_blank" rel="noopener">隐私政策</a> · <a href="terms.html" target="_blank" rel="noopener">用户协议</a> · <a href="https://github.com/your-repo" target="_blank" rel="noopener">GitHub 源码</a></p>
+        </section>
+
+        <!-- Features -->
+        <section class="features-section" aria-labelledby="features-title">
+            <h2 class="section-title" id="features-title">核心功能</h2>
+            <div class="features">
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path><path d="M15 5v4a3 3 0 01-3 3H6v2"></path></svg></div>
+                    <div class="feature-title">双场景智能跳过</div>
+                    <div class="feature-desc">提示型立即上滑 / 倒计时型等待后跳过，支持补滑防漏过</div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg></div>
+                    <div class="feature-title">多应用标签管理</div>
+                    <div class="feature-desc">横向标签栏一键切换，每个应用独立配置规则，互不干扰</div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+                    <div class="feature-title">本地配置存储</div>
+                    <div class="feature-desc">关键词、规则仅存本地 SharedPreferences，不上传服务器，卸载即清除</div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"></path></svg></div>
+                    <div class="feature-title">拟人化手势轨迹</div>
+                    <div class="feature-desc">基于系统标准 API 的平滑轨迹与随机抖动，模拟用户手动上滑/点击</div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></div>
+                    <div class="feature-title">诊断日志透明化</div>
+                    <div class="feature-desc">最近 100 条日志一键复制，排查“为何未跳过”不再盲猜</div>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"></path></svg></div>
+                    <div class="feature-title">11 国语言动态切换</div>
+                    <div class="feature-desc">中英日韩葡西印泰越，无需重启，字体自适应</div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Screenshots -->
+        <section class="screenshots" aria-labelledby="screenshots-title">
+            <h2 class="section-title" id="screenshots-title">界面预览</h2>
+            <div class="screenshots-carousel" role="list" aria-label="应用界面截图">
+                <figure class="screenshot-item" role="listitem"><img src="assets/screenshot_01.jpg" alt="首页：无障碍状态卡片与语言切换" loading="lazy"></figure>
+                <figure class="screenshot-item" role="listitem"><img src="assets/screenshot_02.jpg" alt="管理应用：横向标签栏与添加弹窗" loading="lazy"></figure>
+                <figure class="screenshot-item" role="listitem"><img src="assets/screenshot_03.jpg" alt="规则配置：提示型与倒计时型双卡片" loading="lazy"></figure>
+                <figure class="screenshot-item" role="listitem"><img src="assets/screenshot_04.jpg" alt="合规声明：可折叠的使用说明与合规声明" loading="lazy"></figure>
+                <figure class="screenshot-item" role="listitem"><img src="assets/screenshot_05.jpg" alt="诊断日志：最近100条记录一键复制" loading="lazy"></figure>
+            </div>
+        </section>
+
+        <!-- Guide Steps -->
+        <section class="guide" aria-labelledby="guide-title">
+            <h2 class="section-title" id="guide-title">三步上手</h2>
+            <div class="guide-steps">
+                <article class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-content">
+                        <div class="step-title">开启无障碍服务</div>
+                        <div class="step-desc">打开应用 → 点击“开启无障碍服务” → 系统设置中找到 Drama Auto Assist → 开启开关</div>
+                    </div>
+                </article>
+                <article class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-content">
+                        <div class="step-title">添加目标应用</div>
+                        <div class="step-desc">点击右下角 + 号 → 搜索并选择你常用的短剧应用 → 自动创建默认规则</div>
+                    </div>
+                </article>
+                <article class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-content">
+                        <div class="step-title">配置关键词（可选）</div>
+                        <div class="step-desc">在“提示型/倒计时型”卡片中填入广告页常见文字（如“上滑继续观看”“s后可继续”）→ 开启对应开关 → 打开短剧应用即可自动跳过</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Compliance -->
+        <section class="compliance" aria-labelledby="compliance-title">
+            <h3 class="compliance-title" id="compliance-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> 合规承诺</h3>
+            <div class="compliance-list">
+                <div class="compliance-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 仅作用户操作自动化辅助，使用标准 Android AccessibilityService</div>
+                <div class="compliance-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 不修改任何第三方应用数据，不破解、不绕过付费墙，不干扰平台正常运营</div>
+                <div class="compliance-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 配置与日志仅本地留存、不上传；广告 SDK 需同意后初始化，可随时撤回授权</div>
+                <div class="compliance-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 使用者需遵守各平台服务条款，开发者不承担因使用导致的封号/纠纷/损失</div>
+                <div class="compliance-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> 软件著作权登记保护：软著登字第 XXXXXXXX 号</div>
+                <div class="compliance-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> <a href="privacy.html" target="_blank" rel="noopener">隐私政策</a> 与 <a href="terms.html" target="_blank" rel="noopener">用户协议</a> 公开透明，首次启动可查阅</div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq" aria-labelledby="faq-title">
+            <h2 class="section-title" id="faq-title">常见问题</h2>
+            <details class="faq-item">
+                <summary class="faq-question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg> 开启无障碍后仍不跳过广告？</summary>
+                <div class="faq-answer">请检查：① 目标应用是否已添加到管理列表；② 对应场景开关是否开启；③ 关键词是否与广告页实际文字一致（可点击“复制日志”查看识别到的文字）；④ 电池优化/自启动白名单是否已加入（应用内提示文案可直达设置）。</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg> 为什么需要无障碍服务权限？</summary>
+                <div class="faq-answer">无障碍服务是 Android 系统提供的标准 API，允许应用监听窗口内容变化并模拟手势操作。本工具仅订阅您添加的目标应用，用于“检测广告页文字 → 模拟上滑跳过”，只读取界面可见文本做关键词匹配，不截图、不录音、不上传识别内容；您可随时在系统设置中关闭。</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg> 会被检测为外挂/作弊导致封号吗？</summary>
+                <div class="faq-answer">本工具基于 Android 标准手势 API 模拟用户手动操作（平滑轨迹、随机时长），仅执行“上滑/点击跳过”这类用户可手动完成的操作，不修改应用内存、不调用私有 API、不破解付费墙。但任何自动化工具均存在平台风控风险，请知悉并自行判断，详见《合规声明》。</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg> 支持哪些短剧/视频应用？</summary>
+                <div class="faq-answer">理论支持所有使用原生 Android View 绘制广告页的应用。已验证兼容主流短剧/短视频 App。若某应用广告页使用 Flutter/Unity/自定义渲染导致无障碍无法读取文字，则无法识别，可通过“复制日志”确认。</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg> 如何更新/卸载？</summary>
+                <div class="faq-answer">更新：下载新版 APK 直接安装覆盖（数据保留）。卸载：长按图标卸载或系统设置中卸载，所有本地配置随之清除，无残留。</div>
+            </details>
+            <details class="faq-item">
+                <summary class="faq-question"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg> 安装提示“解析包错误/无法安装”？</summary>
+                <div class="faq-answer">① 确认手机 Android 版本 ≥ 10（API 29）；② 删除旧版后重新安装；③ 尝试下载“通用架构”版本；④ 仍不行请反馈机型/系统版本至邮箱。</div>
+            </details>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" role="contentinfo">
+            <div class="footer-links">
+                <a href="privacy.html" target="_blank" rel="noopener">隐私政策</a>
+                <a href="terms.html" target="_blank" rel="noopener">用户协议</a>
+                <a href="mailto:support@your-domain.com">联系我们</a>
+                <a href="https://github.com/your-repo" target="_blank" rel="noopener">GitHub</a>
+                <a href="#downloadBtn">下载 APK</a>
+            </div>
+            <p>© 2025 Drama Auto Assist. 本地配置 · 授权可控 · 保隐私</p>
+            <p>软著登字第 XXXXXXXX 号 | ICP 备案：XXXXXXXX-X</p>
+            
+            <div class="qr-section" aria-label="二维码下载">
+                <div class="qr-item">
+                    <div class="qr-code" title="扫码下载 APK"><img src="assets/qr_download.png" alt="下载二维码" loading="lazy"></div>
+                    <div class="qr-label">扫码直接下载</div>
+                </div>
+                <div class="qr-item">
+                    <div class="qr-code" title="官网主页"><img src="assets/qr_home.png" alt="官网二维码" loading="lazy"></div>
+                    <div class="qr-label">官网主页</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+    <script>
+        // ========== 下载按钮逻辑 ==========
+        const downloadBtn = document.getElementById('downloadBtn');
+        const toast = document.getElementById('toast');
+        const APK_URL = 'https://cdn.your-domain.com/drama-assist-v1.0.0.apk'; // 替换为真实 CDN 地址
+        const APK_FILENAME = 'drama-assist-v1.0.0.apk';
+
+        function showToast(message, type = 'default') {
+            toast.textContent = message;
+            toast.className = 'toast show ' + type;
+            setTimeout(() => { toast.className = 'toast'; }, 3000);
+        }
+
+        downloadBtn.addEventListener('click', async () => {
+            // 防重复点击
+            if (downloadBtn.disabled) return;
+            downloadBtn.disabled = true;
+            const originalHTML = downloadBtn.innerHTML;
+            downloadBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;animation:spin 1s linear infinite;"><circle cx="12" cy="12" r="10" stroke-opacity="0.25"></circle><path d="M12 2a10 10 0 0110 10" stroke-opacity="1" stroke-linecap="round"></path></svg><span>准备下载...</span>';
+            
+            // 添加旋转动画样式
+            if (!document.getElementById('spin-style')) {
+                const style = document.createElement('style');
+                style.id = 'spin-style';
+                style.textContent = '@keyframes spin { to { transform: rotate(360deg); } }';
+                document.head.appendChild(style);
+            }
+
+            try {
+                // 尝试使用 File System Access API (Chrome/Edge 支持)
+                if ('showSaveFilePicker' in window) {
+                    try {
+                        const handle = await window.showSaveFilePicker({
+                            suggestedName: APK_FILENAME,
+                            types: [{ description: 'APK 安装包', accept: { 'application/vnd.android.package-archive': ['.apk'] } }]
+                        });
+                        const response = await fetch(APK_URL);
+                        const writable = await handle.createWritable();
+                        await response.body.pipeTo(writable);
+                        showToast('下载完成，请前往文件管理器安装', 'success');
+                        downloadBtn.disabled = false;
+                        downloadBtn.innerHTML = originalHTML;
+                        return;
+                    } catch (e) {
+                        // 用户取消或不支持，回退到普通下载
+                    }
+                }
+
+                // 普通下载：创建隐藏链接触发
+                const response = await fetch(APK_URL, { method: 'HEAD' });
+                if (!response.ok) throw new Error('文件不存在或 CDN 错误');
+                
+                const a = document.createElement('a');
+                a.href = APK_URL;
+                a.download = APK_FILENAME;
+                a.rel = 'noopener';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                
+                showToast('下载已开始，请在通知栏查看进度', 'success');
+            } catch (err) {
+                console.error('下载失败:', err);
+                showToast('下载失败：' + err.message, 'error');
+            } finally {
+                downloadBtn.disabled = false;
+                downloadBtn.innerHTML = originalHTML;
+            }
+        });
+
+        // ========== FAQ 展开动画增强 ==========
+        document.querySelectorAll('details.faq-item').forEach(detail => {
+            const summary = detail.querySelector('summary');
+            const answer = detail.querySelector('.faq-answer');
+            detail.addEventListener('toggle', () => {
+                if (detail.open) {
+                    answer.style.animation = 'slideDown 0.2s ease-out';
+                }
+            });
+        });
+
+        // ========== 平滑滚动锚点 ==========
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                const targetId = anchor.getAttribute('href').slice(1);
+                const target = document.getElementById(targetId);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // ========== 滚动显示动画 ==========
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.feature-card, .step, .screenshot-item, .faq-item, .compliance').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(el);
+        });
+
+        // ========== 复制下载链接（长按/右键菜单增强） ==========
+        downloadBtn.addEventListener('contextmenu', e => {
+            e.preventDefault();
+            navigator.clipboard.writeText(APK_URL).then(() => {
+                showToast('下载链接已复制到剪贴板', 'success');
+            });
+        });
+
+        // ========== PWA 安装提示（可选） ==========
+        let deferredPrompt;
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            // 可在这里显示"添加到主屏幕"横幅
+        });
+    </script>
+</body>
+</html>

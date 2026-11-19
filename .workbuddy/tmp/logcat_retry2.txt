@@ -41611,3 +41611,546 @@
 11-18 21:39:20.426 W/binder:30232_4(30232): type=1400 audit(0.0:36095572): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
 11-18 21:39:20.485 E/gcblocker(30232): too long GC blocking: 3000
 11-18 21:39:20.485 E/gcblocker(30232): gc block end, 509250960,3008
+11-18 21:39:21.358 W/binder:30232_4(30232): type=1400 audit(0.0:36095604): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:21.378 W/binder:30232_4(30232): type=1400 audit(0.0:36095605): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:21.394 W/binder:30232_4(30232): type=1400 audit(0.0:36095606): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:21.422 W/binder:30232_4(30232): type=1400 audit(0.0:36095607): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:21.458 W/binder:30232_4(30232): type=1400 audit(0.0:36095608): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:22.173 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/474 (fetch/transfer)
+11-18 21:39:22.374 W/binder:30232_3(30232): type=1400 audit(0.0:36095638): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:22.394 W/binder:30232_3(30232): type=1400 audit(0.0:36095639): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:22.394 W/binder:30232_3(30232): type=1400 audit(0.0:36095640): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:22.422 W/binder:30232_3(30232): type=1400 audit(0.0:36095641): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:22.458 W/binder:30232_3(30232): type=1400 audit(0.0:36095642): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:23.378 W/binder:30232_4(30232): type=1400 audit(0.0:36095672): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:23.394 W/binder:30232_4(30232): type=1400 audit(0.0:36095673): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:23.410 W/binder:30232_4(30232): type=1400 audit(0.0:36095674): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:23.426 W/binder:30232_4(30232): type=1400 audit(0.0:36095675): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:23.474 W/binder:30232_4(30232): type=1400 audit(0.0:36095676): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:24.299 I/read:downloader( 8408): Background concurrent copying GC freed 6458KB AllocSpace bytes, 9(4832KB) LOS objects, 49% free, 12MB(3328KB_28KB)/25MB, 4, itvl 117.827s, cpu 93.750ms, paused 68us,35us total 97.137ms
+11-18 21:39:24.406 W/binder:30232_3(30232): type=1400 audit(0.0:36095708): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:24.426 W/binder:30232_3(30232): type=1400 audit(0.0:36095709): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:24.426 W/binder:30232_3(30232): type=1400 audit(0.0:36095710): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:24.474 W/binder:30232_3(30232): type=1400 audit(0.0:36095711): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:24.494 W/binder:30232_3(30232): type=1400 audit(0.0:36095712): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:24.573 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:24.573 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:24.573 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:24.574 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:24.574 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@1816338 ipAddress = /224.0.0.251
+11-18 21:39:24.575 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:24.575 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@5a27f11 ipAddress = /ff02::fb
+11-18 21:39:24.576 W/AOSP-MdnsDiscoveryManag(  923): Error while decoding multicast packet (6166): 1 [CONTEXT service_id=168 ]
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): Failed to send a multicast mDNS packet. [CONTEXT service_id=168 ]
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): java.io.IOException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:721)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:688)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.PlainDatagramSocketImpl.send(PlainDatagramSocketImpl.java:126)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.DatagramSocket.send(DatagramSocket.java:769)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at ifgb.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):101)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): Caused by: android.system.ErrnoException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendtoBytes(Native Method)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendto(Linux.java:274)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.BlockGuardOs.sendto(BlockGuardOs.java:398)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:686)
+11-18 21:39:24.577 E/AOSP-MdnsDiscoveryManag(  923): 	... 4 more
+11-18 21:39:25.422 W/binder:30232_4(30232): type=1400 audit(0.0:36095743): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:25.442 W/binder:30232_4(30232): type=1400 audit(0.0:36095744): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:25.474 W/binder:30232_4(30232): type=1400 audit(0.0:36095745): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:25.490 W/binder:30232_4(30232): type=1400 audit(0.0:36095746): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:25.522 W/binder:30232_4(30232): type=1400 audit(0.0:36095747): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:26.438 W/binder:30232_4(30232): type=1400 audit(0.0:36095777): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:26.438 W/binder:30232_4(30232): type=1400 audit(0.0:36095778): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:26.470 W/binder:30232_4(30232): type=1400 audit(0.0:36095779): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:26.506 W/binder:30232_4(30232): type=1400 audit(0.0:36095780): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:26.538 W/binder:30232_4(30232): type=1400 audit(0.0:36095781): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:27.373 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/630 (fetch/transfer)
+11-18 21:39:27.458 W/binder:30232_3(30232): type=1400 audit(0.0:36095816): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:27.458 W/binder:30232_3(30232): type=1400 audit(0.0:36095817): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:27.506 W/binder:30232_3(30232): type=1400 audit(0.0:36095818): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:27.538 W/binder:30232_3(30232): type=1400 audit(0.0:36095819): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:27.554 W/binder:30232_3(30232): type=1400 audit(0.0:36095820): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:28.470 W/binder:30232_4(30232): type=1400 audit(0.0:36095851): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:28.470 W/binder:30232_4(30232): type=1400 audit(0.0:36095852): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:28.490 W/binder:30232_4(30232): type=1400 audit(0.0:36095853): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:28.538 W/binder:30232_4(30232): type=1400 audit(0.0:36095854): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:28.570 W/binder:30232_4(30232): type=1400 audit(0.0:36095855): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:29.486 W/binder:30232_4(30232): type=1400 audit(0.0:36095886): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:29.506 W/binder:30232_4(30232): type=1400 audit(0.0:36095887): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:29.534 W/binder:30232_4(30232): type=1400 audit(0.0:36095888): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:29.570 W/binder:30232_4(30232): type=1400 audit(0.0:36095889): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:29.602 W/binder:30232_4(30232): type=1400 audit(0.0:36095890): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:30.502 W/binder:30232_3(30232): type=1400 audit(0.0:36095922): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:30.534 W/binder:30232_3(30232): type=1400 audit(0.0:36095923): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:30.570 W/binder:30232_3(30232): type=1400 audit(0.0:36095924): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:30.586 W/binder:30232_3(30232): type=1400 audit(0.0:36095925): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:30.634 W/binder:30232_4(30232): type=1400 audit(0.0:36095926): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:31.534 W/binder:30232_4(30232): type=1400 audit(0.0:36095957): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:31.570 W/binder:30232_4(30232): type=1400 audit(0.0:36095958): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:31.598 W/binder:30232_4(30232): type=1400 audit(0.0:36095959): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:31.634 W/binder:30232_4(30232): type=1400 audit(0.0:36095960): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:32.566 W/binder:30232_4(30232): type=1400 audit(0.0:36095992): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:32.598 W/binder:30232_4(30232): type=1400 audit(0.0:36095993): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:32.634 W/binder:30232_3(30232): type=1400 audit(0.0:36095994): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:32.666 W/binder:30232_3(30232): type=1400 audit(0.0:36095995): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:33.598 W/binder:30232_3(30232): type=1400 audit(0.0:36096028): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:33.634 W/binder:30232_3(30232): type=1400 audit(0.0:36096029): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:33.666 W/binder:30232_4(30232): type=1400 audit(0.0:36096030): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:33.698 W/binder:30232_4(30232): type=1400 audit(0.0:36096031): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:34.630 W/binder:30232_3(30232): type=1400 audit(0.0:36096062): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:34.666 W/binder:30232_3(30232): type=1400 audit(0.0:36096064): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:34.698 W/binder:30232_3(30232): type=1400 audit(0.0:36096065): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:34.730 W/binder:30232_3(30232): type=1400 audit(0.0:36096066): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:35.662 W/binder:30232_4(30232): type=1400 audit(0.0:36096097): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:35.698 W/binder:30232_4(30232): type=1400 audit(0.0:36096099): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:35.730 W/binder:30232_4(30232): type=1400 audit(0.0:36096100): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:35.762 W/binder:30232_3(30232): type=1400 audit(0.0:36096101): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:36.666 W/binder:30232_3(30232): type=1400 audit(0.0:36096132): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:36.694 W/binder:30232_3(30232): type=1400 audit(0.0:36096133): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:36.730 W/binder:30232_4(30232): type=1400 audit(0.0:36096135): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:36.762 W/binder:30232_4(30232): type=1400 audit(0.0:36096136): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:36.790 W/Auth    (  923): [TokenResponseCallback] TokenResponse failed with exception [CONTEXT service_id=343 ]
+11-18 21:39:36.790 W/Auth    (  923): dkok: Failed to process request
+11-18 21:39:36.790 W/Auth    (  923): 	at dkor.a(:com.google.android.gms@263436035@26.34.36 (260400-981326859):23)
+11-18 21:39:36.790 W/Auth    (  923): 	at dksl.b(:com.google.android.gms@263436035@26.34.36 (260400-981326859):15)
+11-18 21:39:36.790 W/Auth    (  923): 	at dkso.b(:com.google.android.gms@263436035@26.34.36 (260400-981326859):23)
+11-18 21:39:36.790 W/Auth    (  923): 	at dktg.onFailed(:com.google.android.gms@263436035@26.34.36 (260400-981326859):13)
+11-18 21:39:36.790 W/Auth    (  923): 	at m1.ll.onFailed(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):3)
+11-18 21:39:36.790 W/Auth    (  923): 	at m1.kh.run(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):16)
+11-18 21:39:36.790 W/Auth    (  923): 	at bpof.d(:com.google.android.gms@263436035@26.34.36 (260400-981326859):50)
+11-18 21:39:36.790 W/Auth    (  923): 	at bpof.c(:com.google.android.gms@263436035@26.34.36 (260400-981326859):6)
+11-18 21:39:36.790 W/Auth    (  923): 	at bpof.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):33)
+11-18 21:39:36.790 W/Auth    (  923): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+11-18 21:39:36.790 W/Auth    (  923): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+11-18 21:39:36.790 W/Auth    (  923): 	at bpuf.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):8)
+11-18 21:39:36.790 W/Auth    (  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:36.790 W/Auth    (  923): Caused by: m1.ku: Exception in CronetUrlRequest: net::ERR_TIMED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+11-18 21:39:36.790 W/Auth    (  923): 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):74)
+11-18 21:39:37.135 W/Auth    (  923): [TokenResponseCallback] TokenResponse failed with exception [CONTEXT service_id=343 ]
+11-18 21:39:37.135 W/Auth    (  923): dkok: Failed to process request
+11-18 21:39:37.135 W/Auth    (  923): 	at dkor.a(:com.google.android.gms@263436035@26.34.36 (260400-981326859):23)
+11-18 21:39:37.135 W/Auth    (  923): 	at dksl.b(:com.google.android.gms@263436035@26.34.36 (260400-981326859):15)
+11-18 21:39:37.135 W/Auth    (  923): 	at dkso.b(:com.google.android.gms@263436035@26.34.36 (260400-981326859):23)
+11-18 21:39:37.135 W/Auth    (  923): 	at dktg.onFailed(:com.google.android.gms@263436035@26.34.36 (260400-981326859):13)
+11-18 21:39:37.135 W/Auth    (  923): 	at m1.ll.onFailed(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):3)
+11-18 21:39:37.135 W/Auth    (  923): 	at m1.kh.run(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):16)
+11-18 21:39:37.135 W/Auth    (  923): 	at bpof.d(:com.google.android.gms@263436035@26.34.36 (260400-981326859):50)
+11-18 21:39:37.135 W/Auth    (  923): 	at bpof.c(:com.google.android.gms@263436035@26.34.36 (260400-981326859):6)
+11-18 21:39:37.135 W/Auth    (  923): 	at bpof.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):33)
+11-18 21:39:37.135 W/Auth    (  923): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+11-18 21:39:37.135 W/Auth    (  923): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+11-18 21:39:37.135 W/Auth    (  923): 	at bpuf.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):8)
+11-18 21:39:37.135 W/Auth    (  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:37.135 W/Auth    (  923): Caused by: m1.ku: Exception in CronetUrlRequest: net::ERR_TIMED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+11-18 21:39:37.135 W/Auth    (  923): 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):74)
+11-18 21:39:37.292 W/Auth    (  923): [TokenResponseCallback] TokenResponse failed with exception [CONTEXT service_id=343 ]
+11-18 21:39:37.292 W/Auth    (  923): dkok: Failed to process request
+11-18 21:39:37.292 W/Auth    (  923): 	at dkor.a(:com.google.android.gms@263436035@26.34.36 (260400-981326859):23)
+11-18 21:39:37.292 W/Auth    (  923): 	at dksl.b(:com.google.android.gms@263436035@26.34.36 (260400-981326859):15)
+11-18 21:39:37.292 W/Auth    (  923): 	at dkso.b(:com.google.android.gms@263436035@26.34.36 (260400-981326859):23)
+11-18 21:39:37.292 W/Auth    (  923): 	at dktg.onFailed(:com.google.android.gms@263436035@26.34.36 (260400-981326859):13)
+11-18 21:39:37.292 W/Auth    (  923): 	at m1.ll.onFailed(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):3)
+11-18 21:39:37.292 W/Auth    (  923): 	at m1.kh.run(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):16)
+11-18 21:39:37.292 W/Auth    (  923): 	at bpof.d(:com.google.android.gms@263436035@26.34.36 (260400-981326859):50)
+11-18 21:39:37.292 W/Auth    (  923): 	at bpof.c(:com.google.android.gms@263436035@26.34.36 (260400-981326859):6)
+11-18 21:39:37.292 W/Auth    (  923): 	at bpof.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):33)
+11-18 21:39:37.292 W/Auth    (  923): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+11-18 21:39:37.292 W/Auth    (  923): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+11-18 21:39:37.292 W/Auth    (  923): 	at bpuf.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):8)
+11-18 21:39:37.292 W/Auth    (  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:37.292 W/Auth    (  923): Caused by: m1.ku: Exception in CronetUrlRequest: net::ERR_TIMED_OUT, ErrorCode=4, InternalErrorCode=-7, Retryable=true
+11-18 21:39:37.292 W/Auth    (  923): 	at org.chromium.net.impl.CronetUrlRequest.onError(:com.google.android.gms.dynamite_cronetdynamite@263436035@26.34.36 (260400-0):74)
+11-18 21:39:37.525 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:37.526 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:37.526 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:37.527 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@3a7204e ipAddress = /224.0.0.251
+11-18 21:39:37.529 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:37.530 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:37.530 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@454b56f ipAddress = /ff02::fb
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): Failed to send a multicast mDNS packet. [CONTEXT service_id=168 ]
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): java.io.IOException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:721)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:688)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.PlainDatagramSocketImpl.send(PlainDatagramSocketImpl.java:126)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.DatagramSocket.send(DatagramSocket.java:769)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at ifgb.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):101)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): Caused by: android.system.ErrnoException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendtoBytes(Native Method)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendto(Linux.java:274)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.BlockGuardOs.sendto(BlockGuardOs.java:398)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:686)
+11-18 21:39:37.531 E/AOSP-MdnsDiscoveryManag(  923): 	... 4 more
+11-18 21:39:37.533 W/AOSP-MdnsDiscoveryManag(  923): Error while decoding multicast packet (6167): 1 [CONTEXT service_id=168 ]
+11-18 21:39:37.694 W/binder:30232_8(30232): type=1400 audit(0.0:36096167): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:37.730 W/binder:30232_8(30232): type=1400 audit(0.0:36096168): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:37.762 W/binder:30232_8(30232): type=1400 audit(0.0:36096170): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:37.794 W/binder:30232_8(30232): type=1400 audit(0.0:36096171): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:37.906 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/946 (fetch/transfer)
+11-18 21:39:38.726 W/binder:30232_4(30232): type=1400 audit(0.0:36096202): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:38.762 W/binder:30232_4(30232): type=1400 audit(0.0:36096203): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:38.798 W/binder:30232_4(30232): type=1400 audit(0.0:36096205): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:38.830 W/binder:30232_4(30232): type=1400 audit(0.0:36096206): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:39.758 W/binder:30232_8(30232): type=1400 audit(0.0:36096239): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:39.794 W/binder:30232_8(30232): type=1400 audit(0.0:36096240): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:39.826 W/binder:30232_8(30232): type=1400 audit(0.0:36096241): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:39.862 W/binder:30232_4(30232): type=1400 audit(0.0:36096243): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:40.762 W/binder:30232_4(30232): type=1400 audit(0.0:36096274): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:40.794 W/binder:30232_4(30232): type=1400 audit(0.0:36096275): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:40.830 W/binder:30232_4(30232): type=1400 audit(0.0:36096276): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:40.858 W/binder:30232_4(30232): type=1400 audit(0.0:36096277): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:41.794 W/binder:30232_8(30232): type=1400 audit(0.0:36096310): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:41.826 W/binder:30232_8(30232): type=1400 audit(0.0:36096311): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:41.858 W/binder:30232_8(30232): type=1400 audit(0.0:36096312): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:41.894 W/binder:30232_8(30232): type=1400 audit(0.0:36096313): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:41.926 W/binder:30232_8(30232): type=1400 audit(0.0:36096314): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:42.826 W/binder:30232_8(30232): type=1400 audit(0.0:36096346): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:42.858 W/binder:30232_8(30232): type=1400 audit(0.0:36096347): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:42.890 W/binder:30232_8(30232): type=1400 audit(0.0:36096348): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:42.926 W/binder:30232_8(30232): type=1400 audit(0.0:36096349): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:42.958 W/binder:30232_8(30232): type=1400 audit(0.0:36096350): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:43.109 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/1102 (fetch/transfer)
+11-18 21:39:43.858 W/binder:30232_4(30232): type=1400 audit(0.0:36096382): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:43.894 W/binder:30232_4(30232): type=1400 audit(0.0:36096383): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:43.926 W/binder:30232_8(30232): type=1400 audit(0.0:36096384): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:43.958 W/binder:30232_4(30232): type=1400 audit(0.0:36096385): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:43.990 W/binder:30232_4(30232): type=1400 audit(0.0:36096386): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:44.582 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:44.583 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:44.583 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:44.583 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:44.583 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@358f35a ipAddress = /224.0.0.251
+11-18 21:39:44.585 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:44.586 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@8a1398b ipAddress = /ff02::fb
+11-18 21:39:44.586 W/AOSP-MdnsDiscoveryManag(  923): Error while decoding multicast packet (6168): 1 [CONTEXT service_id=168 ]
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): Failed to send a multicast mDNS packet. [CONTEXT service_id=168 ]
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): java.io.IOException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:721)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:688)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.PlainDatagramSocketImpl.send(PlainDatagramSocketImpl.java:126)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.DatagramSocket.send(DatagramSocket.java:769)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at ifgb.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):101)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): Caused by: android.system.ErrnoException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendtoBytes(Native Method)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendto(Linux.java:274)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.BlockGuardOs.sendto(BlockGuardOs.java:398)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:686)
+11-18 21:39:44.586 E/AOSP-MdnsDiscoveryManag(  923): 	... 4 more
+11-18 21:39:44.890 W/binder:30232_8(30232): type=1400 audit(0.0:36096418): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:44.922 W/binder:30232_8(30232): type=1400 audit(0.0:36096419): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:44.954 E/cmd     ( 9498): BBinder_init Processname  cmd  
+11-18 21:39:44.955 E/cmd     ( 9498): BBinder_init hasGetProcessName  cmd
+11-18 21:39:44.954 W/binder:30232_4(30232): type=1400 audit(0.0:36096420): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.969 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.971 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.971 I/System.out(30232): KPerf: AppLifecycleManager: App became invisible
+11-18 21:39:44.974 W/WindowOnBackDispatcher(30232): OnBackInvokedCallback is not enabled for the application.
+11-18 21:39:44.974 W/WindowOnBackDispatcher(30232): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+11-18 21:39:44.975 I/TypeUtils(30232): null
+11-18 21:39:44.979 I/TypeUtils(30232): null
+11-18 21:39:44.979 I/TypeUtils(30232): null
+11-18 21:39:44.980 I/TypeUtils(30232): null
+11-18 21:39:44.980 I/TypeUtils(30232): null
+11-18 21:39:44.980 I/AudioTrack(30232): pause(8584): 0x70306fb690 , prior state:STATE_ACTIVE, sessionId:61969, calling package is:com.phoenix.read
+11-18 21:39:44.980 D/AudioTrackShared(30232): this(0x71b0912450), mCblk(0x6faca01000), front(6386988), mIsOut 1, interrupt() FUTEX_WAKE
+11-18 21:39:44.980 I/TypeUtils(30232): null
+11-18 21:39:44.980 I/TypeUtils(30232): null
+11-18 21:39:44.980 I/TypeUtils(30232): null
+11-18 21:39:44.981 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.981 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.983 I/System.out(30232): KPerf: AppLifecycleManager: App became visible
+11-18 21:39:44.986 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/bookapi/read_history/update/v, request is response stream, do not intercept
+11-18 21:39:44.986 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:44.991 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/msgapi/getnewmsggroupcount/v, request is response stream, do not intercept
+11-18 21:39:44.991 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:44.991 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/msgapi/syncAll/v, request is response stream, do not intercept
+11-18 21:39:44.991 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:44.992 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/msgapi/syncAll/v, request is response stream, do not intercept
+11-18 21:39:44.992 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:44.990 W/binder:30232_4(30232): type=1400 audit(0.0:36096421): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:45.003 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/commerceapi/my_tab/info/v1/, request is response stream, do not intercept
+11-18 21:39:45.003 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.005 D/AudioManager(30232): getDevices, flags = 2
+11-18 21:39:45.009 D/FeatureInterceptor(30232): host: api.fqnovel.com, path: /luckycat/novel/v1/privilege/low_active_ad_free, request is response stream, do not intercept
+11-18 21:39:45.009 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.017 D/FeatureInterceptor(30232): tryAddRequestFeature: host - reading.snssdk.com, path - /reading/commerceapi/sidebar/game_entrance/v1/
+11-18 21:39:45.017 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.017 D/FeatureInterceptor(30232): tryAddRequestFeature: host - reading.snssdk.com, path - /reading/distribution/home/sidebar/v1/
+11-18 21:39:45.017 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.019 D/FeatureInterceptor(30232): tryAddRequestFeature: host - reading.snssdk.com, path - /reading/msgapi/getnewmsggroupcount/v:version/
+11-18 21:39:45.019 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.019 D/FeatureInterceptor(30232): tryAddRequestFeature: host - api.fqnovel.com, path - /luckycat/novel/v1/consume/consumption_strategy
+11-18 21:39:45.019 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.022 I/PlayerBase(30232): basePause() piid=69407
+11-18 21:39:45.023 V/PlayerBase(30232): baseStart() piid=69407 deviceId=[]
+11-18 21:39:45.024 I/AudioTrack(30232): start(8584): 0x70306fb690 , prior state:STATE_PAUSED,sessionId:61969, calling package is:com.phoenix.read
+11-18 21:39:45.026 D/FeatureInterceptor(30232): tryAddRequestFeature: host - feedback-c.zijieapi.com, path - /api/feedback/v1/newest_reply/
+11-18 21:39:45.027 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.040 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/ugc/writer_center/unread_count/v, request is response stream, do not intercept
+11-18 21:39:45.040 D/FeatureInterceptor(30232): diff: 1
+11-18 21:39:45.041 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/commerceapi/order/status/v1/, request is response stream, do not intercept
+11-18 21:39:45.041 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.064 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.066 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.066 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.067 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.067 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.067 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.067 I/System.out(30232): [PrefetchObserver] stop
+11-18 21:39:45.094 I/WifiScanner(  923): onFullResults
+11-18 21:39:45.103 I/TypeUtils(30232): null
+11-18 21:39:45.105 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/bookapi/read_history/update/v, request is response stream, do not intercept
+11-18 21:39:45.105 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.199 I/TypeUtils(30232): null
+11-18 21:39:45.203 D/FeatureInterceptor(30232): host: reading.snssdk.com, path: /reading/msgapi/getnewmsggroupcount/v, request is response stream, do not intercept
+11-18 21:39:45.203 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:45.214 I/System.out(30232): KmpNetworkManager, reportOK
+11-18 21:39:45.304 W/HWUI    (30232): Image decoding logging dropped!
+11-18 21:39:45.304 W/HWUI    (30232): Image decoding logging dropped!
+11-18 21:39:45.304 W/HWUI    (30232): Image decoding logging dropped!
+11-18 21:39:45.305 W/HWUI    (30232): Image decoding logging dropped!
+11-18 21:39:45.418 I/System.out(30232): KmpNetworkManager, reportOK
+11-18 21:39:45.428 I/System.out(30232): KmpNetworkManager, reportOK
+11-18 21:39:45.430 I/System.out(30232): KmpNetworkManager, reportOK
+11-18 21:39:45.934 W/binder:30232_3(30232): type=1400 audit(0.0:36096468): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:45.958 W/binder:30232_3(30232): type=1400 audit(0.0:36096469): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:45.986 W/binder:30232_3(30232): type=1400 audit(0.0:36096470): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:46.018 W/binder:30232_3(30232): type=1400 audit(0.0:36096471): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:46.042 W/binder:30232_3(30232): type=1400 audit(0.0:36096472): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:46.974 W/binder:30232_3(30232): type=1400 audit(0.0:36096503): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:47.006 W/binder:30232_3(30232): type=1400 audit(0.0:36096504): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:47.038 W/binder:30232_3(30232): type=1400 audit(0.0:36096505): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:47.038 W/binder:30232_3(30232): type=1400 audit(0.0:36096506): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:47.074 W/binder:30232_3(30232): type=1400 audit(0.0:36096507): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:48.006 W/binder:30232_3(30232): type=1400 audit(0.0:36096538): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:48.020 E/gcblocker(30232): too long GC blocking: 3000
+11-18 21:39:48.020 E/gcblocker(30232): gc block end, 509278493,3011
+11-18 21:39:48.038 W/binder:30232_3(30232): type=1400 audit(0.0:36096539): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:48.054 W/binder:30232_3(30232): type=1400 audit(0.0:36096540): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:48.074 W/binder:30232_3(30232): type=1400 audit(0.0:36096541): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:48.106 W/binder:30232_3(30232): type=1400 audit(0.0:36096542): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:48.133 I/om.phoenix.read(30232): vart_dgc, 8192KB,32MB,0.5
+11-18 21:39:48.133 I/om.phoenix.read(30232): Background young concurrent copying GC freed 115MB AllocSpace bytes, 151(0B) LOS objects, 48% free, 100MB(30MB_2304KB)/194MB, 4Fd, itvl 35.803s, cpu 107.293ms, paused 1.577ms,107us total 112.578ms
+11-18 21:39:48.250 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/1256 (fetch/transfer)
+11-18 21:39:48.367 I/MMKV    (28709): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [network_update] has flag [0]
+11-18 21:39:48.367 I/MMKV    (28709): <MemoryFile.cpp:98::open> open fd[0x82], /data/user_de/0/com.vivo.aiengine/files/mmkv/network_update
+11-18 21:39:48.367 I/MMKV    (28709): <MemoryFile.cpp:203::mmap> mmap to address [0x72961fc000], oldPtr [0x0], [/data/user_de/0/com.vivo.aiengine/files/mmkv/network_update]
+11-18 21:39:48.367 I/MMKV    (28709): <MMKV_IO.cpp:84::loadFromFile> loading [network_update] with 5640 actual size, file size 8192, InterProcess 0, meta info version:4
+11-18 21:39:48.367 I/MMKV    (28709): <MMKV_IO.cpp:89::loadFromFile> loading [network_update] with crc 2370414176 sequence 53 version 4
+11-18 21:39:48.367 I/MMKV    (28709): <MMKV_IO.cpp:133::loadFromFile> loaded [network_update] with 4 key-values
+11-18 21:39:48.368 I/MMKV    (28709): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [location_report_switch] has flag [0]
+11-18 21:39:48.368 I/MMKV    (28709): <MemoryFile.cpp:98::open> open fd[0x1e2], /data/user_de/0/com.vivo.aiengine/files/mmkv/location_report_switch
+11-18 21:39:48.368 I/MMKV    (28709): <MemoryFile.cpp:203::mmap> mmap to address [0x729620f000], oldPtr [0x0], [/data/user_de/0/com.vivo.aiengine/files/mmkv/location_report_switch]
+11-18 21:39:48.368 I/MMKV    (28709): <MMKV_IO.cpp:84::loadFromFile> loading [location_report_switch] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+11-18 21:39:48.368 I/MMKV    (28709): <MMKV_IO.cpp:133::loadFromFile> loaded [location_report_switch] with 0 key-values
+11-18 21:39:48.407 W/Choreographer(30232): Frame time is 0.044856 ms in the future!  Check that graphics HAL is generating vsync timestamps using the correct timebase.
+11-18 21:39:48.445 I/m.vivo.aiengine(28709): Explicit concurrent copying GC freed 3691KB AllocSpace bytes, 14(408KB) LOS objects, 49% free, 13MB(2412KB_668KB)/26MB, 2, itvl 88.984s, cpu 52.998ms, paused 41us,44us total 53.557ms
+11-18 21:39:49.038 W/binder:30232_3(30232): type=1400 audit(0.0:36096574): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:49.070 W/binder:30232_3(30232): type=1400 audit(0.0:36096575): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:49.070 W/binder:30232_3(30232): type=1400 audit(0.0:36096576): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:49.106 W/binder:30232_3(30232): type=1400 audit(0.0:36096577): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:49.138 W/binder:30232_3(30232): type=1400 audit(0.0:36096578): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:49.337 D/AudioManager(30232): getDevices, flags = 2
+11-18 21:39:49.340 D/FeatureInterceptor(30232): tryAddRequestFeature: host - log.snssdk.com, path - /service/2/app_log/
+11-18 21:39:49.340 D/FeatureInterceptor(30232): diff: 0
+11-18 21:39:49.435 D/AudioManager(30232): getDevices, flags = 3
+11-18 21:39:49.436 I/AudioManager(30232): In isBluetoothScoOn(), calling application: com.phoenix.read
+11-18 21:39:49.436 D/AudioManager(30232): isBluetoothScoOn()=false calling application: com.phoenix.read
+11-18 21:39:49.436 D/AudioManager(30232): isBluetoothA2dpOn()false
+11-18 21:39:49.596 D/FeatureInterceptor(30232): tryAddRequestFeature: host - log.snssdk.com, path - /service/2/app_log/
+11-18 21:39:49.596 D/FeatureInterceptor(30232): diff: 1
+11-18 21:39:50.015 I/AidlLazyServiceRegistrar( 8026): Process has 0 (of 1 available) client(s) in use after notification artd has clients: 0
+11-18 21:39:50.015 I/AidlLazyServiceRegistrar( 8026): Trying to shut down the service. No clients in use for any service in process.
+11-18 21:39:50.016 I/AidlLazyServiceRegistrar( 8026): Unregistered all clients and exiting
+11-18 21:39:50.070 W/binder:30232_6(30232): type=1400 audit(0.0:36096609): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:50.090 W/binder:30232_6(30232): type=1400 audit(0.0:36096610): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:50.106 W/binder:30232_6(30232): type=1400 audit(0.0:36096611): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:50.138 W/binder:30232_6(30232): type=1400 audit(0.0:36096612): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:50.170 W/binder:30232_6(30232): type=1400 audit(0.0:36096613): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:51.102 W/binder:30232_6(30232): type=1400 audit(0.0:36096646): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:51.102 W/binder:30232_6(30232): type=1400 audit(0.0:36096647): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:51.138 W/binder:30232_6(30232): type=1400 audit(0.0:36096648): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:51.170 W/binder:30232_6(30232): type=1400 audit(0.0:36096649): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:51.202 W/binder:30232_6(30232): type=1400 audit(0.0:36096650): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:51.431 I/MMKV    (28709): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [space_engine] has flag [0]
+11-18 21:39:51.431 I/MMKV    (28709): <MemoryFile.cpp:98::open> open fd[0x1e8], /data/user_de/0/com.vivo.aiengine/files/mmkv/space_engine
+11-18 21:39:51.431 I/MMKV    (28709): <MemoryFile.cpp:203::mmap> mmap to address [0x72961fa000], oldPtr [0x0], [/data/user_de/0/com.vivo.aiengine/files/mmkv/space_engine]
+11-18 21:39:51.431 I/MMKV    (28709): <MMKV_IO.cpp:84::loadFromFile> loading [space_engine] with 4640 actual size, file size 8192, InterProcess 0, meta info version:4
+11-18 21:39:51.431 I/MMKV    (28709): <MMKV_IO.cpp:89::loadFromFile> loading [space_engine] with crc 3150492600 sequence 18975 version 4
+11-18 21:39:51.431 I/MMKV    (28709): <MMKV_IO.cpp:133::loadFromFile> loaded [space_engine] with 27 key-values
+11-18 21:39:52.106 W/binder:30232_7(30232): type=1400 audit(0.0:36096681): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:52.106 W/binder:30232_7(30232): type=1400 audit(0.0:36096682): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:52.134 W/binder:30232_7(30232): type=1400 audit(0.0:36096683): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:52.170 W/binder:30232_7(30232): type=1400 audit(0.0:36096684): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:52.202 W/binder:30232_6(30232): type=1400 audit(0.0:36096685): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:53.122 W/binder:30232_6(30232): type=1400 audit(0.0:36096716): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:53.138 W/binder:30232_6(30232): type=1400 audit(0.0:36096717): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:53.170 W/binder:30232_6(30232): type=1400 audit(0.0:36096718): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:53.202 W/binder:30232_6(30232): type=1400 audit(0.0:36096719): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:53.234 W/binder:30232_6(30232): type=1400 audit(0.0:36096720): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:53.517 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/1414 (fetch/transfer)
+11-18 21:39:54.134 W/binder:30232_4(30232): type=1400 audit(0.0:36096750): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:54.134 W/binder:30232_4(30232): type=1400 audit(0.0:36096751): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:54.166 W/binder:30232_4(30232): type=1400 audit(0.0:36096752): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:54.202 W/binder:30232_4(30232): type=1400 audit(0.0:36096753): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:54.234 W/binder:30232_4(30232): type=1400 audit(0.0:36096754): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:55.186 W/binder:30232_6(30232): type=1400 audit(0.0:36096788): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:55.202 W/binder:30232_6(30232): type=1400 audit(0.0:36096789): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:55.234 W/binder:30232_4(30232): type=1400 audit(0.0:36096790): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:55.266 W/binder:30232_4(30232): type=1400 audit(0.0:36096791): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:55.298 W/binder:30232_4(30232): type=1400 audit(0.0:36096792): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:56.139 E/gcblocker(30232): too long GC blocking: 3000
+11-18 21:39:56.139 E/gcblocker(30232): gc block end, 509286617,3006
+11-18 21:39:56.218 W/binder:30232_6(30232): type=1400 audit(0.0:36096824): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:56.234 W/binder:30232_6(30232): type=1400 audit(0.0:36096825): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:56.266 W/binder:30232_6(30232): type=1400 audit(0.0:36096826): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:56.298 W/binder:30232_6(30232): type=1400 audit(0.0:36096827): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:56.330 W/binder:30232_6(30232): type=1400 audit(0.0:36096828): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:56.437 I/MMKV    (28709): <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [status_engine] has flag [0]
+11-18 21:39:56.438 I/MMKV    (28709): <MemoryFile.cpp:98::open> open fd[0x1f2], /data/user_de/0/com.vivo.aiengine/files/mmkv/status_engine
+11-18 21:39:56.439 I/MMKV    (28709): <MemoryFile.cpp:203::mmap> mmap to address [0x7296201000], oldPtr [0x0], [/data/user_de/0/com.vivo.aiengine/files/mmkv/status_engine]
+11-18 21:39:56.439 I/MMKV    (28709): <MMKV_IO.cpp:84::loadFromFile> loading [status_engine] with 2130 actual size, file size 4096, InterProcess 0, meta info version:4
+11-18 21:39:56.439 I/MMKV    (28709): <MMKV_IO.cpp:89::loadFromFile> loading [status_engine] with crc 2528374265 sequence 437 version 4
+11-18 21:39:56.440 I/MMKV    (28709): <MMKV_IO.cpp:133::loadFromFile> loaded [status_engine] with 13 key-values
+11-18 21:39:57.234 W/binder:30232_4(30232): type=1400 audit(0.0:36096860): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:57.266 W/binder:30232_4(30232): type=1400 audit(0.0:36096861): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:57.298 W/binder:30232_4(30232): type=1400 audit(0.0:36096862): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:57.330 W/binder:30232_4(30232): type=1400 audit(0.0:36096863): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:57.382 W/binder:30232_4(30232): type=1400 audit(0.0:36096864): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:57.543 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:57.545 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:57.546 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:57.546 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@5f251bd ipAddress = /224.0.0.251
+11-18 21:39:57.547 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:57.557 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:39:57.558 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@24293b2 ipAddress = /ff02::fb
+11-18 21:39:57.558 W/AOSP-MdnsDiscoveryManag(  923): Error while decoding multicast packet (6169): 1 [CONTEXT service_id=168 ]
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): Failed to send a multicast mDNS packet. [CONTEXT service_id=168 ]
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): java.io.IOException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:721)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:688)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.PlainDatagramSocketImpl.send(PlainDatagramSocketImpl.java:126)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.DatagramSocket.send(DatagramSocket.java:769)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at ifgb.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):101)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): Caused by: android.system.ErrnoException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendtoBytes(Native Method)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendto(Linux.java:274)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.BlockGuardOs.sendto(BlockGuardOs.java:398)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:686)
+11-18 21:39:57.560 E/AOSP-MdnsDiscoveryManag(  923): 	... 4 more
+11-18 21:39:58.250 W/binder:30232_4(30232): type=1400 audit(0.0:36096896): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:58.270 W/binder:30232_6(30232): type=1400 audit(0.0:36096897): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:58.298 W/binder:30232_6(30232): type=1400 audit(0.0:36096898): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:58.354 W/binder:30232_6(30232): type=1400 audit(0.0:36096899): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:58.366 W/binder:30232_6(30232): type=1400 audit(0.0:36096900): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:58.377 I/MMKV    (28709): <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
+11-18 21:39:58.377 I/MMKV    (28709): <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [network_update]
+11-18 21:39:58.378 I/MMKV    (28709): <MemoryFile.cpp:104::close> closing fd[0x82], /data/user_de/0/com.vivo.aiengine/files/mmkv/network_update
+11-18 21:39:58.378 I/MMKV    (28709): <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
+11-18 21:39:58.388 I/MMKV    (28709): <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [location_report_switch]
+11-18 21:39:58.389 I/MMKV    (28709): <MemoryFile.cpp:104::close> closing fd[0x1e2], /data/user_de/0/com.vivo.aiengine/files/mmkv/location_report_switch
+11-18 21:39:58.750 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/1571 (fetch/transfer)
+11-18 21:39:59.282 W/binder:30232_4(30232): type=1400 audit(0.0:36096931): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:59.298 W/binder:30232_4(30232): type=1400 audit(0.0:36096932): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:59.346 W/binder:30232_6(30232): type=1400 audit(0.0:36096933): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:59.366 W/binder:30232_4(30232): type=1400 audit(0.0:36096934): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:39:59.398 W/binder:30232_4(30232): type=1400 audit(0.0:36096935): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:00.310 W/binder:30232_6(30232): type=1400 audit(0.0:36096968): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:00.330 W/binder:30232_4(30232): type=1400 audit(0.0:36096969): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:00.378 W/binder:30232_4(30232): type=1400 audit(0.0:36096970): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:00.410 W/binder:30232_4(30232): type=1400 audit(0.0:36096971): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:00.446 W/binder:30232_4(30232): type=1400 audit(0.0:36096972): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:01.346 W/binder:30232_6(30232): type=1400 audit(0.0:36097004): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:01.378 W/binder:30232_6(30232): type=1400 audit(0.0:36097005): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:01.410 W/binder:30232_6(30232): type=1400 audit(0.0:36097006): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:01.432 I/MMKV    (28709): <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
+11-18 21:40:01.436 I/MMKV    (28709): <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [space_engine]
+11-18 21:40:01.437 I/MMKV    (28709): <MemoryFile.cpp:104::close> closing fd[0x1e8], /data/user_de/0/com.vivo.aiengine/files/mmkv/space_engine
+11-18 21:40:01.446 W/binder:30232_6(30232): type=1400 audit(0.0:36097007): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:01.478 W/binder:30232_6(30232): type=1400 audit(0.0:36097008): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:02.378 W/binder:30232_6(30232): type=1400 audit(0.0:36097039): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:02.414 W/binder:30232_4(30232): type=1400 audit(0.0:36097040): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:02.446 W/binder:30232_4(30232): type=1400 audit(0.0:36097041): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:02.478 W/binder:30232_6(30232): type=1400 audit(0.0:36097042): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:02.510 W/binder:30232_6(30232): type=1400 audit(0.0:36097043): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:03.410 W/binder:30232_6(30232): type=1400 audit(0.0:36097074): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:03.446 W/binder:30232_4(30232): type=1400 audit(0.0:36097075): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:03.478 W/binder:30232_4(30232): type=1400 audit(0.0:36097076): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:03.510 W/binder:30232_4(30232): type=1400 audit(0.0:36097077): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:03.883 D/BufferPoolAccessor2.0(30232): bufferpool2 0x7130434dd8 : 8(41918464 size) total buffers - 8(41918464 size) used buffers - 0/8 (recycle/alloc) - 8/1725 (fetch/transfer)
+11-18 21:40:04.442 W/binder:30232_4(30232): type=1400 audit(0.0:36097109): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:04.478 W/binder:30232_4(30232): type=1400 audit(0.0:36097111): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:04.506 W/binder:30232_4(30232): type=1400 audit(0.0:36097112): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:04.546 W/binder:30232_4(30232): type=1400 audit(0.0:36097113): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:04.591 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:40:04.592 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:40:04.593 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:40:04.593 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:40:04.593 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@2774cb9 ipAddress = /224.0.0.251
+11-18 21:40:04.598 W/AOSP-MdnsDiscoveryManag(  923): Error while decoding multicast packet (6170): 1 [CONTEXT service_id=168 ]
+11-18 21:40:04.598 I/AOSP-MdnsDiscoveryManag(  923): (REDACTED) %s
+11-18 21:40:04.599 I/System.out(  923): DatagramSocket p = java.net.DatagramPacket@64238fe ipAddress = /ff02::fb
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): Failed to send a multicast mDNS packet. [CONTEXT service_id=168 ]
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): java.io.IOException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.maybeThrowAfterSendto(IoBridge.java:721)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:688)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.PlainDatagramSocketImpl.send(PlainDatagramSocketImpl.java:126)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at java.net.DatagramSocket.send(DatagramSocket.java:769)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at ifgb.run(:com.google.android.gms@263436035@26.34.36 (260400-981326859):101)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at java.lang.Thread.run(Thread.java:1149)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): Caused by: android.system.ErrnoException: sendto failed: ENETUNREACH (Network is unreachable)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendtoBytes(Native Method)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.Linux.sendto(Linux.java:274)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.BlockGuardOs.sendto(BlockGuardOs.java:398)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.ForwardingOs.sendto(ForwardingOs.java:723)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	at libcore.io.IoBridge.sendto(IoBridge.java:686)
+11-18 21:40:04.600 E/AOSP-MdnsDiscoveryManag(  923): 	... 4 more
+11-18 21:40:05.474 W/binder:30232_7(30232): type=1400 audit(0.0:36097144): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:05.506 W/binder:30232_7(30232): type=1400 audit(0.0:36097145): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:05.542 W/binder:30232_6(30232): type=1400 audit(0.0:36097147): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:05.574 W/binder:30232_7(30232): type=1400 audit(0.0:36097148): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:06.445 I/MMKV    (28709): <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
+11-18 21:40:06.445 I/MMKV    (28709): <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [status_engine]
+11-18 21:40:06.445 I/MMKV    (28709): <MemoryFile.cpp:104::close> closing fd[0x1f2], /data/user_de/0/com.vivo.aiengine/files/mmkv/status_engine
+11-18 21:40:06.506 W/binder:30232_6(30232): type=1400 audit(0.0:36097179): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:06.542 W/binder:30232_6(30232): type=1400 audit(0.0:36097180): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:06.574 W/binder:30232_6(30232): type=1400 audit(0.0:36097182): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:06.610 W/binder:30232_6(30232): type=1400 audit(0.0:36097183): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:07.542 W/binder:30232_7(30232): type=1400 audit(0.0:36097216): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:07.574 W/binder:30232_7(30232): type=1400 audit(0.0:36097217): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:07.606 W/binder:30232_7(30232): type=1400 audit(0.0:36097218): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read
+11-18 21:40:07.638 W/binder:30232_7(30232): type=1400 audit(0.0:36097220): avc:  denied  { ioctl } for  path="/proc/fas/render" dev="proc" ino=4026532244 ioctlcmd=0x6609 scontext=u:r:untrusted_app:s0:c27,c257,c512,c768 tcontext=u:object_r:proc_fas:s0 tclass=file permissive=0 app=com.phoenix.read

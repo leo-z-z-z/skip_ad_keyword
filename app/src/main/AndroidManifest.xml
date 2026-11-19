@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- 严禁声明 INTERNET 权限，确保纯本地离线运行，无任何联网能力 -->
+    <!-- 网络权限：广告 SDK 必需（国内穿山甲/海外 AdMob+MAX 均需） -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <!-- 前台服务/通知权限：保持原有功能 -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
@@ -17,6 +23,15 @@
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent>
+        <!-- 穿山甲需要查询浏览器/应用市场包名 -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="http" />
+        </intent>
     </queries>
 
     <application
@@ -27,10 +42,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DramaAssist"
         android:enabled="true"
-        android:exported="false">
+        android:exported="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        tools:replace="android:allowBackup,android:networkSecurityConfig">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.example.dramaassist.MainActivity"
             android:exported="true"
             android:theme="@style/Theme.DramaAssist"
             android:launchMode="singleTop"
@@ -43,7 +60,7 @@
 
         <!-- 无障碍服务声明，严格遵循 Android 官方规范 -->
         <service
-            android:name=".AdSkipAccessibilityService"
+            android:name="com.example.dramaassist.AdSkipAccessibilityService"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
             android:enabled="true"
             android:exported="false">
@@ -54,6 +71,25 @@
                 android:name="android.accessibilityservice"
                 android:resource="@xml/accessibility_service_config" />
         </service>
+
+        <!-- ===== 广告 SDK 元数据配置 ===== -->
+        <!-- 穿山甲 App ID（国内版，正式上线时替换为真实 ID） -->
+        <meta-data
+            android:name="com.bytedance.sdk.openadsdk.APP_ID"
+            android:value="YOUR_PANGLE_APP_ID"
+            tools:replace="android:value" />
+
+        <!-- AdMob App ID（海外版，正式上线时替换为真实 ID） -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="YOUR_ADMOB_APP_ID"
+            tools:replace="android:value" />
+
+        <!-- AppLovin MAX SDK Key（海外聚合，正式上线时替换） -->
+        <meta-data
+            android:name="applovin.sdk.key"
+            android:value="YOUR_MAX_SDK_KEY"
+            tools:replace="android:value" />
 
     </application>
 

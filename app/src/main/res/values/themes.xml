@@ -1,9 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.DramaAssist" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="Theme.DramaAssist" parent="Theme.Material3.Light.NoActionBar">
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
         <item name="colorAccent">@color/colorAccent</item>
         <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorBackground</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <!-- 基础字体：Noto Sans（覆盖拉丁文、越南文等） -->
+        <item name="android:fontFamily">@font/notosans</item>
+        <item name="fontFamily">@font/notosans</item>
+        <!-- RTL support -->
+        <item name="android:layoutDirection">locale</item>
+        <item name="android:textDirection">locale</item>
+    </style>
+
+    <!-- Thai font override: 使用 Noto Sans Thai 确保泰文正常渲染 -->
+    <style name="Theme.DramaAssist.Thai" parent="Theme.DramaAssist">
+        <item name="android:fontFamily">@font/notosansthai</item>
+        <item name="fontFamily">@font/notosansthai</item>
+    </style>
+
+    <!-- Traditional Chinese font override: 使用 Noto Sans TC 确保繁体正常渲染 -->
+    <style name="Theme.DramaAssist.ChineseTraditional" parent="Theme.DramaAssist">
+        <item name="android:fontFamily">@font/notosanstc</item>
+        <item name="fontFamily">@font/notosanstc</item>
+    </style>
+
+    <!-- Simplified Chinese font override: 使用 Noto Sans SC 确保简体正常渲染 -->
+    <style name="Theme.DramaAssist.ChineseSimplified" parent="Theme.DramaAssist">
+        <item name="android:fontFamily">@font/notosanssc</item>
+        <item name="fontFamily">@font/notosanssc</item>
     </style>
 </resources>

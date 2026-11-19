@@ -19,7 +19,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="20dp">
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="20dp">
 
             <!-- ============ 顶部标题区 ============ -->
             <LinearLayout
@@ -28,13 +31,36 @@
                 android:orientation="vertical"
                 android:layout_marginBottom="20dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/app_name"
-                    android:textSize="28sp"
-                    android:textStyle="bold"
-                    android:textColor="@color/colorTextPrimary" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/app_name"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+
+                    <TextView
+                        android:id="@+id/btnLanguage"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/bg_language_button"
+                        android:contentDescription="@string/language_selector"
+                        android:gravity="center"
+                        android:text="@string/language_short_label"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorPrimary"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -44,6 +70,14 @@
                     android:textSize="14sp"
                     android:textColor="@color/colorTextSecondary" />
             </LinearLayout>
+
+            <!-- ============ 广告奖励倒计时横幅 ============ -->
+            <com.example.dramaassist.ad_reward.ui.CountdownBanner
+                android:id="@+id/countdownBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone" />
 
             <!-- ============ 卡片1：无障碍服务授权状态 ============ -->
             <LinearLayout
@@ -55,11 +89,19 @@
                 android:layout_marginBottom="16dp"
                 android:elevation="2dp">
 
+                <!-- 状态行：图标 + 文本 -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
+
+                    <ImageView
+                        android:id="@+id/ivAccessibilityIcon"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginEnd="8dp"
+                        android:contentDescription="@null" />
 
                     <TextView
                         android:id="@+id/tvAccessibilityStatus"
@@ -69,34 +111,45 @@
                         android:textSize="16sp"
                         android:textStyle="bold"
                         android:textColor="@color/colorTextPrimary" />
-
-                    <Button
-                        android:id="@+id/btnOpenAccessibility"
-                        style="?android:attr/borderlessButtonStyle"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_gravity="end"
-                        android:textColor="@color/colorPrimary"
-                        android:text="@string/go_settings" />
-
-                    <ImageButton
-                        android:id="@+id/btnCopyLogsIcon"
-                        android:layout_width="13dp"
-                        android:layout_height="13dp"
-                        android:layout_marginStart="2dp"
-                        android:background="?attr/selectableItemBackgroundBorderless"
-                        android:contentDescription="@string/copy_logs_icon_desc"
-                        android:src="@drawable/ic_copy_logs"
-                        android:scaleType="fitCenter" />
                 </LinearLayout>
 
+                <!-- 主行动按钮（未开启时显示） -->
+                <Button
+                    android:id="@+id/btnOpenAccessibility"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_primary_button"
+                    android:text="@string/open_accessibility"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextOnPrimary"
+                    android:visibility="gone" />
+
+                <!-- 已开启态提示（开启时显示） -->
                 <TextView
+                    android:id="@+id/tvAccessibilityEnabled"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:background="@drawable/bg_outline_button"
+                    android:text="@string/accessibility_enabled"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorSuccess"
+                    android:visibility="gone" />
+
+                <!-- 关键提示：白名单/自启动 -->
+                <TextView
+                    android:id="@+id/tvAccessibilityHint"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="@string/accessibility_guide"
-                    android:textSize="13sp"
-                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="10dp"
+                    android:drawableStart="@drawable/ic_info_outline"
+                    android:drawablePadding="6dp"
+                    android:text="@string/accessibility_hint"
+                    android:textSize="12sp"
                     android:textColor="@color/colorTextSecondary" />
 
                 <!-- 可折叠：使用说明与合规声明 -->
@@ -110,15 +163,15 @@
                     android:clickable="true"
                     android:focusable="true"
                     android:background="?attr/selectableItemBackground"
-                    android:paddingTop="6dp"
-                    android:paddingBottom="6dp">
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
 
                     <TextView
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="@string/guide_toggle_title"
-                        android:textSize="14sp"
+                        android:textSize="13sp"
                         android:textStyle="bold"
                         android:textColor="@color/colorPrimary" />
 
@@ -127,7 +180,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/guide_expand"
-                        android:textSize="13sp"
+                        android:textSize="12sp"
                         android:textColor="@color/colorPrimary" />
                 </LinearLayout>
 
@@ -230,7 +283,8 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:orientation="horizontal"
-                        android:paddingEnd="4dp" />
+                        android:paddingStart="2dp"
+                        android:paddingEnd="2dp" />
                 </HorizontalScrollView>
 
                 <TextView
@@ -346,13 +400,13 @@
                                 android:textColor="@color/colorSceneHint" />
                         </LinearLayout>
 
-                        <androidx.appcompat.widget.SwitchCompat
-                            android:id="@+id/swInstantEnabled"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:checked="true"
-                            app:thumbTint="@color/switch_purple"
-                            app:trackTint="@color/switch_purple" />
+<androidx.appcompat.widget.SwitchCompat
+                                android:id="@+id/swInstantEnabled"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="false"
+                                app:thumbTint="@color/switch_thumb_instant_list"
+                                app:trackTint="@color/switch_track_instant_list" />
                     </LinearLayout>
 
                     <LinearLayout
@@ -469,9 +523,9 @@
                             android:id="@+id/swCountdownEnabled"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:checked="true"
-                            app:thumbTint="@color/switch_orange"
-                            app:trackTint="@color/switch_orange" />
+                            android:checked="false"
+                            app:thumbTint="@color/switch_thumb_countdown_list"
+                            app:trackTint="@color/switch_track_countdown_list" />
                     </LinearLayout>
 
                     <!-- 注意说明：提示型规则已能完成跳过时，无需开启倒计时规则 -->

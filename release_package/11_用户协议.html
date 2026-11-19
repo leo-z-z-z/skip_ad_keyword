@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!--
+  发布前核对清单（此注释不会在页面显示）：
+  1. 替换所有 【请填写：...】 占位内容（运营主体、邮箱、域名、ICP 备案号、地址、电话、日期）。
+  2. 核对“广告奖励规则”与最终代码一致：第 1 个广告=12 小时，第 2 个广告=累计 24 小时，失败降级=1 小时临时通行（见 AdRewardManager.kt / AdConfig.kt）。
+  3. 部署为 HTTPS 页面，并把应用内 strings.xml 的 url_user_agreement 指向该地址。
+  4. 本《用户协议》需与《隐私政策》成对展示，首次启动弹窗两个链接均须可点击。
+-->
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户协议 - 短剧自动助手</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "MiSans", "Microsoft YaHei", sans-serif;
+            line-height: 1.75;
+            color: #1f2430;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 24px 16px 60px;
+            background: #f7f8fa;
+        }
+        .container { background: #fff; border-radius: 14px; padding: 36px 40px; box-shadow: 0 2px 16px rgba(0,0,0,0.05); }
+        h1 { font-size: 26px; font-weight: 700; color: #111; margin: 0 0 10px; text-align: center; }
+        .meta { text-align: center; color: #5b6270; font-size: 14px; margin-bottom: 26px; padding-bottom: 18px; border-bottom: 1px solid #eceef2; }
+        h2 { font-size: 18px; font-weight: 700; color: #111; margin: 34px 0 12px; padding-left: 11px; border-left: 4px solid #2f6fd0; }
+        h3 { font-size: 15.5px; font-weight: 650; color: #2b3140; margin: 22px 0 8px; }
+        p, li { font-size: 15px; color: #333947; margin: 8px 0; }
+        ul, ol { padding-left: 22px; }
+        strong { color: #1a1f2b; }
+        .notice { background: #fff7e6; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #f5a623; margin: 16px 0; font-size: 14px; }
+        .important { background: #fdf1f0; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #e05a52; margin: 16px 0; font-size: 14px; }
+        .info { background: #eef4fd; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #2f6fd0; margin: 16px 0; font-size: 14px; }
+        .table-wrap { overflow-x: auto; margin: 14px 0; }
+        table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 520px; }
+        th, td { padding: 9px 11px; border: 1px solid #e5e8ee; text-align: left; vertical-align: top; line-height: 1.6; }
+        th { background: #f4f6fa; font-weight: 650; color: #2b3140; white-space: nowrap; }
+        tr:nth-child(even) td { background: #fbfcfd; }
+        .toc { background: #f7f9fc; padding: 16px 20px; border-radius: 10px; margin-bottom: 26px; }
+        .toc h3 { margin: 0 0 8px; font-size: 15px; }
+        .toc ol { margin: 0; padding-left: 20px; columns: 2; }
+        .toc li { margin: 3px 0; font-size: 14px; }
+        .toc a { color: #2f6fd0; text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        a { color: #2f6fd0; text-decoration: none; word-break: break-all; }
+        a:hover { text-decoration: underline; }
+        code { background: #f1f3f7; padding: 1px 5px; border-radius: 4px; font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; }
+        .ph { background: #fff2cc; color: #8a5a00; padding: 1px 5px; border-radius: 4px; font-weight: 600; }
+        .footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid #eceef2; color: #8a909c; font-size: 13px; text-align: center; }
+        @media (max-width: 600px) { .container { padding: 22px 18px; } .toc ol { columns: 1; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>用户协议</h1>
+    <div class="meta">
+        应用名称：短剧自动助手（Drama Auto Assist）<br>
+        包名：<code>com.example.dramaassist</code>（国内版：<code>com.example.dramaassist.cn</code>）<br>
+        版本：1.0.0　|　生效日期：<span class="ph">【请填写：生效日期】</span>　|　最后更新：<span class="ph">【请填写：更新日期】</span>
+    </div>
+
+    <div class="notice">
+        <strong>发布前必读：</strong>文中高亮的 <span class="ph">【请填写：…】</span> 为占位内容，正式发布前必须替换为真实信息并删除本提示。本协议的“广告奖励规则”须与最终上架版本保持一致。
+    </div>
+
+    <div class="info">
+        <strong>特别提示：</strong>您在使用本应用前，应当完整阅读并充分理解本协议全部条款，特别是加粗及底色提示的部分（第 4、5、6、9 条）。您点击“同意并继续”或继续使用本应用，即表示您已阅读、理解并同意接受本协议及《隐私政策》的约束。若您不同意，请勿使用本应用。
+    </div>
+
+    <div class="toc">
+        <h3>目录</h3>
+        <ol>
+            <li><a href="#s1">协议的适用与接受</a></li>
+            <li><a href="#s2">服务说明</a></li>
+            <li><a href="#s3">用户资格与账号</a></li>
+            <li><a href="#s4">用户行为规范</a></li>
+            <li><a href="#s5">广告奖励与权益规则</a></li>
+            <li><a href="#s6">无障碍服务使用规范</a></li>
+            <li><a href="#s7">知识产权</a></li>
+            <li><a href="#s8">第三方服务</a></li>
+            <li><a href="#s9">免责声明与责任限制</a></li>
+            <li><a href="#s10">协议的变更与终止</a></li>
+            <li><a href="#s11">法律适用与争议解决</a></li>
+            <li><a href="#s12">联系我们</a></li>
+        </ol>
+    </div>
+
+    <section id="s1">
+        <h2>一、协议的适用与接受</h2>
+        <p>1.1 本协议由您与 <span class="ph">【请填写：运营者名称 / 统一社会信用代码】</span>（以下简称“我们”）就使用短剧自动助手（以下简称“本应用”）达成，具有法律约束力。</p>
+        <p>1.2 首次启动时，我们会展示《用户协议》与《隐私政策》，由您选择是否同意。您点击“同意并继续”即表示接受本协议；选择不同意时，您仍可使用不依赖广告 SDK 的基础配置功能。</p>
+        <p>1.3 本协议与《隐私政策》共同构成您使用本应用的完整约定；《隐私政策》对本应用如何处理您的信息作出说明，是本协议不可分割的组成部分。</p>
+        <p>1.4 若您代表某一实体接受本协议，您声明已获得该实体的合法授权；该实体同样受本协议约束。</p>
+    </section>
+
+    <section id="s2">
+        <h2>二、服务说明</h2>
+        <p>2.1 本应用是一款运行于 Android 设备的<strong>本地自动化辅助工具</strong>。您在应用中添加目标应用、设置识别关键词与动作后，本应用通过系统标准无障碍服务，在目标应用前台显示时识别界面文本并自动执行上滑或点击，以跳过广告提示、继续播放下一集。</p>
+        <p>2.2 本应用为您提供的主要功能包括：目标应用管理、提示型/倒计时型两类广告场景规则配置、多语言界面、本地诊断日志、以及“观看激励视频换取跳过权限时长”的免费增值功能。</p>
+        <p>2.3 本应用<strong>不是任何短剧平台的官方产品</strong>，与目标应用运营方无隶属、授权或合作关系。您使用本应用时应同时遵守目标应用的服务条款与平台规则。</p>
+        <p>2.4 我们有权根据法律法规、技术条件与运营需要对功能进行调整、优化或暂停，并将在合理范围内提前告知。</p>
+    </section>
+
+    <section id="s3">
+        <h2>三、用户资格与账号</h2>
+        <p>3.1 您应为具有完全民事行为能力的自然人；不满 18 周岁的使用者应在监护人指导下使用；不满 14 周岁的儿童不得使用本应用。</p>
+        <p>3.2 本应用<strong>不设账号体系</strong>，无需注册或登录，也不会因使用本应用产生用户账号。您的配置与权益数据保存在本机，卸载应用后即被清除。</p>
+        <p>3.3 您应保证所使用的设备与系统环境合法、安全，并自行承担因设备解锁、Root、安装来源不明应用等带来的风险。</p>
+    </section>
+
+    <section id="s4">
+        <h2>四、用户行为规范</h2>
+        <p>4.1 您承诺仅将本应用用于合法、正当的个人使用目的，不得用于以下行为：</p>
+        <ul>
+            <li>违反法律法规、公序良俗，或侵犯他人合法权益、知识产权、商业秘密；</li>
+            <li>利用本应用实施作弊、刷量、批量注册、恶意竞争或其他破坏平台正常运营秩序的行为；</li>
+            <li>用于规避目标应用的付费内容、会员体系或正常商业规则；</li>
+            <li>对目标应用进行反向工程、破解、篡改、注入，或传播用于上述目的的工具；</li>
+            <li>利用本应用收集、存储、传播他人个人信息或其他敏感数据；</li>
+            <li>干扰本应用正常运行，或攻击、侵入本应用相关的服务与设施；</li>
+            <li>将本应用用于自动化批量操作、商业运营或其他超出个人合理使用的场景。</li>
+        </ul>
+        <div class="important"><strong>合规强调：</strong>本应用仅辅助您在自己设备上简化重复操作，<strong>不破解、不修改任何第三方应用数据，不帮助绕过付费墙</strong>。因您违反目标应用服务条款而导致的账号受限、封禁、纠纷或损失，由您自行承担。</div>
+    </section>
+
+    <section id="s5">
+        <h2>五、广告奖励与权益规则</h2>
+        <p>5.1 本应用采用“免费使用 + 可选广告奖励”模式：基础配置功能免费；若需使用自动跳过功能，可通过观看激励视频广告获取跳过权限时长。</p>
+        <p>5.2 当前奖励规则如下（以应用内实际展示为准）：</p>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>行为</th><th>获得权益</th><th>说明</th></tr></thead>
+            <tbody>
+                <tr><td>完整观看第 1 条激励视频</td><td>12 小时跳过权限</td><td>自奖励到达时开始计时</td></tr>
+                <tr><td>再完整观看第 2 条激励视频</td><td>累计 24 小时跳过权限</td><td>12 小时可叠加</td></tr>
+                <tr><td>广告加载或展示失败（降级）</td><td>1 小时临时通行</td><td>用于在广告服务不可用时保障基本使用</td></tr>
+                <tr><td>权限到期</td><td>自动锁定</td><td>可再次观看广告重新解锁</td></tr>
+            </tbody>
+        </table>
+        </div>
+        <p>5.3 广告由第三方广告服务提供方投放，广告内容、真实性与合法性由广告主及广告平台负责。您与广告主之间就广告内容发生的交易或纠纷，与本应用无关。</p>
+        <p>5.4 广告奖励为<strong>虚拟权益</strong>，不具备现金价值，不可转让、提现或兑换实物；我们有权在发现作弊、篡改本地时间、重复领取等异常行为时限制或取消相应权益。</p>
+        <p>5.5 当前版本不提供付费购买跳过权限、订阅或其他在线支付功能。若未来开通付费功能，我们将另行公示价格、规则、退款政策及收款主体，并在取得您的同意后提供；付费条款以届时公布的内容为准。</p>
+    </section>
+
+    <section id="s6">
+        <h2>六、无障碍服务使用规范</h2>
+        <p>6.1 本应用的核心功能依赖 Android 系统无障碍服务。该权限需您<strong>亲自在系统设置中手动开启</strong>，我们不会自动或通过程序方式获取。</p>
+        <p>6.2 开启后，服务仅订阅您已添加管理的目标应用包名；仅读取界面可见文本用于与您设置的关键词匹配，并执行您预设的上滑/点击动作；<strong>不上传、不存储识别到的内容，不截图、不录屏、不录音，不代为进行支付、登录等敏感操作</strong>。</p>
+        <p>6.3 您可随时通过应用内“总开关”、系统无障碍设置或卸载应用停止该服务。详细处理方式见《隐私政策》第五节。</p>
+        <div class="important"><strong>重要提示：</strong>无障碍服务权限能力较强，请您仅从官方或可信渠道下载本应用，并在不使用自动化功能时及时关闭授权。任何要求您借此读取他人隐私、批量操控设备的要求，均非本应用的授权用途。</div>
+    </section>
+
+    <section id="s7">
+        <h2>七、知识产权</h2>
+        <p>7.1 本应用及其相关软件、文档、界面设计、图标、文字说明等的知识产权与软件著作权归我们或相应权利人所有，受中国法律及国际条约保护。</p>
+        <p>7.2 在未获得书面授权的情况下，您不得对本应用进行复制、分发、反编译、反汇编、修改、二次开发、商业化利用，或去除、改动其中的权利声明标识。</p>
+        <p>7.3 目标应用、短剧内容及相关商标、标识的权利归各自权利人所有。本应用不主张、也不侵犯上述权利；您使用目标应用仍须遵守其各自的许可与服务条款。</p>
+    </section>
+
+    <section id="s8">
+        <h2>八、第三方服务</h2>
+        <p>8.1 本应用接入第三方广告 SDK 与更新检查服务以实现广告奖励和版本提示。这些服务由第三方独立提供，其可用性、内容与服务条款由第三方负责。</p>
+        <p>8.2 本应用可能包含指向第三方网站或应用的链接。该等链接仅为便利而提供，我们不对其内容、安全性或合法性承担责任。</p>
+        <p>8.3 第三方服务可能随版本变化而调整或停止。对此我们会在合理范围内更新应用或相关说明，但不保证任何第三方服务长期可用。</p>
+    </section>
+
+    <section id="s9">
+        <h2>九、免责声明与责任限制</h2>
+        <p>9.1 本应用按“现状”提供。我们已尽力保证功能稳定，但<strong>不保证</strong>本应用在所有设备、系统版本与目标应用版本中均可正常生效。</p>
+        <p>9.2 由于目标应用界面改版、关键词变化、系统限制、网络环境或设备差异，自动跳过功能可能出现识别失败、延迟或失效，此为本类工具的技术固有局限，不构成我们的违约。</p>
+        <p>9.3 您因使用本应用而产生的设备电量与流量消耗、系统资源占用、通知与常驻服务带来的体验影响，由您自行知悉与承担。</p>
+        <p>9.4 在法律法规允许的最大范围内，对于因不可抗力（包括但不限于自然灾害、网络故障、监管政策调整、第三方服务中断）或您自身原因导致的损失，我们不承担责任；我们对间接损失、预期利益损失、数据丢失等不承担责任。</p>
+        <p>9.5 我们不对您使用目标应用的行为承担责任，亦不因目标应用对您采取的封禁、限制等措施承担赔偿或补偿责任。</p>
+        <p>9.6 若我们的过错造成您的直接损失，我们的赔偿责任以您就本应用实际支付的金额（如为 0 则以此为零）或人民币 100 元中较高者为上限，法律法规另有强制性规定的除外。</p>
+    </section>
+
+    <section id="s10">
+        <h2>十、协议的变更与终止</h2>
+        <p>10.1 我们可能因法律法规变化或功能调整修订本协议。修订后将在应用内、官网公示并更新“最后更新”日期；涉及重大变更时将通过弹窗再次征得您的同意。</p>
+        <p>10.2 您可在任何时候停止使用并卸载本应用以终止本协议。终止不影响终止前已产生的权利义务，也不影响《隐私政策》中关于信息处理的约定。</p>
+        <p>10.3 若您违反本协议，我们有权暂停或限制您使用本应用的全部或部分功能。协议终止后，第 7、9、11 条继续有效。</p>
+    </section>
+
+    <section id="s11">
+        <h2>十一、法律适用与争议解决</h2>
+        <p>11.1 本协议的订立、履行、解释及争议解决均适用<strong>中华人民共和国法律</strong>（不含港澳台地区法律）。</p>
+        <p>11.2 因本协议产生的争议，双方应首先友好协商解决；协商不成的，任何一方均可向 <span class="ph">【请填写：运营主体所在地有管辖权的人民法院】</span> 提起诉讼。</p>
+        <p>11.3 本协议任何条款被认定无效或不可执行的，不影响其他条款的效力。</p>
+    </section>
+
+    <section id="s12">
+        <h2>十二、联系我们</h2>
+        <p>如您对本协议有任何疑问、意见或投诉，可通过以下方式联系；我们承诺在 15 个工作日内回复。</p>
+        <ul>
+            <li><strong>运营主体：</strong><span class="ph">【请填写：运营者名称 / 统一社会信用代码】</span></li>
+            <li><strong>联系邮箱：</strong><a href="mailto:support@example.com"><span class="ph">【请填写：客服邮箱】</span></a></li>
+            <li><strong>联系电话：</strong><span class="ph">【请填写：联系电话】</span></li>
+            <li><strong>通讯地址：</strong><span class="ph">【请填写：通讯地址】</span></li>
+            <li><strong>官方网站：</strong><span class="ph">【请填写：https:// 官网域名】</span></li>
+            <li><strong>ICP 备案号 / 软著登记号：</strong><span class="ph">【请填写：ICP 备案号】</span> / <span class="ph">【请填写：软著登记号】</span></li>
+        </ul>
+    </section>
+
+    <div class="footer">
+        <p>短剧自动助手 用户协议　|　版本：1.0.0　|　适用中华人民共和国法律法规</p>
+        <p>© <span class="ph">【请填写：年份】</span> <span class="ph">【请填写：运营者名称】</span>　保留所有权利</p>
+    </div>
+
+</div>
+</body>
+</html>

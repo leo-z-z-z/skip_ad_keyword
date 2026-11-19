@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 语言切换按钮：浅色圆角底 + 点击波纹 -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="@color/colorPrimaryLight">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorPrimaryLight" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+</ripple>

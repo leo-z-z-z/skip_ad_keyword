@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_disabled_status">접근성: 비활성화됨</string>
+    <string name="accessibility_enabled">접근성 서비스 활성화됨 \u2713</string>
+    <string name="accessibility_enabled_status">접근성: 활성화됨</string>
+    <string name="accessibility_guide">시스템 설정에서 "Drama Auto Assist" 접근성 서비스를 활성화하면 도구가 자동으로 광고를 감지하고 작업을 수행할 수 있습니다.</string>
+    <string name="accessibility_hint">배터리 최적화 허용 목록 및 자동 시작에 추가하여 백그라운드 지속성 확보</string>
+    <string name="accessibility_not_enabled">접근성 서비스가 비활성화됨</string>
+    <string name="accessibility_service_description">선택한 앱이 포그라운드에 있을 때 키워드 매칭을 기반으로 광고 건너뛰기 등 자동 제스처를 수행하는 경량 자동화 도우미.</string>
+    <string name="action_countdown">작업: 대기 후 위로 스와이프하여 광고 건너뛰기</string>
+    <string name="action_instant">작업: 위로 스와이프하여 광고 건너뛰기</string>
+    <string name="ad_enabled">활성화</string>
+    <string name="ad_keyword_example">광고 / 후원 / 위로 스와이프하여 계속</string>
+    <string name="ad_keyword_helper">여러 키워드를 / 로 구분; 하나라도 일치하면 트리거</string>
+    <string name="ad_keyword_label">광고 페이지 키워드</string>
+    <string name="ad_rules_title">광고 매칭 규칙</string>
+    <string name="add_app">앱 추가</string>
+    <string name="app_added">"%1$s" 추가됨</string>
+    <string name="app_deleted">앱 및 규칙 삭제됨</string>
+    <string name="app_name">Drama Auto Assist</string>
+    <string name="app_subtitle">로컬 전용 시청 자동화 도우미</string>
+    <string name="cancel">취소</string>
+    <string name="compliance_content">
+이 도구는 표준 Android AccessibilityService를 사용하는 사용자 작업 자동화 도우미입니다.
+제3자 앱 데이터를 수정하거나 플랫폼 광고 로직을 변조하지 않으며, 모든 데이터는 로컬에 저장됩니다.
+사용자는 각 플랫폼(예: 홍궈 드라마)의 이용 약관을 준수해야 합니다.
+개발자는 이 도구 사용으로 인한 차단, 분쟁, 손실에 대해 책임지지 않습니다.
+    </string>
+    <string name="compliance_title">규정 준수 성명</string>
+    <string name="copy_logs">로그 복사</string>
+    <string name="copy_logs_icon_desc">진단 로그 복사</string>
+    <string name="countdown_notice">프롬프트형 규칙으로 이미 건너뛰기가 가능한 경우, 카운트다운 규칙을 활성화할 필요가 없습니다. 같은 광고에서 중복 트리거를 방지하기 위함입니다.</string>
+    <string name="default_keyword_countdown">s 후 계속</string>
+    <string name="default_keyword_swipe">위로 스와이프하여 계속</string>
+    <string name="default_next_episode">다음 에피소드</string>
+    <string name="delete">삭제</string>
+    <string name="delete_app">앱 삭제</string>
+    <string name="delete_app_message">"%1$s" 및 해당 광고 건너뛰기 규칙을 모두 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="footer_note">이 도구는 사용자 작업 자동화용입니다. 플랫폼 이용 약관을 준수하세요</string>
+    <string name="go_settings">설정에서 활성화</string>
+    <string name="guide_collapse">접기 ▴</string>
+    <string name="guide_expand">펼치기 ▾</string>
+    <string name="guide_toggle_title">사용 가이드 및 규정 준수</string>
+    <string name="language_selector">언어</string>
+    <string name="log_copied">로그가 클립보드에 복사되었습니다</string>
+    <string name="log_prefix">[DramaAssist]</string>
+    <string name="managed_apps_desc">탭을 눌러 규칙 전환, X를 눌러 삭제; 가로로 스와이프하여 더 보기</string>
+    <string name="no_app_match">일치하는 앱 없음</string>
+    <string name="no_apps_hint">아직 추가된 앱이 없습니다. 오른쪽 하단의 + 버튼을 눌러 추가하세요</string>
+    <string name="no_more_apps">추가할 앱 없음</string>
+    <string name="notification_channel_id">drama_assist_channel</string>
+    <string name="notification_channel_name">Drama Assist 서비스</string>
+    <string name="notification_service_paused">서비스 일시정지</string>
+    <string name="notification_service_running">서비스 실행 중</string>
+    <string name="notification_service_waiting">접근성 권한 대기 중</string>
+    <string name="open_accessibility">접근성 서비스 활성화</string>
+    <string name="rules_desc">광고 페이지 키워드 감지 시 자동 건너뛰기; 키워드 사용자 지정 가능</string>
+    <string name="rules_disabled_hint">접근성 서비스가 비활성화됨; 규칙을 사용할 수 없음. 눌러서 활성화하면 설정이 자동 복원됩니다.</string>
+    <string name="scene_countdown_desc">카운트다운 종료 후 광고 건너뛰기</string>
+    <string name="scene_countdown_keyword_example">s 후 계속</string>
+    <string name="scene_countdown_title">카운트다운 광고</string>
+    <string name="scene_instant_desc">광고 페이지 키워드 감지 시 즉시 건너뛰기</string>
+    <string name="scene_instant_title">프롬프트형 광고</string>
+    <string name="scene_retry">실패 시 재스와이프</string>
+    <string name="scene_retry_delay_label">재시도 지연</string>
+    <string name="scene_retry_helper">초기 스와이프 후 설정 시간 경과 시에도 광고가 보이면 한 번 더 스와이프</string>
+    <string name="scene_wait_helper">키워드 일치 후 건너뛰기까지 대기할 초 수 (기본 4.5초)</string>
+    <string name="scene_wait_label">대기</string>
+    <string name="scene_wait_unit">초</string>
+    <string name="search_app_hint">앱 이름 또는 패키지 검색</string>
+    <string name="section_managed_apps">대상 앱</string>
+    <string name="section_rules">광고 건너뛰기 규칙</string>
+    <string name="section_target_app">대상 앱 선택</string>
+    <string name="select_app_first">먼저 앱을 선택해 주세요</string>
+    <string name="select_app_placeholder">앱 선택</string>
+    <string name="selected_package_format">현재 규칙: %1$s</string>
+    <string name="settings">설정</string>
+    <string name="switch_master">마스터 스위치</string>
+    <string name="switch_off">끔</string>
+    <string name="switch_on">켬</string>
+    <string name="target_app_desc">드롭다운에서 앱 선택; 아래 규칙은 해당 앱에만 적용됩니다</string>
+    <string name="target_packages_desc">이 앱들이 포그라운드에 있을 때만 자동화 실행; 패키지 이름을 쉼표로 구분.</string>
+    <string name="target_packages_empty">최소 하나의 대상 앱 패키지 이름을 입력하세요</string>
+    <string name="target_packages_hint">예: 앱 패키지 이름</string>
+    <string name="target_packages_title">대상 앱</string>
+    <string name="usage_content">
+1. 배터리 최적화 허용 목록에 이 도구를 추가하여 백그라운드 정리 방지.
+2. 일부 기기에서는 자동 시작 허용 목록에 추가하여 접근성 서비스 유지.
+3. 도구는 지정된 드라마 앱에서 시청 중 광고만 자동 건너뛰고 다음 에피소드 탭만 수행.
+    </string>
+    <string name="usage_title">사용 가이드</string>
+    <string name="wait_time_hint">예: 0.8</string>
+    <string name="wait_time_label">작업 지연 (초)</string>
+</resources>

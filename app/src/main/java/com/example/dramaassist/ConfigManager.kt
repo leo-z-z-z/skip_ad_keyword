@@ -257,13 +257,13 @@ object ConfigManager {
             // 提示型
             old.getOrNull(0)?.let { (kw, _, _) ->
                 editor.putString(sceneKey(pkg, SceneType.INSTANT, F_KEYWORD), kw)
-                editor.putBoolean(sceneKey(pkg, SceneType.INSTANT, F_ENABLED), true)
+                editor.putBoolean(sceneKey(pkg, SceneType.INSTANT, F_ENABLED), false)
                 editor.putBoolean(sceneInitializedKey(pkg, SceneType.INSTANT), true)
             }
             // 倒计时型
             old.getOrNull(1)?.let { (kw, first, second) ->
                 editor.putString(sceneKey(pkg, SceneType.COUNTDOWN, F_KEYWORD), kw)
-                editor.putBoolean(sceneKey(pkg, SceneType.COUNTDOWN, F_ENABLED), true)
+                editor.putBoolean(sceneKey(pkg, SceneType.COUNTDOWN, F_ENABLED), false)
                 editor.putFloat(sceneKey(pkg, SceneType.COUNTDOWN, F_WAIT), (first / 1000f).coerceAtLeast(0.1f))
                 editor.putBoolean(sceneKey(pkg, SceneType.COUNTDOWN, F_RETRY), second > first)
                 editor.putBoolean(sceneInitializedKey(pkg, SceneType.COUNTDOWN), true)

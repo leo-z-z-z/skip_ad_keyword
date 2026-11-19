@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/tvFreeTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="看广告得 12 小时免费"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextPrimary"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <!-- 描述 -->
+    <TextView
+        android:id="@+id/tvFreeDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="观看第 1 个广告，解锁 12 小时免费使用\n再看第 2 个广告，当天全天免费（累计 24 小时）"
+        android:textSize="14sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:paddingBottom="16dp" />
+
+    <!-- 进度条 -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="@color/colorPrimary"
+        android:progressBackgroundTint="@color/colorDivider"
+        android:layout_marginBottom="20dp" />
+
+    <!-- 观看广告按钮 -->
+    <Button
+        android:id="@+id/btnWatchAd"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="观看广告 (1/2)"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/colorPrimary"
+        android:textColor="@color/colorTextOnPrimary" />
+
+</LinearLayout>

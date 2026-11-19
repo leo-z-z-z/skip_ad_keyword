@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<!--
+  发布前核对清单（此注释不会在页面显示）：
+  1. 替换所有 【请填写：...】 占位内容（运营主体、邮箱、域名、ICP 备案号、软著号、地址、电话）。
+  2. 核对“第三方SDK清单”与最终上架包（国内版）实际集成的 SDK 完全一致：未集成的 SDK 请整行删除，已集成但未列出的请补充。
+  3. 核对权限表与最终 AndroidManifest.xml 一致（当前含 INTERNET / ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE / READ_PHONE_STATE / FOREGROUND_SERVICE / POST_NOTIFICATIONS / BIND_ACCESSIBILITY_SERVICE 及 <queries> 包可见性声明）。
+  4. 若《用户协议》中描述的付费功能已上线，需同步更新本协议“2.5 付费功能”一节与收款主体信息。
+  5. 部署为 HTTPS 页面，并在应用内 strings.xml 中把 url_privacy_policy 指向该地址。
+  6. 首次启动弹窗需提供《隐私政策》与《用户协议》可点击链接，并保持“不同意也可用基础功能”的逻辑。
+-->
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - 短剧自动助手</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "MiSans", "Microsoft YaHei", sans-serif;
+            line-height: 1.75;
+            color: #1f2430;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 24px 16px 60px;
+            background: #f7f8fa;
+        }
+        .container { background: #fff; border-radius: 14px; padding: 36px 40px; box-shadow: 0 2px 16px rgba(0,0,0,0.05); }
+        h1 { font-size: 26px; font-weight: 700; color: #111; margin: 0 0 10px; text-align: center; }
+        .meta { text-align: center; color: #5b6270; font-size: 14px; margin-bottom: 26px; padding-bottom: 18px; border-bottom: 1px solid #eceef2; }
+        h2 { font-size: 18px; font-weight: 700; color: #111; margin: 34px 0 12px; padding-left: 11px; border-left: 4px solid #2f6fd0; }
+        h3 { font-size: 15.5px; font-weight: 650; color: #2b3140; margin: 22px 0 8px; }
+        p, li { font-size: 15px; color: #333947; margin: 8px 0; }
+        ul, ol { padding-left: 22px; }
+        strong { color: #1a1f2b; }
+        .notice { background: #fff7e6; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #f5a623; margin: 16px 0; font-size: 14px; }
+        .important { background: #fdf1f0; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #e05a52; margin: 16px 0; font-size: 14px; }
+        .info { background: #eef4fd; padding: 14px 18px; border-radius: 10px; border-left: 4px solid #2f6fd0; margin: 16px 0; font-size: 14px; }
+        .table-wrap { overflow-x: auto; margin: 14px 0; }
+        table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 560px; }
+        th, td { padding: 9px 11px; border: 1px solid #e5e8ee; text-align: left; vertical-align: top; line-height: 1.6; }
+        th { background: #f4f6fa; font-weight: 650; color: #2b3140; white-space: nowrap; }
+        tr:nth-child(even) td { background: #fbfcfd; }
+        .toc { background: #f7f9fc; padding: 16px 20px; border-radius: 10px; margin-bottom: 26px; }
+        .toc h3 { margin: 0 0 8px; font-size: 15px; }
+        .toc ol { margin: 0; padding-left: 20px; columns: 2; }
+        .toc li { margin: 3px 0; font-size: 14px; }
+        .toc a { color: #2f6fd0; text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        a { color: #2f6fd0; text-decoration: none; word-break: break-all; }
+        a:hover { text-decoration: underline; }
+        code { background: #f1f3f7; padding: 1px 5px; border-radius: 4px; font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; }
+        .ph { background: #fff2cc; color: #8a5a00; padding: 1px 5px; border-radius: 4px; font-weight: 600; }
+        .footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid #eceef2; color: #8a909c; font-size: 13px; text-align: center; }
+        @media (max-width: 600px) { .container { padding: 22px 18px; } .toc ol { columns: 1; } }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h1>隐私政策</h1>
+    <div class="meta">
+        应用名称：短剧自动助手（Drama Auto Assist）<br>
+        包名：<code>com.example.dramaassist</code>（国内版：<code>com.example.dramaassist.cn</code>）<br>
+        版本：1.0.0　|　生效日期：<span class="ph">【请填写：生效日期】</span>　|　最后更新：<span class="ph">【请填写：更新日期】</span>
+    </div>
+
+    <div class="notice">
+        <strong>发布前必读：</strong>文中高亮的 <span class="ph">【请填写：…】</span> 为占位内容，正式发布前必须替换为真实信息并删除本提示；同时请核对“第三方 SDK 清单”和“权限说明”是否与<strong>最终上架包</strong>完全一致。信息不一致是国内应用市场驳回隐私政策审核的常见原因。
+    </div>
+
+    <div class="toc">
+        <h3>目录</h3>
+        <ol>
+            <li><a href="#s1">引言与适用范围</a></li>
+            <li><a href="#s2">我们如何收集和使用信息</a></li>
+            <li><a href="#s3">第三方 SDK 及服务提供方清单</a></li>
+            <li><a href="#s4">权限使用说明</a></li>
+            <li><a href="#s5">无障碍服务专项说明</a></li>
+            <li><a href="#s6">信息存储、加密与保留期限</a></li>
+            <li><a href="#s7">信息共享、转让与公开披露</a></li>
+            <li><a href="#s8">数据安全措施</a></li>
+            <li><a href="#s9">您的权利</a></li>
+            <li><a href="#s10">未成年人保护</a></li>
+            <li><a href="#s11">政策更新</a></li>
+            <li><a href="#s12">联系我们</a></li>
+        </ol>
+    </div>
+
+    <section id="s1">
+        <h2>一、引言与适用范围</h2>
+        <p>短剧自动助手（以下简称“本应用”或“我们”）是一款基于 Android 系统标准无障碍服务（AccessibilityService）的<strong>本地自动化辅助工具</strong>：在您选定的应用处于前台时，依据您自定义的文本关键词，自动执行上滑或点击动作，用于跳过广告提示、继续播放下一集；同时提供“观看激励视频换取跳过权限时长”的免费增值功能。</p>
+        <p>本政策依据《中华人民共和国个人信息保护法》《中华人民共和国网络安全法》《中华人民共和国数据安全法》《常见类型移动互联网应用程序必要个人信息范围规定》《App 违法违规收集使用个人信息行为认定方法》等法律法规制定，适用于本应用在国内各应用市场发布的版本。</p>
+        <p>运营主体：<span class="ph">【请填写：运营者名称 / 统一社会信用代码】</span>。我们承诺按最小必要原则处理信息，并以显著方式告知、在您同意后处理。</p>
+        <div class="info">
+            <strong>同意与选择：</strong>首次启动时，我们会通过弹窗向您展示本《隐私政策》与《用户协议》。您可以选择同意或不同意：<br>
+            • <strong>同意后</strong>，我们才会 initialize（初始化）第三方广告 SDK 并使用相关信息；<br>
+            • <strong>不同意</strong>，您仍可使用本地规则配置等基础功能，但我们不会因广告奖励目的初始化广告 SDK；<br>
+            • 您可随时在应用内“设置 → 隐私设置 → 撤回授权”撤回同意，撤回后不再基于该同意处理信息。
+        </div>
+    </section>
+
+    <section id="s2">
+        <h2>二、我们如何收集和使用信息</h2>
+        <p>下表按信息性质区分“仅本地处理”“由第三方 SDK 处理”两类，便于您判断影响范围。</p>
+
+        <h3>2.1 仅在本地处理、不上传的信息</h3>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>信息类型</th><th>具体内容</th><th>用途</th><th>是否上传</th></tr></thead>
+            <tbody>
+                <tr><td>规则配置</td><td>目标应用包名、广告识别关键词、提示型/倒计时型场景参数、等待与补滑延时、各开关状态</td><td>判断自动化何时生效、如何执行</td><td>否</td></tr>
+                <tr><td>偏好设置</td><td>界面语言、当前选中的应用、通知偏好</td><td>界面展示与状态记忆</td><td>否</td></tr>
+                <tr><td>授权记录</td><td>是否同意、协议版本号、同意时间戳</td><td>判断是否可初始化广告 SDK、协议更新后重新征询</td><td>否</td></tr>
+                <tr><td>奖励状态</td><td>解锁到期时间、临时通行到期时间、观看广告次数、累计奖励次数、广告加载重试记录</td><td>计算“看广告得时长”权益是否可用</td><td>否</td></tr>
+                <tr><td>诊断日志</td><td>最近 100 条运行日志，可能包含前台应用名称、命中的关键词文本片段</td><td>供您排查“为何未跳过”；仅内存保存，可手动复制到剪贴板</td><td>否</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>2.2 运行时读取、用于本地判断的设备与状态信息</h3>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>信息类型</th><th>读取方式</th><th>用途</th><th>是否上传</th></tr></thead>
+            <tbody>
+                <tr><td>SIM 卡运营商代码（MCC）</td><td>通过 <code>TelephonyManager.getSimOperator()</code> 读取前 3 位（如 460）</td><td>判断是否为中国大陆环境，以选择国内版或海外版广告服务；<strong>不读取手机号、短信、通话记录</strong></td><td>否</td></tr>
+                <tr><td>系统语言与时区</td><td>系统公开 API</td><td>作为地区判断的辅助依据、确定界面语言</td><td>否</td></tr>
+                <tr><td>网络与 Wi-Fi 状态</td><td>系统公开 API</td><td>判断网络是否可用，控制广告加载与重试</td><td>否</td></tr>
+                <tr><td>已安装应用列表（受限）</td><td>通过 <code>&lt;queries&gt;</code> 声明仅查询带桌面启动图标的应用</td><td>供您在下拉框中选择要管理的目标应用；<strong>不读取应用内数据，不上传列表</strong></td><td>否</td></tr>
+                <tr><td>界面节点文本</td><td>无障碍服务读取当前界面可见文本与内容描述</td><td>与您设置的关键词匹配，决定是否执行上滑/点击；详见第五节</td><td>否</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>2.3 由第三方广告 SDK 收集的信息（仅在您同意后）</h3>
+        <p>为实现“看广告换时长”，在您同意本政策后，我们会初始化第三方广告 SDK。这些 SDK 作为独立的信息处理者，会按其自身隐私政策收集和处理信息，通常包括：设备标识符（如 OAID、Android ID、IMEI〈在您授权范围内〉）、IP 地址、设备型号与系统版本、网络状态、广告请求与互动记录（展示、点击、关闭、奖励到达）等，用于广告投放、归因与防作弊。</p>
+        <p>其中 <strong>OAID / IMEI / Android ID 等设备标识信息属于敏感个人信息范畴</strong>，我们仅在您明确同意广告功能后允许 SDK 收集；您可以通过“撤回授权”或不再使用广告奖励功能来停止。</p>
+
+        <h3>2.4 应用更新检查</h3>
+        <p>为向您提示新版本，本应用会向 GitHub Releases 接口（<code>api.github.com</code>）发起 HTTPS 请求，读取最新版本号、更新说明与下载地址。该请求仅发送必要的技术信息（如 IP 地址、User-Agent 标识），<strong>不发送您的配置、关键词、日志或界面文本</strong>。该请求由 GitHub 按 <a href="https://docs.github.com/zh/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub 隐私声明</a>处理。</p>
+
+        <h3>2.5 付费功能（预留）</h3>
+        <p>当前版本为免费广告版，<strong>不收集支付信息、不提供在线支付</strong>。若未来开通激活码、订阅或其他付费功能，我们将在功能上线前通过弹窗或政策更新，单独告知收款主体、所需信息及处理方式，并在取得您的同意后处理。付费相关服务由对应支付服务提供方按其规则处理，我们自身不存储银行卡号、支付密码等敏感支付信息。</p>
+
+        <h3>2.6 我们不会做的事</h3>
+        <ul>
+            <li>不收集姓名、身份证号、手机号、邮箱、通讯录、短信、通话记录等与功能无关的信息；</li>
+            <li>不收集精确地理位置，不读取相册、文件、剪贴板内容（复制日志为<strong>写入</strong>剪贴板，由您主动触发）；</li>
+            <li>不截图、不录屏、不录音，不上传界面节点文本或关键词；</li>
+            <li>不修改第三方应用的数据，不干扰其正常广告逻辑以外的功能；</li>
+            <li>不进行用户画像用于定向营销，不出售个人信息。</li>
+        </ul>
+    </section>
+
+    <section id="s3">
+        <h2>三、第三方 SDK 及服务提供方清单</h2>
+        <p>以下清单列出本应用为完成广告奖励、更新检查等功能可能接入的第三方 SDK。请以<strong>最终上架包实际集成情况</strong>为准；国内上架版本仅需保留标注“国内版/通用”的条目。</p>
+
+        <h3>3.1 国内版 / 通用</h3>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>SDK / 服务</th><th>提供方</th><th>用途</th><th>收集的信息</th><th>隐私政策</th></tr></thead>
+            <tbody>
+                <tr><td>穿山甲广告 SDK（Pangle）</td><td>北京字节跳动科技有限公司</td><td>激励视频广告投放、奖励校验</td><td>OAID、Android ID、IMEI（授权范围内）、IP、设备型号、系统版本、网络状态、广告互动记录</td><td><a href="https://www.pangle.cn/privacy/" target="_blank" rel="noopener">穿山甲隐私政策</a><br><small>请核实最新链接</small></td></tr>
+                <tr><td>优量汇（GDT，备选广告源）</td><td>腾讯科技（深圳）有限公司</td><td>广告投放与填充兜底</td><td>设备标识、IP、网络环境、广告互动记录</td><td><a href="https://privacy.qq.com/" target="_blank" rel="noopener">腾讯隐私保护平台</a><br><small>请核实最新链接</small></td></tr>
+                <tr><td>GitHub Releases API</td><td>GitHub, Inc.</td><td>应用内版本更新检查</td><td>IP、User-Agent；不含个人信息与本地配置</td><td><a href="https://docs.github.com/zh/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">GitHub 隐私声明</a></td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>3.2 仅海外版（如您使用海外分发版本）</h3>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>SDK / 服务</th><th>提供方</th><th>用途</th><th>收集的信息</th><th>隐私政策</th></tr></thead>
+            <tbody>
+                <tr><td>Google AdMob</td><td>Google LLC</td><td>激励视频广告</td><td>广告 ID、设备信息、IP、广告互动记录</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a></td></tr>
+                <tr><td>AppLovin MAX</td><td>AppLovin Ltd.</td><td>广告聚合</td><td>设备标识、IP、广告互动记录</td><td><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin 隐私政策</a></td></tr>
+                <tr><td>Meta Audience Network</td><td>Meta Platforms, Inc.</td><td>广告投放</td><td>设备标识、广告互动记录</td><td><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta 隐私政策</a></td></tr>
+                <tr><td>Unity Ads</td><td>Unity Technologies</td><td>广告投放</td><td>设备标识、广告互动记录</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 隐私政策</a></td></tr>
+            </tbody>
+        </table>
+        </div>
+        <div class="notice">上述第三方 SDK 按各自独立的隐私政策处理信息。我们会在其版本或信息收集范围发生变化时，及时更新本清单。</div>
+    </section>
+
+    <section id="s4">
+        <h2>四、权限使用说明</h2>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>权限</th><th>用途</th><th>是否必须</th><th>申请方式</th></tr></thead>
+            <tbody>
+                <tr><td><code>BIND_ACCESSIBILITY_SERVICE</code></td><td>核心功能：监听目标应用窗口事件、按关键词执行上滑/点击手势</td><td>核心功能必需</td><td>系统“设置 → 无障碍”中由您手动开启</td></tr>
+                <tr><td><code>INTERNET</code></td><td>加载广告素材、检查版本更新</td><td>广告与更新功能必需；基础配置功能不需要</td><td>安装时授予</td></tr>
+                <tr><td><code>ACCESS_NETWORK_STATE</code> / <code>ACCESS_WIFI_STATE</code></td><td>判断网络是否可用，控制广告加载与重试</td><td>否（无网络时相关功能不可用）</td><td>安装时授予</td></tr>
+                <tr><td><code>READ_PHONE_STATE</code></td><td>读取 SIM 卡 MCC 判断国内/海外环境，选择对应广告服务；<strong>不用于识别自然人</strong></td><td>否（拒绝后改用语言/时区判断）</td><td>运行时申请，您可拒绝</td></tr>
+                <tr><td><code>POST_NOTIFICATIONS</code></td><td>Android 13 及以上显示服务运行状态通知</td><td>否（拒绝后仅无通知，功能可用）</td><td>运行时申请，您可拒绝</td></tr>
+                <tr><td><code>FOREGROUND_SERVICE</code></td><td>维持服务常驻，显示运行状态，降低被系统回收概率</td><td>否</td><td>安装时授予</td></tr>
+                <tr><td><code>&lt;queries&gt;</code> 包可见性</td><td>枚举带启动图标的应用，供您选择目标应用</td><td>否</td><td>清单声明，无需单独授权</td></tr>
+            </tbody>
+        </table>
+        </div>
+        <p>我们<strong>未声明</strong> <code>QUERY_ALL_PACKAGES</code>、位置、相机、麦克风、通讯录、短信等权限。您可在系统“设置 → 应用 → 短剧自动助手 → 权限”中查看和撤销上述权限。</p>
+    </section>
+
+    <section id="s5">
+        <h2>五、无障碍服务专项说明</h2>
+        <p>无障碍服务是本应用实现自动化的系统标准方式，也是国内应用市场重点审核项，我们作如下明确说明：</p>
+        <h3>5.1 为什么需要</h3>
+        <p>Android 不允许应用直接操作其他应用的界面。要实现“识别到广告文字后自动上滑/点击”，只能通过系统公开的 AccessibilityService 与手势分发 API 完成。</p>
+        <h3>5.2 能访问什么</h3>
+        <ul>
+            <li>窗口内容变化、窗口状态变化事件；</li>
+            <li>当前界面节点树中的可见文本（<code>text</code>、<code>contentDescription</code>），仅用于与您设置的关键词做匹配；</li>
+            <li>通过 <code>dispatchGesture()</code> 在上滑/点击场景执行您预设的动作。</li>
+        </ul>
+        <h3>5.3 不会做什么</h3>
+        <ul>
+            <li>服务仅订阅您已添加管理的目标应用包名；对其他应用仅记录“前台切换”用于日志分段，不读取其界面文本；</li>
+            <li>不上传、不存储识别到的文字和节点树；不截图、不录屏、不录音；</li>
+            <li>不模拟上滑/点击之外的操作，不代替您进行支付、登录、填写表单等敏感操作；</li>
+            <li>不修改目标应用数据，不破解、不绕过其账号或会员体系。</li>
+        </ul>
+        <h3>5.4 如何关闭</h3>
+        <ol>
+            <li>应用内关闭“总开关”，服务立即停止执行动作；</li>
+            <li>系统设置 → 无障碍 → 短剧自动助手 → 关闭；</li>
+            <li>卸载应用，服务随之移除。</li>
+        </ol>
+        <div class="important"><strong>特别提示：</strong>开启无障碍服务后系统会常驻相关进程。如不再需要自动化功能，请及时关闭授权。请仅用于您自己设备上的合法使用场景，并遵守目标应用的服务条款。</div>
+    </section>
+
+    <section id="s6">
+        <h2>六、信息存储、加密与保留期限</h2>
+        <ul>
+            <li><strong>存储介质：</strong>应用私有目录下的 SharedPreferences，其他应用无法访问；关闭云端备份（<code>allowBackup="false"</code>），配置不会跨设备同步。</li>
+            <li><strong>加密措施：</strong>授权状态、解锁到期时间、奖励计数等敏感数据使用 AES-256-GCM 加密，密钥由 Android Keystore 生成并保护，不导出、不硬编码。</li>
+            <li><strong>诊断日志：</strong>仅保存在内存，最多 100 条，应用退出即丢失；复制日志需您主动操作。</li>
+            <li><strong>保留期限：</strong>配置与授权记录保存至您修改、撤回同意或卸载应用；卸载即删除。广告 SDK 侧数据的保留期限由其隐私政策决定。</li>
+            <li><strong>清除方式：</strong>系统设置 → 应用 → 短剧自动助手 → 清除数据 / 卸载应用。</li>
+        </ul>
+    </section>
+
+    <section id="s7">
+        <h2>七、信息共享、转让与公开披露</h2>
+        <ul>
+            <li>我们<strong>不会出售</strong>您的个人信息，也不会将其转让给第三方；</li>
+            <li>除第三节列明的第三方 SDK / 服务提供方为实现广告、更新功能在各自范围内处理信息外，我们不与任何第三方共享您的配置、关键词、日志或界面文本；</li>
+            <li>发生法律法规规定、司法机关或行政机关依法要求等情形时，我们可能依法提供相关信息；</li>
+            <li>发生合并、分立等情形需转移信息时，我们会向您告知接收方名称与联系方式，并依法重新取得同意；</li>
+            <li>我们原则上不公开披露您的个人信息，法律法规另有规定的除外。</li>
+        </ul>
+    </section>
+
+    <section id="s8">
+        <h2>八、数据安全措施</h2>
+        <ul>
+            <li><strong>传输安全：</strong>全部对外通信使用 HTTPS，配置禁止明文流量（<code>cleartextTrafficPermitted="false"</code>）；</li>
+            <li><strong>存储安全：</strong>私有沙箱 + AES-256-GCM 加密 + Android Keystore 密钥保护；</li>
+            <li><strong>最小权限：</strong>仅声明本政策列出的权限，未接入统计、推送、崩溃上报类 SDK；</li>
+            <li><strong>代码保护：</strong>Release 版本启用 R8 代码混淆与资源压缩；</li>
+            <li><strong>应急机制：</strong>如发生个人信息泄露等安全事件，我们将按法律法规要求及时采取补救措施并通知您及监管部门。</li>
+        </ul>
+    </section>
+
+    <section id="s9">
+        <h2>九、您的权利</h2>
+        <p>根据《个人信息保护法》，您享有以下权利：</p>
+        <ul>
+            <li><strong>知情权、决定权：</strong>本政策全文披露处理方式，您可自由选择是否同意、是否使用某项功能；</li>
+            <li><strong>查阅权、复制权：</strong>您的配置均可在应用界面查看；“复制日志”可导出本地诊断记录；如需其他信息副本，可通过下方联系方式提出；</li>
+            <li><strong>更正权、补充权：</strong>您可随时在设置中修改关键词、包名、时长等配置；</li>
+            <li><strong>删除权：</strong>可通过“移除应用”“清除数据”或卸载应用删除本地信息；第三方 SDK 侧数据可按其政策行权；</li>
+            <li><strong>撤回同意权：</strong>设置 → 隐私设置 → 撤回授权；撤回不影响撤回前基于同意已进行的处理；</li>
+            <li><strong>注销账号：</strong>本应用<strong>无账号体系</strong>，无需注册登录，不涉及账号注销；卸载应用即视为终止使用；</li>
+            <li><strong>要求解释说明：</strong>您可要求我们对本政策作出解释，我们将及时回复。</li>
+        </ul>
+        <p>为保护您的信息安全，我们可能在响应请求前进行必要的身份核验。我们将在收到请求后 <strong>15 个工作日内</strong>处理。</p>
+    </section>
+
+    <section id="s10">
+        <h2>十、未成年人保护</h2>
+        <p>本应用不面向不满 14 周岁的儿童。若您为不满 14 周岁的儿童，请在监护人陪同下阅读本政策，并在取得监护人明确同意后方可使用。我们不会明知向未满 14 周岁儿童收集个人信息；若监护人发现儿童在未经同意的情况下使用本应用，请通过下方联系方式与我们联系，我们将及时删除相关信息。</p>
+    </section>
+
+    <section id="s11">
+        <h2>十一、政策更新</h2>
+        <ul>
+            <li>因法律法规变化、功能调整或第三方 SDK 变更，我们可能修订本政策；</li>
+            <li>修订后将在应用内、官网及各应用市场页面公示，并更新“最后更新”日期与协议版本号；</li>
+            <li>若修订涉及信息收集范围、使用目的等重大变化，我们将通过应用内弹窗重新征得您的同意；</li>
+            <li>历史版本可在 <span class="ph">【请填写：历史版本归档地址】</span> 查阅。</li>
+        </ul>
+    </section>
+
+    <section id="s12">
+        <h2>十二、联系我们</h2>
+        <p>如您对本政策有任何疑问、意见或投诉，可通过以下方式联系；我们承诺在 15 个工作日内回复。</p>
+        <ul>
+            <li><strong>运营主体：</strong><span class="ph">【请填写：运营者名称 / 统一社会信用代码】</span></li>
+            <li><strong>个人信息保护负责人 / 联系人：</strong><span class="ph">【请填写：姓名】</span></li>
+            <li><strong>联系邮箱：</strong><a href="mailto:privacy@example.com"><span class="ph">【请填写：隐私专用邮箱】</span></a></li>
+            <li><strong>联系电话：</strong><span class="ph">【请填写：联系电话】</span></li>
+            <li><strong>通讯地址：</strong><span class="ph">【请填写：通讯地址】</span></li>
+            <li><strong>官方网站：</strong><span class="ph">【请填写：https:// 官网域名】</span></li>
+            <li><strong>ICP 备案号 / 软著登记号：</strong><span class="ph">【请填写：ICP 备案号】</span> / <span class="ph">【请填写：软著登记号】</span></li>
+            <li><strong>投诉举报渠道：</strong><span class="ph">【请填写：客服邮箱或电话】</span></li>
+        </ul>
+        <p>若您认为我们的信息处理行为损害了您的合法权益，也可向网信、工信、公安等监管部门投诉举报，或依法向人民法院提起诉讼。</p>
+    </section>
+
+    <div class="footer">
+        <p>短剧自动助手 隐私政策　|　版本：1.0.0　|　适用中华人民共和国法律法规</p>
+        <p>© <span class="ph">【请填写：年份】</span> <span class="ph">【请填写：运营者名称】</span>　保留所有权利</p>
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "name": "Drama Auto Assist",
+  "short_name": "Drama Assist",
+  "description": "纯本地短剧广告跳过助手 · 零联网、零权限、保隐私",
+  "start_url": "/download.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#4A90D9",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "icon_72.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "screenshots": [
+    {
+      "src": "screenshot_01.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "首页：无障碍状态卡片与语言切换"
+    },
+    {
+      "src": "screenshot_02.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "管理应用：横向标签栏与添加弹窗"
+    },
+    {
+      "src": "screenshot_03.jpg",
+      "sizes": "1080x1920",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "规则配置：提示型与倒计时型双卡片"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "开启服务",
+      "short_name": "开启",
+      "description": "一键跳转无障碍设置",
+      "url": "/download.html#guide",
+      "icons": [{ "src": "icon_192.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}

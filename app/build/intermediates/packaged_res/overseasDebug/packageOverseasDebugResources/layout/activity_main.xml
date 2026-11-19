@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:id="@+id/scrollRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:paddingBottom="72dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:id="@+id/contentRoot"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="20dp">
+
+            <!-- ============ 顶部标题区 ============ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/app_name"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+
+                    <!-- 语言切换按钮：胶囊形，显示 L -->
+                    <TextView
+                        android:id="@+id/btnLanguage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="26dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/bg_language_button"
+                        android:contentDescription="@string/language_selector"
+                        android:gravity="center"
+                        android:text="L"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorPrimary"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:paddingHorizontal="10dp"
+                        android:includeFontPadding="false" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ============ 跳过权限横幅（核心入口：状态+看广告） ============ -->
+            <com.example.dramaassist.ad_reward.ui.CountdownBanner
+                android:id="@+id/countdownBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" />
+
+            <!-- ============ 卡片1：无障碍服务授权状态 ============ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="2dp">
+
+                <!-- 状态行：图标 + 文本 -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageView
+                        android:id="@+id/ivAccessibilityIcon"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginEnd="8dp"
+                        android:contentDescription="@null" />
+
+                    <TextView
+                        android:id="@+id/tvAccessibilityStatus"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+                </LinearLayout>
+
+                <!-- 主行动按钮（未开启时显示） -->
+                <Button
+                    android:id="@+id/btnOpenAccessibility"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_primary_button"
+                    android:text="@string/open_accessibility"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextOnPrimary"
+                    android:visibility="gone" />
+
+                <!-- 已开启态提示（开启时显示） -->
+                <TextView
+                    android:id="@+id/tvAccessibilityEnabled"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:background="@drawable/bg_outline_button"
+                    android:text="@string/accessibility_enabled"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorSuccess"
+                    android:visibility="gone" />
+
+                <!-- 关键提示：白名单/自启动 -->
+                <TextView
+                    android:id="@+id/tvAccessibilityHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:drawableStart="@drawable/ic_info_outline"
+                    android:drawablePadding="6dp"
+                    android:text="@string/accessibility_hint"
+                    android:textSize="12sp"
+                    android:textColor="@color/colorTextSecondary" />
+
+                <!-- 可折叠：使用说明与合规声明 -->
+                <LinearLayout
+                    android:id="@+id/layoutGuideToggle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:background="?attr/selectableItemBackground"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/guide_toggle_title"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorPrimary" />
+
+                    <TextView
+                        android:id="@+id/tvGuideToggleHint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/guide_expand"
+                        android:textSize="12sp"
+                        android:textColor="@color/colorPrimary" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutGuideContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_input"
+                    android:padding="12dp"
+                    android:visibility="gone">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/usage_title"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/usage_content"
+                        android:textSize="12sp"
+                        android:lineSpacingExtra="3dp"
+                        android:textColor="@color/colorTextSecondary" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="@string/compliance_title"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="@string/compliance_content"
+                        android:textSize="12sp"
+                        android:lineSpacingExtra="3dp"
+                        android:textColor="@color/colorTextSecondary" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ============ 卡片2：管理的 App（优化版） ============ -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:elevation="2dp">
+
+                <!-- 卡片标题 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/section_managed_apps"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- 空状态 -->
+                <TextView
+                    android:id="@+id/tvNoAppsHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="24dp"
+                    android:text="@string/no_apps_hint"
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="2dp"
+                    android:textColor="@color/colorTextSecondary"
+                    android:visibility="gone" />
+
+                <!-- App 标签流式布局（支持换行） -->
+                <com.example.dramaassist.FlowLayout
+                    android:id="@+id/containerAppTabs"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:visibility="gone" />
+
+                <!-- 当前选中 App 指示 -->
+                <TextView
+                    android:id="@+id/tvSelectedPackage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:background="@drawable/bg_selected_app_indicator"
+                    android:textSize="12sp"
+                    android:textColor="@color/colorPrimary"
+                    android:gravity="center"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- ============ 卡片3：该 App 的上滑规则 ============ -->
+            <LinearLayout
+                android:id="@+id/cardRules"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/section_rules"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:layout_marginBottom="3dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/rules_desc"
+                    android:textSize="12sp"
+                    android:textColor="@color/colorTextSecondary"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- 无障碍未开启时的警示提示（点击可跳转设置） -->
+                <TextView
+                    android:id="@+id/tvRulesDisabledHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:background="@drawable/bg_warning_hint"
+                    android:padding="12dp"
+                    android:drawableStart="@drawable/ic_warning"
+                    android:drawablePadding="8dp"
+                    android:text="@string/rules_disabled_hint"
+                    android:textSize="12sp"
+                    android:lineSpacingExtra="2dp"
+                    android:textColor="@color/colorWarningHintText"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tvNoAppHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:gravity="center"
+                    android:text="@string/select_app_first"
+                    android:textSize="13sp"
+                    android:textColor="@color/colorTextSecondary"
+                    android:visibility="visible" />
+
+                <!-- ===== 场景一：提示型广告 ===== -->
+                <LinearLayout
+                    android:id="@+id/cardInstant"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_scene_card_purple"
+                    android:padding="14dp"
+                    android:layout_marginBottom="12dp"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/bg_scene_icon_purple"
+                            android:src="@drawable/ic_scene_instant"
+                            android:scaleType="center"
+                            android:contentDescription="@null" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/scene_instant_title"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:textColor="@color/colorTextPrimary" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="1dp"
+                                android:text="@string/scene_instant_desc"
+                                android:textSize="11.5sp"
+                                android:textColor="@color/colorSceneHint" />
+                        </LinearLayout>
+
+<androidx.appcompat.widget.SwitchCompat
+                                android:id="@+id/swInstantEnabled"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="false"
+                                app:thumbTint="@color/switch_thumb_instant_list"
+                                app:trackTint="@color/switch_track_instant_list" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layoutInstantBody"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ad_keyword_label"
+                            android:textSize="11.5sp"
+                            android:textColor="@color/colorSceneHint" />
+
+                        <EditText
+                            android:id="@+id/etInstantKeyword"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_input"
+                            android:hint="@string/ad_keyword_example"
+                            android:inputType="text"
+                            android:textSize="14sp"
+                            android:maxLength="120"
+                            android:padding="10dp"
+                            android:importantForAutofill="no" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/ad_keyword_helper"
+                            android:textSize="10.5sp"
+                            android:textColor="@color/colorSceneHint" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/bg_action_instant"
+                            android:padding="8dp"
+                            android:layout_marginTop="10dp">
+
+                            <ImageView
+                                android:layout_width="16dp"
+                                android:layout_height="16dp"
+                                android:src="@drawable/ic_action_instant"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@null" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:text="@string/action_instant"
+                                android:textSize="11.5sp"
+                                android:textColor="@color/colorActionPurple" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- ===== 场景二：倒计时广告 ===== -->
+                <LinearLayout
+                    android:id="@+id/cardCountdown"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_scene_card_orange"
+                    android:padding="14dp"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/bg_scene_icon_orange"
+                            android:src="@drawable/ic_scene_countdown"
+                            android:scaleType="center"
+                            android:contentDescription="@null" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_marginStart="10dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/scene_countdown_title"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:textColor="@color/colorTextPrimary" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="1dp"
+                                android:text="@string/scene_countdown_desc"
+                                android:textSize="11.5sp"
+                                android:textColor="@color/colorSceneHint" />
+                        </LinearLayout>
+
+                        <androidx.appcompat.widget.SwitchCompat
+                            android:id="@+id/swCountdownEnabled"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:checked="false"
+                            app:thumbTint="@color/switch_thumb_countdown_list"
+                            app:trackTint="@color/switch_track_countdown_list" />
+                    </LinearLayout>
+
+                    <!-- 注意说明：提示型规则已能完成跳过时，无需开启倒计时规则 -->
+                    <TextView
+                        android:id="@+id/tvCountdownNotice"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_scene_notice"
+                        android:padding="9dp"
+                        android:drawableStart="@drawable/ic_warning"
+                        android:drawablePadding="6dp"
+                        android:text="@string/countdown_notice"
+                        android:textSize="11sp"
+                        android:lineSpacingExtra="1dp"
+                        android:textColor="@color/colorWarningHintText" />
+
+                    <LinearLayout
+                        android:id="@+id/layoutCountdownBody"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginTop="12dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ad_keyword_label"
+                            android:textSize="11.5sp"
+                            android:textColor="@color/colorSceneHint" />
+
+                        <EditText
+                            android:id="@+id/etCountdownKeyword"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_input"
+                            android:hint="@string/scene_countdown_keyword_example"
+                            android:inputType="text"
+                            android:textSize="14sp"
+                            android:maxLength="120"
+                            android:padding="10dp"
+                            android:importantForAutofill="no" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/ad_keyword_helper"
+                            android:textSize="10.5sp"
+                            android:textColor="@color/colorSceneHint" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/scene_wait_label"
+                                android:textSize="12sp"
+                                android:textColor="@color/colorSceneHint" />
+
+                            <EditText
+                                android:id="@+id/etWaitSeconds"
+                                android:layout_width="62dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:background="@drawable/bg_input"
+                                android:inputType="numberDecimal"
+                                android:textSize="14sp"
+                                android:maxLength="6"
+                                android:padding="8dp"
+                                android:gravity="center"
+                                android:importantForAutofill="no" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:text="@string/scene_wait_unit"
+                                android:textSize="12sp"
+                                android:textColor="@color/colorSceneHint" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+
+                            <CheckBox
+                                android:id="@+id/cbCountdownRetry"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:minHeight="0dp"
+                                android:minWidth="0dp"
+                                android:text="@string/scene_retry"
+                                android:textSize="12sp"
+                                android:textColor="@color/colorTextPrimary" />
+
+                            <TextView
+                                android:id="@+id/tvRetryDelayLabel"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:text="@string/scene_retry_delay_label"
+                                android:textSize="12sp"
+                                android:textColor="@color/colorSceneHint" />
+
+                            <EditText
+                                android:id="@+id/etRetryDelaySeconds"
+                                android:layout_width="56dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:background="@drawable/bg_input"
+                                android:inputType="numberDecimal"
+                                android:textSize="14sp"
+                                android:maxLength="6"
+                                android:padding="8dp"
+                                android:gravity="center"
+                                android:importantForAutofill="no" />
+
+                            <TextView
+                                android:id="@+id/tvRetryDelayUnit"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="4dp"
+                                android:text="@string/scene_wait_unit"
+                                android:textSize="12sp"
+                                android:textColor="@color/colorSceneHint" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tvRetryHelper"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="@string/scene_retry_helper"
+                            android:textSize="10.5sp"
+                            android:textColor="@color/colorSceneHint" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/bg_action_countdown"
+                            android:padding="8dp"
+                            android:layout_marginTop="10dp">
+
+                            <ImageView
+                                android:layout_width="16dp"
+                                android:layout_height="16dp"
+                                android:src="@drawable/ic_action_countdown"
+                                android:scaleType="fitCenter"
+                                android:contentDescription="@null" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="6dp"
+                                android:text="@string/action_countdown"
+                                android:textSize="11.5sp"
+                                android:textColor="@color/colorActionOrange" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 右下角新增 App 悬浮按钮 -->
+    <ImageButton
+        android:id="@+id/fabAddApp"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_fab"
+        android:contentDescription="@string/add_app"
+        android:elevation="6dp"
+        android:src="@drawable/ic_add"
+        android:scaleType="center" />
+</FrameLayout>

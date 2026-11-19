@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "LINKED_RESOURCES_BINARY_FORMAT",
+    "kind": "Directory"
+  },
+  "applicationId": "com.example.dramaassist.global",
+  "variantName": "overseasDebug",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 2000001,
+      "versionName": "1.0.0-global",
+      "outputFile": "linked-resources-binary-format-overseasDebug.ap_"
+    }
+  ],
+  "elementType": "File"
+}

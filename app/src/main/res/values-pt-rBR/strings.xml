@@ -1,0 +1,117 @@
+<resources>
+    <!-- Nome do App -->
+    <string name="app_name">Drama Auto Assist</string>
+
+    <!-- Interface Principal -->
+    <string name="app_subtitle">Assistente de automação de visualização 100% local</string>
+    <string name="section_target_app">Selecionar App Alvo</string>
+    <string name="target_app_desc">Escolha um app no menu suspenso; as regras abaixo valem apenas para esse app</string>
+    <string name="section_managed_apps">Aplicativos de destino</string>
+    <string name="managed_apps_desc">Toque nas abas para trocar regras, toque no X para excluir; deslize horizontalmente para ver mais</string>
+    <string name="no_apps_hint">Nenhum app adicionado ainda. Toque no botão + no canto inferior direito para adicionar</string>
+    <string name="section_rules">Regras de Pular Anúncio</string>
+    <string name="rules_desc">Pula automaticamente ao detectar palavras-chave da página de anúncio; palavras-chave personalizáveis</string>
+    <string name="rules_disabled_hint">Serviço de acessibilidade não ativado; regras indisponíveis. Toque para ativar, sua configuração será restaurada automaticamente.</string>
+    <string name="select_app_placeholder">Selecionar um app</string>
+    <string name="select_app_first">Por favor, selecione um app primeiro</string>
+    <string name="selected_package_format">Regras atuais: %1$s</string>
+    <string name="footer_note">Esta ferramenta é apenas para automação de operações do usuário; cumpra os termos da plataforma</string>
+    <string name="switch_master">Chave Mestra</string>
+    <string name="switch_on">Ligado</string>
+    <string name="switch_off">Desligado</string>
+    <string name="wait_time_label">Atraso da Ação (seg)</string>
+    <string name="wait_time_hint">ex., 0.8</string>
+    <string name="copy_logs">Copiar Logs</string>
+    <string name="settings">Configurações</string>
+    <string name="accessibility_enabled_status">Acessibilidade: Ativada</string>
+    <string name="accessibility_disabled_status">Acessibilidade: Desativada</string>
+
+    <!-- Serviço de Acessibilidade -->
+    <string name="accessibility_service_description">Assistente de automação leve que executa gestos de pular anúncio via correspondência de palavras-chave quando apps selecionados estão em primeiro plano.</string>
+    <string name="accessibility_not_enabled">Serviço de acessibilidade não ativado</string>
+    <string name="go_settings">Abrir Configurações para ativar</string>
+    <string name="accessibility_guide">Ative o serviço de acessibilidade "Drama Auto Assist" nas configurações do sistema para que a ferramenta detecte anúncios automaticamente e execute ações.</string>
+    <string name="open_accessibility">Ativar Serviço de Acessibilidade</string>
+    <string name="accessibility_enabled">Serviço de Acessibilidade Ativo \u2713</string>
+    <string name="accessibility_hint">Adicione à lista de exceções de otimização de bateria e auto-início para persistência em segundo plano</string>
+
+    <!-- Guia recolhível no card de acessibilidade: Uso + Conformidade -->
+    <string name="guide_toggle_title">Guia de Uso e Conformidade</string>
+    <string name="guide_expand">Expandir &#x25BE;</string>
+    <string name="guide_collapse">Recolher &#x25B4;</string>
+    <string name="copy_logs_icon_desc">Copiar logs de diagnóstico</string>
+
+    <!-- Regras de Anúncio (dois cenários fixos) -->
+    <string name="ad_rules_title">Regras de Correspondência de Anúncio</string>
+    <string name="ad_keyword_label">Palavras-chave da Página de Anúncio</string>
+    <string name="ad_keyword_helper">Separe várias palavras-chave com /; corresponda a qualquer uma para acionar</string>
+    <string name="ad_keyword_example">Anúncio / Patrocinado / Deslize para continuar</string>
+    <string name="ad_enabled">Ativado</string>
+
+    <!-- Cenário 1: Anúncio Tipo Prompt -->
+    <string name="scene_instant_title">Anúncio Tipo Prompt</string>
+    <string name="scene_instant_desc">Pular imediatamente ao detectar palavra-chave da página de anúncio</string>
+    <string name="action_instant">Ação: Deslizar para cima para pular anúncio</string>
+
+    <!-- Cenário 2: Anúncio Contagem Regressiva -->
+    <string name="scene_countdown_title">Anúncio Contagem Regressiva</string>
+    <string name="scene_countdown_desc">Aguardar fim da contagem e depois pular anúncio</string>
+    <string name="countdown_notice">Se a regra tipo prompt já consegue pular, não ative a regra de contagem regressiva para evitar gatilhos duplicados no mesmo anúncio.</string>
+    <string name="scene_wait_label">Aguardar</string>
+    <string name="scene_wait_helper">Segundos a aguardar após correspondência de palavra-chave antes de pular (padrão 4.5s)</string>
+    <string name="scene_wait_unit">seg</string>
+    <string name="scene_retry">Repetir deslize se falhar</string>
+    <string name="scene_retry_delay_label">Atraso de repetição</string>
+    <string name="scene_retry_helper">Após deslize inicial, se anúncio ainda visível após este atraso, deslizar mais uma vez</string>
+    <string name="scene_countdown_keyword_example">s para continuar</string>
+    <string name="action_countdown">Ação: Aguardar depois deslizar para cima para pular anúncio</string>
+
+    <!-- Apps Alvo -->
+    <string name="target_packages_title">Apps Alvo</string>
+    <string name="target_packages_desc">Automatização só roda quando estes apps estão em primeiro plano; separe nomes de pacote com vírgulas.</string>
+    <string name="target_packages_hint">ex. nome do pacote do app</string>
+    <string name="target_packages_empty">Insira pelo menos um nome de pacote de app alvo</string>
+
+    <!-- Notificações -->
+    <string name="notification_channel_id">drama_assist_channel</string>
+    <string name="notification_channel_name">Serviço Drama Assist</string>
+    <string name="notification_service_running">Serviço rodando</string>
+    <string name="notification_service_paused">Serviço pausado</string>
+    <string name="notification_service_waiting">Aguardando permissão de acessibilidade</string>
+
+    <!-- Ações de Gestão de Apps -->
+    <string name="add_app">Adicionar App</string>
+    <string name="search_app_hint">Pesquisar nome do app ou pacote</string>
+    <string name="no_app_match">Nenhum app correspondente encontrado</string>
+    <string name="delete_app">Excluir App</string>
+    <string name="delete_app_message">Excluir "%1$s" e todas as suas regras de pular anúncio? Não pode ser desfeito.</string>
+    <string name="app_deleted">App e suas regras excluídas</string>
+    <string name="app_added">Adicionado "%1$s"</string>
+    <string name="no_more_apps">Não há mais apps para adicionar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Excluir</string>
+
+    <!-- Logs -->
+    <string name="log_prefix">[DramaAssist]</string>
+    <string name="log_copied">Logs copiados para a área de transferência</string>
+
+    <!-- Guia de Uso &   Conformidade -->
+    <string name="usage_title">Guia de Uso</string>
+    <string name="usage_content">
+1. Adicione esta ferramenta à lista de exceções de otimização de bateria para evitar limpeza em segundo plano.
+2. Em alguns dispositivos, adicione ao auto-início para manter o serviço de acessibilidade vivo.
+3. A ferramenta só pula anúncios e toca no próximo episódio automaticamente enquanto assiste nas apps de drama especificadas.
+    </string>
+    <string name="compliance_title">Declaração de Conformidade</string>
+    <string name="compliance_content">
+Esta ferramenta é um assistente de automação de operações do usuário usando AccessibilityService padrão do Android.
+Não modifica dados de apps de terceiros nem adultera a lógica de anúncios da plataforma; todos os dados ficam locais.
+Os usuários devem cumprir os termos de serviço das respectivas plataformas (ex., Hongguo Drama).
+O desenvolvedor não é responsável por banimentos, disputas ou perdas resultantes do uso desta ferramenta.
+    </string>
+
+    <!-- Palavras-chave Padrão das Regras -->
+    <string name="default_keyword_swipe">Deslize para cima para continuar</string>
+    <string name="default_keyword_countdown">s para continuar</string>
+    <string name="default_next_episode">Próximo Episódio</string>
+</resources>

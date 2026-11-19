@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.dramaassist.app-mergeDebugResources-22:/values-xlarge-v4/values-xlarge-v4.xml",
+            "outputFile": "com.example.dramaassist.app-mergeDebugResources-30:/values-xlarge-v4/values-xlarge-v4.xml",
             "map": [
                 {
                     "source": "C:\\Users\\lzp\\.gradle\\caches\\9.6.0\\transforms\\3656d553a9f6e7ec4e560445d818833f\\transformed\\appcompat-1.8.0\\res\\values-xlarge-v4\\values-xlarge-v4.xml",

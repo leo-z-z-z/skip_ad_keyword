@@ -18,8 +18,11 @@
 
     <!-- 语义色 -->
     <color name="colorError">#B00020</color>
+    <color name="colorTextOnError">#FFFFFF</color>
     <color name="colorSuccess">#2E7D32</color>
     <color name="colorWarning">#E65100</color>
+    <color name="colorSecondary">#03DAC6</color>
+    <color name="colorTextOnSecondary">#000000</color>
 
     <!-- 规则场景配色 -->
     <color name="colorScenePurple">#6200EE</color>
@@ -29,6 +32,15 @@
     <color name="colorSceneHint">#8B8896</color>
     <color name="colorActionPurple">#534AB7</color>
     <color name="colorActionOrange">#854F0B</color>
+
+    <!-- Switch 着色 -->
+    <color name="switch_purple">#6200EE</color>
+    <color name="switch_orange">#E08A1E</color>
+    <!-- Switch 轨道色（开/关/禁用） -->
+    <color name="switch_track_off">#E0E0E0</color>
+    <color name="switch_track_disabled">#BDBDBD</color>
+    <color name="switch_track_instant">#BB86FC</color>
+    <color name="switch_track_countdown">#FFB74D</color>
 
     <!-- 无障碍未开启时的警示态 -->
     <color name="colorWarningPageBg">#FFF8EC</color>

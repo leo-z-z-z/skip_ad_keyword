@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 提示型广告：紫色 track 三态 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 禁用：灰 track -->
+    <item android:color="#BDBDBD" android:state_enabled="false" />
+    <!-- 选中：浅紫 -->
+    <item android:color="#BB86FC" android:state_checked="true" />
+    <!-- 未选中：灰 track -->
+    <item android:color="#E0E0E0" />
+</selector>

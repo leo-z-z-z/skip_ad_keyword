@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_rounded"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvRewardTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/reward_ad_title"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextPrimary"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvRewardDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/reward_ad_desc"
+        android:textSize="14sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"
+        android:lineSpacingExtra="4dp" />
+
+    <ProgressBar
+        android:id="@+id/pbRewardLoading"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnWatchAd"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/bg_primary_button"
+        android:text="@string/reward_ad_watch"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextOnPrimary"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvRewardCountdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/reward_ad_auto_dismiss"
+        android:textSize="12sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center" />
+</LinearLayout>

@@ -11,6 +11,8 @@ import android.util.Log
 import android.view.WindowManager
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
+import com.example.dramaassist.ad_reward.AdRewardManager
+import com.example.dramaassist.ad_reward.AccessResult
 
 /**
  * 短剧自动辅助无障碍服务（核心模块）
@@ -66,6 +68,24 @@ class AdSkipAccessibilityService : AccessibilityService() {
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {
         // 检查总开关
         if (!ConfigManager.isMasterEnabled(this)) return
+
+        // 广告奖励访问检查（免费版需看广告解锁 24h）
+        val adManager = AdRewardManager.getInstance()
+        if (adManager != null) {
+            when (adManager.checkAccess()) {
+                AccessResult.GRANTED, AccessResult.TEMP_PASS_GRANTED -> {
+                    // 允许执行，继续后续逻辑
+                }
+                AccessResult.SHOW_AD -> {
+                    LogCollector.add("[AdSkipService] 免费时效过期，拦截自动化，需看广告")
+                    return // 直接返回，不执行后续广告跳过逻辑
+                }
+                AccessResult.DENIED -> {
+                    LogCollector.add("[AdSkipService] 广告不可用，拦截自动化")
+                    return
+                }
+            }
+        }
 
         val packageName = event?.packageName?.toString() ?: return
 

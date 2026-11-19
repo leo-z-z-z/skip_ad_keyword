@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 域名白名单：仅允许广告 SDK 相关域名的 HTTPS 连接 -->
+    <domain-config cleartextTrafficPermitted="false">
+        <!-- 穿山甲（国内）域名 -->
+        <domain includeSubdomains="true">pangle.cn</domain>
+        <domain includeSubdomains="true">snssdk.com</domain>
+        <domain includeSubdomains="true">bytedance.com</domain>
+        <domain includeSubdomains="true">toutiao.com</domain>
+
+        <!-- 优量汇（国内备选）域名 -->
+        <domain includeSubdomains="true">qq.com</domain>
+        <domain includeSubdomains="true">gtimg.com</domain>
+
+        <!-- AdMob / Google Ads（海外）域名 -->
+        <domain includeSubdomains="true">google.com</domain>
+        <domain includeSubdomains="true">googleapis.com</domain>
+        <domain includeSubdomains="true">gstatic.com</domain>
+        <domain includeSubdomains="true">googleadservices.com</domain>
+        <domain includeSubdomains="true">googlesyndication.com</domain>
+        <domain includeSubdomains="true">doubleclick.net</domain>
+
+        <!-- AppLovin MAX（海外聚合）域名 -->
+        <domain includeSubdomains="true">applovin.com</domain>
+        <domain includeSubdomains="true">applovinmedia.com</domain>
+
+        <!-- Meta Audience Network（海外）域名 -->
+        <domain includeSubdomains="true">facebook.net</domain>
+        <domain includeSubdomains="true">fbcdn.net</domain>
+
+        <!-- Unity Ads（海外）域名 -->
+        <domain includeSubdomains="true">unity3d.com</domain>
+        <domain includeSubdomains="true">unityads.unity3d.com</domain>
+
+        <!-- GitHub Releases API（应用内更新检查） -->
+        <domain includeSubdomains="true">api.github.com</domain>
+        <domain includeSubdomains="true">github.com</domain>
+        <domain includeSubdomains="true">objects.githubusercontent.com</domain>
+
+        <!-- 隐私协议/用户协议网页（可选，按实际域名配置） -->
+        <!-- <domain includeSubdomains="true">yourdomain.com</domain> -->
+    </domain-config>
+
+    <!-- 调试模式下允许明文流量（仅 debug 包生效，release 包自动忽略） -->
+    <debug-overrides>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </debug-overrides>
+
+    <!-- 基础配置：拒绝所有明文流量 -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

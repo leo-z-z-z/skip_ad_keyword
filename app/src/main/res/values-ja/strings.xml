@@ -1,0 +1,118 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Drama Auto Assist</string>
+
+    <!-- Main UI -->
+    <string name="app_subtitle">ローカル専用の視聴自動化アシスタント</string>
+    <string name="section_target_app">対象アプリを選択</string>
+    <string name="target_app_desc">ドロップダウンからアプリを選択；以下のルールはそのアプリのみに適用されます</string>
+    <string name="section_managed_apps">対象アプリ</string>
+    <string name="managed_apps_desc">タブをタップしてルールを切り替え、Xをタップして削除；横スワイプでさらに表示</string>
+    <string name="no_apps_hint">アプリがまだ追加されていません。右下の+ボタンをタップして追加</string>
+    <string name="section_rules">広告スキップ ルール</string>
+    <string name="rules_desc">広告ページのキーワード検出時に自動スキップ；キーワードはカスタマイズ可能</string>
+    <string name="rules_disabled_hint">アクセシビリティ サービスが無効；ルールを使用できません。タップして有効化、設定は自動的に復元されます。</string>
+    <string name="select_app_placeholder">アプリを選択</string>
+    <string name="select_app_first">まずアプリを選択してください</string>
+    <string name="selected_package_format">現在のルール: %1$s</string>
+    <string name="footer_note">このツールはユーザー操作の自動化のみを目的としています。プラットフォームの利用規約を遵守してください</string>
+    <string name="language_selector">言語</string>
+    <string name="switch_master">メイン スイッチ</string>
+    <string name="switch_on">オン</string>
+    <string name="switch_off">オフ</string>
+    <string name="wait_time_label">アクション遅延 (秒)</string>
+    <string name="wait_time_hint">例: 0.8</string>
+    <string name="copy_logs">ログをコピー</string>
+    <string name="settings">設定</string>
+    <string name="accessibility_enabled_status">アクセシビリティ: 有効</string>
+    <string name="accessibility_disabled_status">アクセシビリティ: 無効</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_description">選択したアプリがフォアグラウンドにあるとき、キーワード マッチングに基づいて広告スキップなどの自動ジェスチャーを実行する軽量自動化アシスタント。</string>
+    <string name="accessibility_not_enabled">アクセシビリティ サービスが無効</string>
+    <string name="go_settings">設定を開いて有効化</string>
+    <string name="accessibility_guide">システム設定で "Drama Auto Assist" アクセシビリティ サービスを有効にすると、ツールが自動的に広告を検出してアクションを実行できるようになります。</string>
+    <string name="open_accessibility">アクセシビリティ サービスを有効化</string>
+    <string name="accessibility_enabled">アクセシビリティ サービス有効 \u2713</string>
+    <string name="accessibility_hint">バッテリー最適化の除外リストと自動起動に追加してバックグラウンドでの常駐を確保</string>
+
+    <!-- Collapsible guide in accessibility card: Usage + Compliance -->
+    <string name="guide_toggle_title">使用ガイドとコンプライアンス</string>
+    <string name="guide_expand">展開 &#x25BE;</string>
+    <string name="guide_collapse">折りたたみ &#x25B4;</string>
+    <string name="copy_logs_icon_desc">診断ログをコピー</string>
+
+    <!-- Ad Rules (two fixed scenarios) -->
+    <string name="ad_rules_title">広告マッチング ルール</string>
+    <string name="ad_keyword_label">広告ページ キーワード</string>
+    <string name="ad_keyword_helper">複数のキーワードを / で区切る；いずれか一致でトリガー</string>
+    <string name="ad_keyword_example">広告 / スポンサー / 上スワイプで続行</string>
+    <string name="ad_enabled">有効</string>
+
+    <!-- Scenario 1: Prompt-type Ad -->
+    <string name="scene_instant_title">プロンプト型広告</string>
+    <string name="scene_instant_desc">広告ページ キーワード検出時に即座にスキップ</string>
+    <string name="action_instant">アクション: 上スワイプで広告をスキップ</string>
+
+    <!-- Scenario 2: Countdown Ad -->
+    <string name="scene_countdown_title">カウントダウン広告</string>
+    <string name="scene_countdown_desc">カウントダウン終了後に広告をスキップ</string>
+    <string name="countdown_notice">プロンプト型ルールで既にスキップできる場合、カウントダウン ルールを有効にする必要はありません。同じ広告で重複トリガーを防ぐためです。</string>
+    <string name="scene_wait_label">待機</string>
+    <string name="scene_wait_helper">キーワード一致後、スキップまで待機する秒数 (デフォルト 4.5秒)</string>
+    <string name="scene_wait_unit">秒</string>
+    <string name="scene_retry">失敗時に再スワイプ</string>
+    <string name="scene_retry_delay_label">再試行遅延</string>
+    <string name="scene_retry_helper">初回スワイプ後、設定時間経過しても広告が表示されている場合、もう一度スワイプ</string>
+    <string name="scene_countdown_keyword_example">sで続行</string>
+    <string name="action_countdown">アクション: 待機後、上スワイプで広告をスキップ</string>
+
+    <!-- Target Apps -->
+    <string name="target_packages_title">対象アプリ</string>
+    <string name="target_packages_desc">これらのアプリがフォアグラウンドにあるときのみ自動化を実行；パッケージ名はカンマで区切る。</string>
+    <string name="target_packages_hint">例: アプリのパッケージ名</string>
+    <string name="target_packages_empty">少なくとも1つの対象アプリ パッケージ名を入力してください</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_id">drama_assist_channel</string>
+    <string name="notification_channel_name">Drama Assist サービス</string>
+    <string name="notification_service_running">サービス実行中</string>
+    <string name="notification_service_paused">サービス一時停止</string>
+    <string name="notification_service_waiting">アクセシビリティ権限を待機中</string>
+
+    <!-- App Management Actions -->
+    <string name="add_app">アプリを追加</string>
+    <string name="search_app_hint">アプリ名またはパッケージ名で検索</string>
+    <string name="no_app_match">一致するアプリが見つかりません</string>
+    <string name="delete_app">アプリを削除</string>
+    <string name="delete_app_message">"%1$s" とそのすべての広告スキップ ルールを削除しますか？この操作は元に戻せません。</string>
+    <string name="app_deleted">アプリとそのルールを削除しました</string>
+    <string name="app_added">"%1$s" を追加しました</string>
+    <string name="no_more_apps">追加できるアプリがありません</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+
+    <!-- Logs -->
+    <string name="log_prefix">[DramaAssist]</string>
+    <string name="log_copied">ログをクリップボードにコピーしました</string>
+
+    <!-- Usage Guide & Compliance -->
+    <string name="usage_title">使用ガイド</string>
+    <string name="usage_content">
+1. バッテリー最適化の除外リストにこのツールを追加して、バックグラウンド クリーンアップを防止します。
+2. 一部のデバイスでは、自動起動の除外リストに追加してアクセシビリティ サービスを維持します。
+3. ツールは指定されたドラマ アプリで視聴中に広告を自動スキップし、次のエピソードをタップするのみです。
+    </string>
+    <string name="compliance_title">コンプライアンス声明</string>
+    <string name="compliance_content">
+このツールは標準的な Android AccessibilityService を使用するユーザー操作自動化アシスタントです。
+第三者アプリのデータを変更したり、プラットフォームの広告ロジックを改ざんしたりせず、すべてのデータはローカルに保存されます。
+ユーザーは各プラットフォーム (例: 紅果ドラマ) の利用規約を遵守する必要があります。
+開発者はこのツールの使用によるいかなる禁止、紛争、損失についても責任を負いません。
+    </string>
+
+    <!-- Default Rule Keywords -->
+    <string name="default_keyword_swipe">上スワイプで続行</string>
+    <string name="default_keyword_countdown">sで続行</string>
+    <string name="default_next_episode">次のエピソード</string>
+</resources>

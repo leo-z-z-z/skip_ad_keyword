@@ -19,7 +19,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="20dp">
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="20dp">
 
             <!-- ============ 顶部标题区 ============ -->
             <LinearLayout
@@ -28,22 +31,50 @@
                 android:orientation="vertical"
                 android:layout_marginBottom="20dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/app_name"
-                    android:textSize="28sp"
-                    android:textStyle="bold"
-                    android:textColor="@color/colorTextPrimary" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="@string/app_subtitle"
-                    android:textSize="14sp"
-                    android:textColor="@color/colorTextSecondary" />
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/app_name"
+                        android:textSize="28sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+
+                    <!-- 语言切换按钮：胶囊形，显示 L -->
+                    <TextView
+                        android:id="@+id/btnLanguage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="26dp"
+                        android:layout_marginEnd="4dp"
+                        android:background="@drawable/bg_language_button"
+                        android:contentDescription="@string/language_selector"
+                        android:gravity="center"
+                        android:text="L"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorPrimary"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:paddingHorizontal="10dp"
+                        android:includeFontPadding="false" />
+                </LinearLayout>
+
             </LinearLayout>
+
+            <!-- ============ 跳过权限横幅（核心入口：状态+看广告） ============ -->
+            <com.example.dramaassist.ad_reward.ui.CountdownBanner
+                android:id="@+id/countdownBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="12dp"
+                android:elevation="4dp" />
 
             <!-- ============ 卡片1：无障碍服务授权状态 ============ -->
             <LinearLayout
@@ -55,11 +86,19 @@
                 android:layout_marginBottom="16dp"
                 android:elevation="2dp">
 
+                <!-- 状态行：图标 + 文本 -->
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
                     android:gravity="center_vertical">
+
+                    <ImageView
+                        android:id="@+id/ivAccessibilityIcon"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_marginEnd="8dp"
+                        android:contentDescription="@null" />
 
                     <TextView
                         android:id="@+id/tvAccessibilityStatus"
@@ -69,34 +108,45 @@
                         android:textSize="16sp"
                         android:textStyle="bold"
                         android:textColor="@color/colorTextPrimary" />
-
-                    <Button
-                        android:id="@+id/btnOpenAccessibility"
-                        style="?android:attr/borderlessButtonStyle"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_gravity="end"
-                        android:textColor="@color/colorPrimary"
-                        android:text="@string/go_settings" />
-
-                    <ImageButton
-                        android:id="@+id/btnCopyLogsIcon"
-                        android:layout_width="13dp"
-                        android:layout_height="13dp"
-                        android:layout_marginStart="2dp"
-                        android:background="?attr/selectableItemBackgroundBorderless"
-                        android:contentDescription="@string/copy_logs_icon_desc"
-                        android:src="@drawable/ic_copy_logs"
-                        android:scaleType="fitCenter" />
                 </LinearLayout>
 
+                <!-- 主行动按钮（未开启时显示） -->
+                <Button
+                    android:id="@+id/btnOpenAccessibility"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_primary_button"
+                    android:text="@string/open_accessibility"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextOnPrimary"
+                    android:visibility="gone" />
+
+                <!-- 已开启态提示（开启时显示） -->
                 <TextView
+                    android:id="@+id/tvAccessibilityEnabled"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:background="@drawable/bg_outline_button"
+                    android:text="@string/accessibility_enabled"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorSuccess"
+                    android:visibility="gone" />
+
+                <!-- 关键提示：白名单/自启动 -->
+                <TextView
+                    android:id="@+id/tvAccessibilityHint"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="@string/accessibility_guide"
-                    android:textSize="13sp"
-                    android:lineSpacingExtra="2dp"
+                    android:layout_marginTop="10dp"
+                    android:drawableStart="@drawable/ic_info_outline"
+                    android:drawablePadding="6dp"
+                    android:text="@string/accessibility_hint"
+                    android:textSize="12sp"
                     android:textColor="@color/colorTextSecondary" />
 
                 <!-- 可折叠：使用说明与合规声明 -->
@@ -110,15 +160,15 @@
                     android:clickable="true"
                     android:focusable="true"
                     android:background="?attr/selectableItemBackground"
-                    android:paddingTop="6dp"
-                    android:paddingBottom="6dp">
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp">
 
                     <TextView
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:text="@string/guide_toggle_title"
-                        android:textSize="14sp"
+                        android:textSize="13sp"
                         android:textStyle="bold"
                         android:textColor="@color/colorPrimary" />
 
@@ -127,7 +177,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/guide_expand"
-                        android:textSize="13sp"
+                        android:textSize="12sp"
                         android:textColor="@color/colorPrimary" />
                 </LinearLayout>
 
@@ -178,7 +228,7 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- ============ 卡片2：管理的 App（横向标签栏） ============ -->
+            <!-- ============ 卡片2：目标应用 ============ -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -188,58 +238,73 @@
                 android:layout_marginBottom="16dp"
                 android:elevation="2dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/section_managed_apps"
-                    android:textSize="15sp"
-                    android:textStyle="bold"
-                    android:textColor="@color/colorPrimary"
-                    android:layout_marginBottom="4dp" />
-
-                <TextView
+                <!-- 卡片标题：左侧标题 + 右侧新增按钮 -->
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/managed_apps_desc"
-                    android:textSize="13sp"
-                    android:textColor="@color/colorTextSecondary"
-                    android:layout_marginBottom="10dp" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
 
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/section_managed_apps"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/colorTextPrimary" />
+
+                    <!-- 新增目标应用按钮：36dp 圆形，主色背景 + 白色加号 -->
+                    <ImageButton
+                        android:id="@+id/btnAddTargetApp"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
+                        android:background="@drawable/bg_fab"
+                        android:contentDescription="@string/add_app"
+                        android:src="@drawable/ic_add"
+                        android:scaleType="center"
+                        android:padding="8dp" />
+                </LinearLayout>
+
+                <!-- 空状态 -->
                 <TextView
                     android:id="@+id/tvNoAppsHint"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:gravity="center"
-                    android:paddingTop="12dp"
-                    android:paddingBottom="12dp"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="24dp"
                     android:text="@string/no_apps_hint"
                     android:textSize="13sp"
                     android:lineSpacingExtra="2dp"
                     android:textColor="@color/colorTextSecondary"
                     android:visibility="gone" />
 
-                <HorizontalScrollView
-                    android:id="@+id/tabsScroll"
+                <!-- App 标签流式布局（支持换行） -->
+                <com.example.dramaassist.FlowLayout
+                    android:id="@+id/containerAppTabs"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:scrollbars="none"
-                    android:fillViewport="false">
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp"
+                    android:visibility="gone" />
 
-                    <LinearLayout
-                        android:id="@+id/containerAppTabs"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal"
-                        android:paddingEnd="4dp" />
-                </HorizontalScrollView>
-
+                <!-- 当前选中 App 指示 -->
                 <TextView
                     android:id="@+id/tvSelectedPackage"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="10dp"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:background="@drawable/bg_selected_app_indicator"
                     android:textSize="12sp"
-                    android:textColor="@color/colorTextSecondary" />
+                    android:textColor="@color/colorPrimary"
+                    android:gravity="center"
+                    android:visibility="gone" />
             </LinearLayout>
 
             <!-- ============ 卡片3：该 App 的上滑规则 ============ -->
@@ -346,13 +411,13 @@
                                 android:textColor="@color/colorSceneHint" />
                         </LinearLayout>
 
-                        <androidx.appcompat.widget.SwitchCompat
-                            android:id="@+id/swInstantEnabled"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:checked="true"
-                            app:thumbTint="@color/switch_purple"
-                            app:trackTint="@color/switch_purple" />
+<androidx.appcompat.widget.SwitchCompat
+                                android:id="@+id/swInstantEnabled"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:checked="false"
+                                app:thumbTint="@color/switch_thumb_instant_list"
+                                app:trackTint="@color/switch_track_instant_list" />
                     </LinearLayout>
 
                     <LinearLayout
@@ -469,9 +534,9 @@
                             android:id="@+id/swCountdownEnabled"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:checked="true"
-                            app:thumbTint="@color/switch_orange"
-                            app:trackTint="@color/switch_orange" />
+                            android:checked="false"
+                            app:thumbTint="@color/switch_thumb_countdown_list"
+                            app:trackTint="@color/switch_track_countdown_list" />
                     </LinearLayout>
 
                     <!-- 注意说明：提示型规则已能完成跳过时，无需开启倒计时规则 -->
@@ -649,8 +714,8 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- 右下角新增 App 悬浮按钮 -->
-    <ImageButton
+    <!-- 右下角看广告入口悬浮按钮 -->
+    <TextView
         android:id="@+id/fabAddApp"
         android:layout_width="56dp"
         android:layout_height="56dp"
@@ -658,8 +723,14 @@
         android:layout_marginEnd="20dp"
         android:layout_marginBottom="20dp"
         android:background="@drawable/bg_fab"
-        android:contentDescription="@string/add_app"
+        android:contentDescription="@string/fab_watch_ad"
         android:elevation="6dp"
-        android:src="@drawable/ic_add"
-        android:scaleType="center" />
+        android:gravity="center"
+        android:text="免"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextOnPrimary"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless" />
 </FrameLayout>

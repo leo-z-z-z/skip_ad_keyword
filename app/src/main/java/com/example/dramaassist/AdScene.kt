@@ -55,12 +55,12 @@ data class AdScene(
         fun default(type: String): AdScene = when (type) {
             SceneType.COUNTDOWN -> AdScene(
                 keyword = DEFAULT_COUNTDOWN_KEYWORD,
-                enabled = true,
+                enabled = false,
                 waitSeconds = DEFAULT_WAIT_SECONDS,
                 retryEnabled = true,
                 retryDelaySeconds = DEFAULT_RETRY_DELAY_SECONDS
             )
-            else -> AdScene(keyword = DEFAULT_INSTANT_KEYWORD, enabled = true)
+            else -> AdScene(keyword = DEFAULT_INSTANT_KEYWORD, enabled = false)
         }
     }
 }

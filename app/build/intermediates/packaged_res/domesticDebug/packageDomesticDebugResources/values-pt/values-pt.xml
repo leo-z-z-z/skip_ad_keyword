@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_disabled_status">Acessibilidade: Desativada</string>
+    <string name="accessibility_enabled">Serviço de Acessibilidade Ativo \u2713</string>
+    <string name="accessibility_enabled_status">Acessibilidade: Ativada</string>
+    <string name="accessibility_guide">Ative o serviço de acessibilidade "Drama Auto Assist" nas definições do sistema para que a ferramenta detete anúncios automaticamente e execute ações.</string>
+    <string name="accessibility_hint">Adicione à lista de exceções de otimização de bateria e auto-início para persistência em segundo plano</string>
+    <string name="accessibility_not_enabled">Serviço de acessibilidade não ativado</string>
+    <string name="accessibility_service_description">Assistente de automação leve que executa gestos de saltar anúncio via correspondência de palavras-chave quando apps selecionadas estão em primeiro plano.</string>
+    <string name="action_countdown">Ação: Aguardar depois deslizar para cima para saltar anúncio</string>
+    <string name="action_instant">Ação: Deslizar para cima para saltar anúncio</string>
+    <string name="ad_enabled">Ativado</string>
+    <string name="ad_keyword_example">Anúncio / Patrocinado / Deslize para cima para continuar</string>
+    <string name="ad_keyword_helper">Separe várias palavras-chave com /; corresponda a qualquer uma para acionar</string>
+    <string name="ad_keyword_label">Palavras-chave da Página de Anúncio</string>
+    <string name="ad_rules_title">Regras de Correspondência de Anúncio</string>
+    <string name="add_app">Adicionar App</string>
+    <string name="app_added">Adicionado "%1$s"</string>
+    <string name="app_deleted">App e as suas regras eliminadas</string>
+    <string name="app_name">Drama Auto Assist</string>
+    <string name="app_subtitle">Assistente de automação de visualização 100% local</string>
+    <string name="cancel">Cancelar</string>
+    <string name="compliance_content">
+Esta ferramenta é um assistente de automação de operações do utilizador usando AccessibilityService padrão do Android.
+Não modifica dados de apps de terceiros nem adultera a lógica de anúncios da plataforma; todos os dados ficam locais.
+Os utilizadores devem cumprir os termos de serviço das respetivas plataformas (ex., Hongguo Drama).
+O programador não é responsável por banimentos, disputas ou perdas resultantes do uso desta ferramenta.
+    </string>
+    <string name="compliance_title">Declaração de Conformidade</string>
+    <string name="copy_logs">Copiar Registos</string>
+    <string name="copy_logs_icon_desc">Copiar registos de diagnóstico</string>
+    <string name="countdown_notice">Se a regra tipo prompt já consegue saltar, não ative a regra de contagem decrescente para evitar gatilhos duplicados no mesmo anúncio.</string>
+    <string name="default_keyword_countdown">s para continuar</string>
+    <string name="default_keyword_swipe">Deslize para cima para continuar</string>
+    <string name="default_next_episode">Próximo Episódio</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_app">Eliminar App</string>
+    <string name="delete_app_message">Eliminar "%1$s" e todas as suas regras de saltar anúncio? Não pode ser desfeito.</string>
+    <string name="footer_note">Esta ferramenta é apenas para automação de operações do utilizador; cumpra os termos da plataforma</string>
+    <string name="go_settings">Abrir Definições para ativar</string>
+    <string name="guide_collapse">Recolher ▴</string>
+    <string name="guide_expand">Expandir ▾</string>
+    <string name="guide_toggle_title">Guia de Utilização e Conformidade</string>
+    <string name="log_copied">Registos copiados para a área de transferência</string>
+    <string name="log_prefix">[DramaAssist]</string>
+    <string name="managed_apps_desc">Toque nos separadores para trocar regras, toque no X para apagar; deslize horizontalmente para ver mais</string>
+    <string name="no_app_match">Nenhuma app correspondente encontrada</string>
+    <string name="no_apps_hint">Nenhuma app adicionada ainda. Toque no botão + no canto inferior direito para adicionar</string>
+    <string name="no_more_apps">Não há mais apps para adicionar</string>
+    <string name="notification_channel_id">drama_assist_channel</string>
+    <string name="notification_channel_name">Serviço Drama Assist</string>
+    <string name="notification_service_paused">Serviço em pausa</string>
+    <string name="notification_service_running">Serviço a correr</string>
+    <string name="notification_service_waiting">À espera de permissão de acessibilidade</string>
+    <string name="open_accessibility">Ativar Serviço de Acessibilidade</string>
+    <string name="rules_desc">Salta automaticamente ao detetar palavras-chave da página de anúncio; palavras-chave personalizáveis</string>
+    <string name="rules_disabled_hint">Serviço de acessibilidade não ativado; regras indisponíveis. Toque para ativar, a sua configuração será restaurada automaticamente.</string>
+    <string name="scene_countdown_desc">Aguardar fim da contagem e depois saltar anúncio</string>
+    <string name="scene_countdown_keyword_example">s para continuar</string>
+    <string name="scene_countdown_title">Anúncio Contagem Decrescente</string>
+    <string name="scene_instant_desc">Saltar imediatamente ao detetar palavra-chave da página de anúncio</string>
+    <string name="scene_instant_title">Anúncio Tipo Prompt</string>
+    <string name="scene_retry">Repetir deslize se falhar</string>
+    <string name="scene_retry_delay_label">Atraso de repetição</string>
+    <string name="scene_retry_helper">Após deslize inicial, se anúncio ainda visível após este atraso, deslizar mais uma vez</string>
+    <string name="scene_wait_helper">Segundos a aguardar após correspondência de palavra-chave antes de saltar (padrão 4.5s)</string>
+    <string name="scene_wait_label">Aguardar</string>
+    <string name="scene_wait_unit">seg</string>
+    <string name="search_app_hint">Pesquisar nome da app ou pacote</string>
+    <string name="section_managed_apps">Aplicativos de destino</string>
+    <string name="section_rules">Regras de Saltar Anúncio</string>
+    <string name="section_target_app">Selecionar App Alvo</string>
+    <string name="select_app_first">Por favor, selecione uma app primeiro</string>
+    <string name="select_app_placeholder">Selecionar uma app</string>
+    <string name="selected_package_format">Regras atuais: %1$s</string>
+    <string name="settings">Definições</string>
+    <string name="switch_master">Interruptor Principal</string>
+    <string name="switch_off">Desligado</string>
+    <string name="switch_on">Ligado</string>
+    <string name="target_app_desc">Escolha uma app no menu; as regras abaixo valem apenas para essa app</string>
+    <string name="target_packages_desc">Automatização só corre quando estas apps estão em primeiro plano; separe nomes de pacote com vírgulas.</string>
+    <string name="target_packages_empty">Insira pelo menos um nome de pacote de app alvo</string>
+    <string name="target_packages_hint">ex. nome do pacote da app</string>
+    <string name="target_packages_title">Apps Alvo</string>
+    <string name="usage_content">
+1. Adicione esta ferramenta à lista de exceções de otimização de bateria para evitar limpeza em segundo plano.
+2. Nalguns dispositivos, adicione ao auto-início para manter o serviço de acessibilidade vivo.
+3. A ferramenta só salta anúncios e toca no próximo episódio automaticamente enquanto assiste nas apps de drama especificadas.
+    </string>
+    <string name="usage_title">Guia de Utilização</string>
+    <string name="wait_time_hint">ex., 0.8</string>
+    <string name="wait_time_label">Atraso da Ação (seg)</string>
+</resources>

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.dramaassist.app-mergeDebugResources-22:/values-en-rXC/values-en-rXC.xml",
+            "outputFile": "com.example.dramaassist.app-mergeDebugResources-30:/values-en-rXC/values-en-rXC.xml",
             "map": [
                 {
                     "source": "C:\\Users\\lzp\\.gradle\\caches\\9.6.0\\transforms\\e66d8870d2f7e84056df4238831459b0\\transformed\\core-1.19.1\\res\\values-en-rXC\\values-en-rXC.xml",
