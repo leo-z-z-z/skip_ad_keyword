@@ -107,7 +107,7 @@
     <string name="compliance_content">
 This tool is a user operation automation assistant using standard Android AccessibilityService.
 It does not modify any third-party app data or tamper with platform ad logic; all data stays local.
-Users must comply with the terms of service of respective platforms (e.g., Hongguo Drama).
+Users must comply with the terms of service of the apps/platforms they use.
 Developer is not responsible for any bans, disputes, or losses from using this tool.
     </string>
 

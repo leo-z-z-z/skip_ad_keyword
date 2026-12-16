@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- 网络权限：广告 SDK 必需（国内穿山甲/海外 AdMob+MAX 均需） -->
+    <!-- 网络权限：应用内更新检查（GitHub Releases）必需 -->
     <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
-    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
     <!-- 前台服务/通知权限：保持原有功能 -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <!--
       包可见性声明（Android 11 / API 30+ 必需）：
-      默认本 App 只能看到系统应用和少数核心应用，看不到红果短剧等普通第三方 App。
+      默认本 App 只能看到系统应用和少数核心应用，看不到普通第三方 App。
       声明查询带 MAIN/LAUNCHER 的 intent 后，queryIntentActivities() 才能枚举所有
       带桌面启动图标的已安装应用，供首页下拉框选择。
       这是官方推荐做法，无需 QUERY_ALL_PACKAGES 危险权限。
@@ -22,15 +18,6 @@
         <intent>
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
-        </intent>
-        <!-- 穿山甲需要查询浏览器/应用市场包名 -->
-        <intent>
-            <action android:name="android.intent.action.VIEW" />
-            <data android:scheme="https" />
-        </intent>
-        <intent>
-            <action android:name="android.intent.action.VIEW" />
-            <data android:scheme="http" />
         </intent>
     </queries>
 
@@ -43,8 +30,7 @@
         android:theme="@style/Theme.DramaAssist"
         android:enabled="true"
         android:exported="false"
-        android:networkSecurityConfig="@xml/network_security_config"
-        tools:replace="android:allowBackup,android:networkSecurityConfig">
+        android:networkSecurityConfig="@xml/network_security_config">
 
         <activity
             android:name="com.example.dramaassist.MainActivity"
@@ -72,25 +58,6 @@
                 android:resource="@xml/accessibility_service_config" />
         </service>
 
-        <!-- ===== 广告 SDK 元数据配置 ===== -->
-        <!-- 穿山甲 App ID（国内版，正式上线时替换为真实 ID） -->
-        <meta-data
-            android:name="com.bytedance.sdk.openadsdk.APP_ID"
-            android:value="YOUR_PANGLE_APP_ID"
-            tools:replace="android:value" />
-
-        <!-- AdMob App ID（海外版，正式上线时替换为真实 ID） -->
-        <meta-data
-            android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="YOUR_ADMOB_APP_ID"
-            tools:replace="android:value" />
-
-        <!-- AppLovin MAX SDK Key（海外聚合，正式上线时替换） -->
-        <meta-data
-            android:name="applovin.sdk.key"
-            android:value="YOUR_MAX_SDK_KEY"
-            tools:replace="android:value" />
-
-    </application>
+        </application>
 
 </manifest>

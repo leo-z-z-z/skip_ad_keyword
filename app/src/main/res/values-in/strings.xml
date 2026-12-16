@@ -106,7 +106,7 @@
     <string name="compliance_content">
 Alat ini adalah asisten otomatisasi operasi pengguna menggunakan Android AccessibilityService standar.
 Alat ini tidak memodifikasi data aplikasi pihak ketiga atau memanipulasi logika iklan platform; semua data tetap lokal.
-Pengguna harus mematuhi syarat layanan platform yang bersangkutan (mis., Hongguo Drama).
+Pengguna harus mematuhi syarat layanan aplikasi/platform yang mereka gunakan.
 Pengembang tidak bertanggung jawab atas pemblokiran, sengketa, atau kerugian apa pun akibat penggunaan alat ini.
     </string>
 

@@ -6,32 +6,6 @@
     android:padding="16dp">
 
     <TextView
-        android:id="@+id/tvConsentStatus"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="隐私协议状态"
-        android:textSize="16sp"
-        android:textColor="@color/colorTextPrimary"
-        android:padding="12dp"
-        android:background="@drawable/bg_dialog_rounded" />
-
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="16dp" />
-
-    <Button
-        android:id="@+id/btnRevokeConsent"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/privacy_revoke_consent"
-        android:backgroundTint="@color/colorError"
-        android:textColor="@color/colorTextOnError" />
-
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="16dp" />
-
-    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="相关协议文档"

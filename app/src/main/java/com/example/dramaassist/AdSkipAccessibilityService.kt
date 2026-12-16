@@ -11,8 +11,6 @@ import android.util.Log
 import android.view.WindowManager
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
-import com.example.dramaassist.ad_reward.AdRewardManager
-import com.example.dramaassist.ad_reward.AccessResult
 
 /**
  * 短剧自动辅助无障碍服务（核心模块）
@@ -58,9 +56,11 @@ class AdSkipAccessibilityService : AccessibilityService() {
 
     override fun onServiceConnected() {
         super.onServiceConnected()
-        LogCollector.add("无障碍服务已连接")
+        val masterEnabled = ConfigManager.isMasterEnabled(this)
+        val targetPackages = ConfigManager.getConfiguredPackages(this)
+        LogCollector.add("🔧 无障碍服务已连接 | masterSwitch=$masterEnabled | 受管包名=$targetPackages")
         NotificationHelper.init(this)
-        NotificationHelper.show(this, ConfigManager.isMasterEnabled(this))
+        NotificationHelper.show(this, masterEnabled)
         applyServiceInfo()
         ConfigManager.registerListener(this, prefsListener)
     }
@@ -68,24 +68,6 @@ class AdSkipAccessibilityService : AccessibilityService() {
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {
         // 检查总开关
         if (!ConfigManager.isMasterEnabled(this)) return
-
-        // 广告奖励访问检查（免费版需看广告解锁 24h）
-        val adManager = AdRewardManager.getInstance()
-        if (adManager != null) {
-            when (adManager.checkAccess()) {
-                AccessResult.GRANTED, AccessResult.TEMP_PASS_GRANTED -> {
-                    // 允许执行，继续后续逻辑
-                }
-                AccessResult.SHOW_AD -> {
-                    LogCollector.add("[AdSkipService] 免费时效过期，拦截自动化，需看广告")
-                    return // 直接返回，不执行后续广告跳过逻辑
-                }
-                AccessResult.DENIED -> {
-                    LogCollector.add("[AdSkipService] 广告不可用，拦截自动化")
-                    return
-                }
-            }
-        }
 
         val packageName = event?.packageName?.toString() ?: return
 
@@ -160,10 +142,14 @@ class AdSkipAccessibilityService : AccessibilityService() {
             // 冷却：包名 + 场景 + 关键词，避免多 App 配相同关键词时共享冷却
             val coolKey = "$packageName|$sceneType|$hit"
             val last = lastTriggerAt[coolKey] ?: 0L
-            if (now - last < TRIGGER_COOLDOWN_MS) continue
+            if (now - last < TRIGGER_COOLDOWN_MS) {
+                LogCollector.add("${appTag(appLabel)}冷却中，跳过 ${sceneName(sceneType)}「$hit」 (${now - last}ms < ${TRIGGER_COOLDOWN_MS}ms)")
+                continue
+            }
             lastTriggerAt[coolKey] = now
 
-            LogCollector.add("${appTag(appLabel)}命中${sceneName(sceneType)}「$hit」")
+            LogCollector.add("${appTag(appLabel)}✅ 命中${sceneName(sceneType)}「$hit」，准备执行")
+            LogCollector.add("${appTag(appLabel)}  场景配置: enabled=${scene.enabled}, waitSeconds=${scene.waitSeconds}, retryEnabled=${scene.retryEnabled}, retryDelaySeconds=${scene.retryDelaySeconds}")
             when (sceneType) {
                 SceneType.COUNTDOWN -> scheduleSwipe(
                     firstDelayMs = (scene.waitSeconds * 1000).toLong().coerceAtLeast(0L),
@@ -196,7 +182,7 @@ class AdSkipAccessibilityService : AccessibilityService() {
 
     private fun collectNodeText(node: AccessibilityNodeInfo?, list: MutableList<String>) {
         if (node == null) return
-        // 抖音等 App 的提示文字常放在 contentDescription 而非 text，两者都要收集，
+        // 部分 App 的提示文字常放在 contentDescription 而非 text，两者都要收集，
         // 否则界面明明显示「上滑继续观看短视频」却永远匹配不到。
         val text = node.text?.toString()
         if (!text.isNullOrBlank()) list.add(text)
@@ -300,7 +286,10 @@ class AdSkipAccessibilityService : AccessibilityService() {
 
     /** 执行上滑手势，并在等待页面稳定后尝试点击「跳过」按钮 */
     private fun performSwipe(appLabel: String) {
-        if (!ConfigManager.isMasterEnabled(this)) return
+        if (!ConfigManager.isMasterEnabled(this)) {
+            LogCollector.add("${appTag(appLabel)}performSwipe: 总开关已关闭，取消执行")
+            return
+        }
 
         // 必须用物理屏幕分辨率：display.getSize() 在全面屏上返回的是应用窗口尺寸
         // （不含导航栏/刘海区域），会导致滑动坐标整体偏移、手势落空。
@@ -308,45 +297,70 @@ class AdSkipAccessibilityService : AccessibilityService() {
         val point = Point()
         @Suppress("DEPRECATION")
         wm.defaultDisplay.getRealSize(point)
+        LogCollector.add("${appTag(appLabel)}屏幕分辨率: ${point.x}x${point.y}，准备分发上滑手势")
 
         GestureHelper.performSwipeUp(this, point.x, point.y)
         swipeCount++
-        LogCollector.add("${appTag(appLabel)}执行第 $swipeCount 次上滑手势")
+        LogCollector.add("${appTag(appLabel)}👉 执行第 $swipeCount 次上滑手势 (dispatchGesture 已分发)")
 
         // 上滑后等待页面渲染稳定，再尝试点击「跳过」
         val waitMs = (ConfigManager.getWaitTimeSeconds(this) * 1000).toLong().coerceAtLeast(200L)
+        LogCollector.add("${appTag(appLabel)}上滑后等待 ${waitMs}ms 尝试点击「跳过」")
         handler.postDelayed({
-            if (!ConfigManager.isMasterEnabled(this@AdSkipAccessibilityService)) return@postDelayed
-            val currentRoot = rootInActiveWindow ?: return@postDelayed
+            if (!ConfigManager.isMasterEnabled(this@AdSkipAccessibilityService)) {
+                LogCollector.add("${appTag(appLabel)}点击跳过: 总开关已关闭，取消")
+                return@postDelayed
+            }
+            val currentRoot = rootInActiveWindow
+            if (currentRoot == null) {
+                LogCollector.add("${appTag(appLabel)}点击跳过: 无法获取当前窗口根节点")
+                return@postDelayed
+            }
             clickByKeyword(SKIP_KEYWORD, currentRoot, appLabel)
         }, waitMs)
     }
 
     /** 在节点树中查找文本包含关键词的可点击节点并执行点击（节点不可点击时向上找父节点） */
     private fun clickByKeyword(keyword: String, root: AccessibilityNodeInfo?, appLabel: String) {
-        if (root == null || !ConfigManager.isMasterEnabled(this)) return
-
-        val target = findClickableNode(root, keyword)
-        if (target == null) {
-            LogCollector.add("${appTag(appLabel)}未找到可点击的「$keyword」节点")
+        if (root == null || !ConfigManager.isMasterEnabled(this)) {
+            LogCollector.add("${appTag(appLabel)}clickByKeyword: 前置条件不满足 root=$root masterEnabled=${ConfigManager.isMasterEnabled(this)}")
             return
         }
+
+        val target = findClickableNode(root, keyword, appLabel)
+        if (target == null) {
+            LogCollector.add("${appTag(appLabel)}❌ 未找到可点击的「$keyword」节点 (向上查找 5 层父节点均不可点击)")
+            return
+        }
+        val bounds = android.graphics.Rect()
+        target.getBoundsInScreen(bounds)
+        val targetDesc = "id=${target.viewIdResourceName} text=${target.text} desc=${target.contentDescription} clickable=${target.isClickable} bounds=$bounds"
+        LogCollector.add("${appTag(appLabel)}🎯 找到目标节点: $targetDesc")
         if (target.performAction(AccessibilityNodeInfo.ACTION_CLICK)) {
-            LogCollector.add("${appTag(appLabel)}已点击「$keyword」")
+            LogCollector.add("${appTag(appLabel)}✅ 已点击「$keyword」")
         } else {
-            LogCollector.add("${appTag(appLabel)}「$keyword」节点点击失败")
+            LogCollector.add("${appTag(appLabel)}❌ 「$keyword」节点点击失败 (performAction 返回 false)")
         }
     }
 
-    private fun findClickableNode(root: AccessibilityNodeInfo, keyword: String): AccessibilityNodeInfo? {
-        val matched = findNodeByTextContains(root, keyword) ?: return null
+    private fun findClickableNode(root: AccessibilityNodeInfo, keyword: String, appLabel: String): AccessibilityNodeInfo? {
+        val matched = findNodeByTextContains(root, keyword)
+        if (matched == null) {
+            LogCollector.add("${appTag(appLabel)}findClickableNode: 节点树中未找到包含「$keyword」的节点")
+            return null
+        }
         var node: AccessibilityNodeInfo? = matched
         var depth = 0
         while (node != null && depth < 5) {
-            if (node.isClickable) return node
+            if (node.isClickable) {
+                LogCollector.add("${appTag(appLabel)}findClickableNode: 第 $depth 层父节点可点击，返回")
+                return node
+            }
+            LogCollector.add("${appTag(appLabel)}findClickableNode: 第 $depth 层父节点不可点击 clickable=${node.isClickable}，继续向上")
             node = node.parent
             depth++
         }
+        LogCollector.add("${appTag(appLabel)}findClickableNode: 向上 5 层均无可点击节点")
         return null
     }
 

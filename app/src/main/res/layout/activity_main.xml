@@ -67,15 +67,6 @@
 
             </LinearLayout>
 
-            <!-- ============ 跳过权限横幅（核心入口：状态+看广告） ============ -->
-            <com.example.dramaassist.ad_reward.ui.CountdownBanner
-                android:id="@+id/countdownBanner"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="12dp"
-                android:elevation="4dp" />
-
             <!-- ============ 卡片1：无障碍服务授权状态 ============ -->
             <LinearLayout
                 android:layout_width="match_parent"
@@ -713,24 +704,4 @@
 
         </LinearLayout>
     </ScrollView>
-
-    <!-- 右下角看广告入口悬浮按钮 -->
-    <TextView
-        android:id="@+id/fabAddApp"
-        android:layout_width="56dp"
-        android:layout_height="56dp"
-        android:layout_gravity="bottom|end"
-        android:layout_marginEnd="20dp"
-        android:layout_marginBottom="20dp"
-        android:background="@drawable/bg_fab"
-        android:contentDescription="@string/fab_watch_ad"
-        android:elevation="6dp"
-        android:gravity="center"
-        android:text="免"
-        android:textSize="20sp"
-        android:textStyle="bold"
-        android:textColor="@color/colorTextOnPrimary"
-        android:clickable="true"
-        android:focusable="true"
-        android:foreground="?attr/selectableItemBackgroundBorderless" />
 </FrameLayout>

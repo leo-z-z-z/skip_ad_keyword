@@ -26,7 +26,7 @@ object LogCollector {
 
     /**
      * 添加一条分段标题，用于标明「当前配置」等上下文切换。
-     * 例：[19:22:05.371] ════ 当前配置：抖音 ════
+     * 例：[19:22:05.371] ════ 当前配置：某应用 ════
      */
     @Synchronized
     fun addSection(title: String) {

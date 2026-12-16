@@ -106,7 +106,7 @@
     <string name="compliance_content">
 Công cụ này là trợ lý tự động hóa thao tác người dùng sử dụng Android AccessibilityService tiêu chuẩn.
 Không sửa đổi dữ liệu ứng dụng bên thứ ba hay can thiệp logic quảng cáo nền tảng; mọi dữ liệu ở local.
-Người dùng phải tuân thủ điều khoản dịch vụ của các nền tảng tương ứng (ví dụ: Hongguo Drama).
+Người dùng phải tuân thủ điều khoản dịch vụ của các ứng dụng/nền tảng mà họ sử dụng.
 Nhà phát triển không chịu trách nhiệm về khóa tài khoản, tranh chấp, hoặc thiệt hại do dùng công cụ này.
     </string>
 

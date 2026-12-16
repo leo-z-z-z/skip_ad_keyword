@@ -15,12 +15,6 @@
         app:showAsAction="never" />
 
     <item
-        android:id="@+id/action_rewards"
-        android:title="@string/rewards_center"
-        android:icon="@android:drawable/ic_menu_view"
-        app:showAsAction="never" />
-
-    <item
         android:id="@+id/action_about"
         android:title="@string/about"
         android:icon="@android:drawable/ic_menu_info_details"

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- 免按钮：圆角正方形 26x26dp，圆角 4dp -->
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <solid android:color="@color/colorPrimary" />
-    <corners android:radius="4dp" />
-    <size android:width="26dp" android:height="26dp" />
-</shape>

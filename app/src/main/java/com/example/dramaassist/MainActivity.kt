@@ -42,13 +42,6 @@ import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
-import com.example.dramaassist.ad_reward.AdRewardManager
-import com.example.dramaassist.ad_reward.AdConfig
-import com.example.dramaassist.ad_reward.ConsentManager
-import com.example.dramaassist.ad_reward.RewardState
-import com.example.dramaassist.ad_reward.ui.CountdownBanner
-import com.example.dramaassist.ad_reward.ui.PrivacyConsentDialog
-import com.example.dramaassist.ad_reward.ui.RewardAdDialog
 
 /**
  * 工具主界面（以「管理多个 App → 为每个 App 配两类广告场景」为中心）
@@ -83,7 +76,6 @@ class MainActivity : AppCompatActivity() {
     private lateinit var tvNoAppsHint: TextView
     private lateinit var containerAppTabs: FlowLayout
     private lateinit var tvSelectedPackage: TextView
-    private lateinit var fabAddApp: TextView
     private lateinit var btnAddTargetApp: ImageButton
 
     // 规则区
@@ -109,12 +101,6 @@ class MainActivity : AppCompatActivity() {
     private val installedApps = mutableListOf<AppItem>()
     private var currentPackage = ""
 
-    /** 广告奖励管理器 */
-    private lateinit var adRewardManager: AdRewardManager
-
-    /** 倒计时横幅 */
-    private lateinit var countdownBanner: CountdownBanner
-
     /** 抑制控件监听，避免程序化填充时误触发保存 */
     private var suppressSceneWatchers = false
 
@@ -138,40 +124,6 @@ class MainActivity : AppCompatActivity() {
         setupButtons()
         setupTouchToClearFocus()
         setupEdgeToEdgeInsets()
-
-        // 初始化广告奖励管理器
-        val config = AdConfig.DEFAULT
-        adRewardManager = AdRewardManager.init(this, config)
-
-        // 每日重置检查（自然日 00:00 重置观看次数）
-        checkDailyReset()
-
-        // 隐私协议授权流程（必须同意才初始化广告 SDK）
-        PrivacyConsentDialog.showIfNeeded(this) { consented ->
-            if (consented) {
-                adRewardManager.initialize { ready ->
-                    if (ready) {
-                        LogCollector.add("[MainActivity] 广告 SDK 初始化完成")
-                    } else {
-                        LogCollector.add("[MainActivity] 广告 SDK 初始化失败，功能受限")
-                    }
-                }
-            } else {
-                LogCollector.add("[MainActivity] 用户拒绝隐私协议，广告功能禁用")
-            }
-        }
-
-        // 绑定两个规则开关与广告奖励状态（锁定态点击→看广告解锁）
-        bindAdSkipSwitches()
-
-        // 绑定倒计时横幅
-        countdownBanner.bind(adRewardManager) {
-            RewardAdDialog.show(this) { success ->
-                if (success) {
-                    Toast.makeText(this, R.string.reward_ad_success, Toast.LENGTH_SHORT).show()
-                }
-            }
-        }
 
         // 恢复上次选中的 App（若仍在管理列表中）
         val saved = ConfigManager.getSelectedPackage(this)
@@ -217,7 +169,6 @@ class MainActivity : AppCompatActivity() {
         tvNoAppsHint = findViewById(R.id.tvNoAppsHint)
         containerAppTabs = findViewById(R.id.containerAppTabs)
         tvSelectedPackage = findViewById(R.id.tvSelectedPackage)
-        fabAddApp = findViewById(R.id.fabAddApp)
         cardRules = findViewById(R.id.cardRules)
         tvRulesDisabledHint = findViewById(R.id.tvRulesDisabledHint)
         tvNoAppHint = findViewById(R.id.tvNoAppHint)
@@ -236,8 +187,6 @@ class MainActivity : AppCompatActivity() {
         tvRetryDelayUnit = findViewById(R.id.tvRetryDelayUnit)
         tvRetryHelper = findViewById(R.id.tvRetryHelper)
 
-        // 广告奖励倒计时横幅
-        countdownBanner = findViewById(R.id.countdownBanner)
         // 目标应用卡片右上角新增按钮
         btnAddTargetApp = findViewById(R.id.btnAddTargetApp)
     }
@@ -283,13 +232,6 @@ class MainActivity : AppCompatActivity() {
             )
         }
         btnLanguage.setOnClickListener { showLanguageSelector() }
-        fabAddApp.setOnClickListener {
-            RewardAdDialog.show(this@MainActivity) { success ->
-                if (success) {
-                    Toast.makeText(this@MainActivity, R.string.reward_ad_success, Toast.LENGTH_SHORT).show()
-                }
-            }
-        }
         btnAddTargetApp.setOnClickListener { showAddAppDialog() }
     }
 
@@ -340,71 +282,6 @@ class MainActivity : AppCompatActivity() {
                 y >= loc[1] && y <= loc[1] + view.height
     }
 
-    /** 每日重置检查：自然日 00:00 重置观看广告次数 */
-    private fun checkDailyReset() {
-        val prefs = getSharedPreferences("ad_reward_prefs", MODE_PRIVATE)
-        val lastResetDate = prefs.getString("last_reset_date", "")
-        val today = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.getDefault()).format(java.util.Date())
-
-        if (lastResetDate != today) {
-            // 新的一天，重置观看计数
-            adRewardManager.resetAdWatchCount()
-            prefs.edit().putString("last_reset_date", today).apply()
-            LogCollector.add("[MainActivity] 新的一天，重置广告观看计数")
-        }
-    }
-
-    /** 绑定两个规则开关（提示型、倒计时）与广告奖励状态
-     * 锁定态：开关置灰 OFF、不可拨动、点击→拉起广告
-     * 解锁态：开关可用、保持用户设置
-     * 综合判断：switch.isEnabled = accessibilityEnabled && !adRewardLocked */
-    private fun bindAdSkipSwitches() {
-        val switches = listOf(swInstantEnabled, swCountdownEnabled)
-
-        // 统一更新开关可用性的辅助函数
-        fun updateSwitchesEnabled() {
-            val accessibilityEnabled = PermissionGuideHelper.isAccessibilityEnabled(this@MainActivity)
-            val adRewardLocked = adRewardManager.isLockedState()
-            val enabled = accessibilityEnabled && !adRewardLocked
-            switches.forEach { sw ->
-                sw.isEnabled = enabled
-                if (!enabled) sw.isChecked = false
-            }
-        }
-
-        // 广告奖励状态变化监听
-        adRewardManager.registerStateListener(object : AdRewardManager.OnStateChangeListener {
-            override fun onStateChanged(state: RewardState) {
-                runOnUiThread {
-                    updateSwitchesEnabled()
-                }
-            }
-        })
-
-        // 点击拦截：锁定态点击 → 看广告解锁
-        switches.forEach { sw ->
-            sw.setOnClickListener { view ->
-                if (!sw.isEnabled) { // 锁定态（无障碍未开 或 广告奖励锁定）
-                    view.performHapticFeedback(android.view.HapticFeedbackConstants.VIRTUAL_KEY)
-                    adRewardManager.tryUnlockByAd(this@MainActivity) { success ->
-                        runOnUiThread {
-                            if (success) {
-                                Toast.makeText(this@MainActivity, "广告观看成功，已解锁免费使用", Toast.LENGTH_SHORT).show()
-                            } else {
-                                Toast.makeText(this@MainActivity, "广告加载失败，已获取 1 小时临时使用", Toast.LENGTH_SHORT).show()
-                            }
-                        }
-                    }
-                }
-                // 解锁态不拦截，走默认 OnCheckedChangeListener 保存配置
-            }
-        }
-
-        // 初始化一次
-        updateSwitchesEnabled()
-    }
-
-    /** 更新右上角「免广告」标签：仅显示"免广告"，红点指示可看广告 */
     /** 渲染已管理 App 的标签栏（FlowLayout 芯片流式布局） */
     private fun renderTabs() {
         containerAppTabs.removeAllViews()
@@ -714,9 +591,9 @@ class MainActivity : AppCompatActivity() {
     /** 把两张卡片的内容保存到当前选中 App */
     private fun saveScenesForCurrentPackage() {
         if (currentPackage.isBlank() || suppressSceneWatchers) return
-        // 无障碍未开时 Switch 只是视觉关闭，禁止保存，避免覆盖用户已配好的真实规则
-        if (!PermissionGuideHelper.isAccessibilityEnabled(this)) return
-
+        // 修复：始终保存配置（关键词、开关状态等），不再因无障碍未开而拒绝写入。
+        // 无障碍未开时仅在 applyAccessState() 里把 Switch 视觉置灰、总开关关闭，
+        // 但配置必须持久化，否则用户「先配规则、后开无障碍」会导致规则丢失。
         val waitSeconds = etWaitSeconds.text.toString().toFloatOrNull()
             ?.coerceIn(0.1f, 60f) ?: AdScene.DEFAULT_WAIT_SECONDS
 
@@ -846,18 +723,16 @@ class MainActivity : AppCompatActivity() {
         }
         suppressSceneWatchers = false
 
-        // 两个规则开关：综合判断 accessibilityEnabled && !adRewardLocked
+        // 两个规则开关：仅受无障碍授权状态控制
         updateAdSkipSwitchesEnabled()
 
         // 总开关：无障碍开启且已选中 App 才打开，确保授权前服务绝不动作
         ConfigManager.setMasterEnabled(this, enabled && currentPackage.isNotBlank())
     }
 
-    /** 更新两个规则开关的 enabled 状态（综合无障碍 + 广告奖励） */
+    /** 更新两个规则开关的 enabled 状态（仅受无障碍授权状态控制） */
     private fun updateAdSkipSwitchesEnabled() {
-        val accessibilityEnabled = PermissionGuideHelper.isAccessibilityEnabled(this)
-        val adRewardLocked = adRewardManager.isLockedState()
-        val switchesEnabled = accessibilityEnabled && !adRewardLocked
+        val switchesEnabled = PermissionGuideHelper.isAccessibilityEnabled(this)
         listOf(swInstantEnabled, swCountdownEnabled).forEach { sw ->
             sw.isEnabled = switchesEnabled
             if (!switchesEnabled) sw.isChecked = false
@@ -1011,10 +886,10 @@ class MainActivity : AppCompatActivity() {
     private fun checkAppUpdateSilent() {
         // 延迟 5 秒检查，避免影响启动速度
         findViewById<View>(android.R.id.content).postDelayed({
-            com.example.dramaassist.ad_reward.AppUpdateChecker.checkSilent(this, "OWNER/REPO") { updateInfo ->
+            AppUpdateChecker.checkSilent(this, "OWNER/REPO") { updateInfo ->
                 updateInfo?.let { info ->
                     runOnUiThread {
-                        com.example.dramaassist.ad_reward.AppUpdateChecker.showUpdateDialog(this, info)
+                        AppUpdateChecker.showUpdateDialog(this, info)
                     }
                 }
             }
@@ -1030,19 +905,16 @@ class MainActivity : AppCompatActivity() {
         return when (item.itemId) {
             R.id.action_settings -> { showSettingsDialog(); true }
             R.id.action_privacy -> { showPrivacySettingsDialog(); true }
-            R.id.action_rewards -> { showRewardsCenterDialog(); true }
             R.id.action_about -> { showAboutDialog(); true }
             else -> super.onOptionsItemSelected(item)
         }
     }
 
-    /** 设置弹窗（常规/隐私/通知/广告奖励四个标签） */
+    /** 设置弹窗（常规/隐私 两个标签） */
     private fun showSettingsDialog() {
         val tabs = arrayOf(
             getString(R.string.settings_general),
-            getString(R.string.settings_privacy),
-            getString(R.string.settings_notifications),
-            getString(R.string.settings_ads)
+            getString(R.string.settings_privacy)
         )
         val tabViews = tabs.map { title ->
             LayoutInflater.from(this).inflate(R.layout.item_settings_tab, null).apply {
@@ -1056,9 +928,7 @@ class MainActivity : AppCompatActivity() {
 
         val contentViews = listOf(
             createGeneralSettingsContent(),
-            createPrivacySettingsContent(contentContainer),
-            createNotificationSettingsContent(),
-            createAdsRewardSettingsContent()
+            createPrivacySettingsContent(contentContainer)
         )
 
         tabViews.forEachIndexed { index, tabView ->
@@ -1093,37 +963,9 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /** 隐私设置内容 */
+    /** 隐私设置内容（仅展示协议文档链接，不涉及广告授权） */
     private fun createPrivacySettingsContent(contentContainer: ViewGroup? = null): View {
-        val consentInfo = ConsentManager.getConsentInfo(this)
         return LayoutInflater.from(this).inflate(R.layout.content_privacy_settings, null).apply {
-            val statusText = if (consentInfo.consented) {
-                getString(R.string.privacy_consent_status_agreed, consentInfo.version)
-            } else {
-                getString(R.string.privacy_consent_status_declined)
-            }
-            findViewById<TextView>(R.id.tvConsentStatus).text = statusText
-
-            val btnRevoke = findViewById<Button>(R.id.btnRevokeConsent)
-            btnRevoke.isEnabled = consentInfo.consented
-            btnRevoke.alpha = if (consentInfo.consented) 1f else 0.5f
-            btnRevoke.setOnClickListener {
-                AlertDialog.Builder(this@MainActivity)
-                    .setTitle(R.string.privacy_revoke_consent)
-                    .setMessage(R.string.privacy_revoke_confirm)
-                    .setNegativeButton(R.string.cancel, null)
-                    .setPositiveButton(R.string.delete) { _, _ ->
-                        ConsentManager.resetConsent(this@MainActivity)
-                        Toast.makeText(this@MainActivity, R.string.privacy_consent_revoked, Toast.LENGTH_SHORT).show()
-                        // 重新渲染
-                        contentContainer?.let { container ->
-                            container.removeAllViews()
-                            container.addView(createPrivacySettingsContent(container))
-                        }
-                    }
-                    .show()
-            }
-
             findViewById<TextView>(R.id.tvPrivacyPolicy).setOnClickListener {
                 openUrl(getString(R.string.url_privacy_policy))
             }
@@ -1133,180 +975,15 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /** 通知设置内容 */
-    private fun createNotificationSettingsContent(): View {
-        val prefs = getSharedPreferences("notification_prefs", MODE_PRIVATE)
-        return LayoutInflater.from(this).inflate(R.layout.content_notification_settings, null).apply {
-            val swExpiring = findViewById<SwitchCompat>(R.id.swNotifyExpiring)
-            val swAdReady = findViewById<SwitchCompat>(R.id.swNotifyAdReady)
-
-            swExpiring.isChecked = prefs.getBoolean("notify_expiring", true)
-            swAdReady.isChecked = prefs.getBoolean("notify_ad_ready", false)
-
-            swExpiring.setOnCheckedChangeListener { _, isChecked ->
-                prefs.edit().putBoolean("notify_expiring", isChecked).apply()
-            }
-            swAdReady.setOnCheckedChangeListener { _, isChecked ->
-                prefs.edit().putBoolean("notify_ad_ready", isChecked).apply()
-            }
-        }
-    }
-
-    /** 广告奖励设置内容 */
-    private fun createAdsRewardSettingsContent(): View {
-        return LayoutInflater.from(this).inflate(R.layout.content_ads_reward_settings, null).apply {
-            // 广告状态显示
-            val state = adRewardManager.state
-            val statusText = when (state) {
-                is com.example.dramaassist.ad_reward.RewardState.Unlocked -> getString(R.string.ads_status_ready)
-                is com.example.dramaassist.ad_reward.RewardState.Loading -> getString(R.string.ads_status_loading)
-                is com.example.dramaassist.ad_reward.RewardState.TempPass -> getString(R.string.ads_status_temp_pass)
-                is com.example.dramaassist.ad_reward.RewardState.Unavailable -> getString(R.string.ads_status_unavailable)
-                else -> getString(R.string.ads_status_unavailable)
-            }
-            findViewById<TextView>(R.id.tvAdStatus).text = statusText
-
-            // 手动加载广告按钮
-            findViewById<Button>(R.id.btnLoadAd).setOnClickListener {
-                adRewardManager.loadAdManually { success ->
-                    runOnUiThread {
-                        Toast.makeText(this@MainActivity,
-                            if (success) "广告加载成功" else "广告加载失败",
-                            Toast.LENGTH_SHORT).show()
-                    }
-                }
-            }
-
-            // 查看奖励中心
-            findViewById<Button>(R.id.btnOpenRewards).setOnClickListener {
-                showRewardsCenterDialog()
-            }
-        }
-    }
-
-    /** 隐私设置单独弹窗（菜单直接入口） */
+    /** 隐私设置单独弹窗（菜单直接入口，仅展示协议文档链接） */
     private fun showPrivacySettingsDialog() {
-        val consentInfo = ConsentManager.getConsentInfo(this)
         val view = LayoutInflater.from(this).inflate(R.layout.dialog_privacy_settings, null)
-        val statusText = if (consentInfo.consented) {
-            getString(R.string.privacy_consent_status_agreed, consentInfo.version)
-        } else {
-            getString(R.string.privacy_consent_status_declined)
-        }
-        view.findViewById<TextView>(R.id.tvConsentStatus).text = statusText
-
-        val btnRevoke = view.findViewById<Button>(R.id.btnRevokeConsent)
-        btnRevoke.isEnabled = consentInfo.consented
-        btnRevoke.alpha = if (consentInfo.consented) 1f else 0.5f
-        btnRevoke.setOnClickListener {
-            AlertDialog.Builder(this)
-                .setTitle(R.string.privacy_revoke_consent)
-                .setMessage(R.string.privacy_revoke_confirm)
-                .setNegativeButton(R.string.cancel, null)
-                .setPositiveButton(R.string.delete) { _, _ ->
-                    ConsentManager.resetConsent(this)
-                    Toast.makeText(this, R.string.privacy_consent_revoked, Toast.LENGTH_SHORT).show()
-                }
-                .show()
-        }
 
         view.findViewById<TextView>(R.id.tvPrivacyPolicy).setOnClickListener { openUrl(getString(R.string.url_privacy_policy)) }
         view.findViewById<TextView>(R.id.tvUserAgreement).setOnClickListener { openUrl(getString(R.string.url_user_agreement)) }
 
         AlertDialog.Builder(this)
             .setTitle(R.string.privacy_settings)
-            .setView(view)
-            .setNegativeButton(R.string.cancel, null)
-            .show()
-    }
-
-    /** 广告奖励进度弹窗（简化版：看1个广告=12h，看2个广告=24h） */
-    private fun showRewardsCenterDialog() {
-        val watchCount = adRewardManager.getAdWatchCount()
-        val state = adRewardManager.state
-
-        val view = LayoutInflater.from(this).inflate(R.layout.dialog_ad_reward_simple, null)
-
-        // 进度显示
-        val progressText = when (watchCount) {
-            0 -> "第 1 个广告：解锁 12 小时"
-            1 -> "第 2 个广告：再解锁 12 小时（共 24 小时）"
-            else -> "已达上限（24 小时），过期后可继续"
-        }
-        view.findViewById<TextView>(R.id.tvProgress).text = progressText
-
-        // 进度条
-        val progressBar = view.findViewById<android.widget.ProgressBar>(R.id.progressBar)
-        progressBar.progress = watchCount * 50 // 0, 50, 100
-
-        // 当前状态
-        val statusText = when (state) {
-            is RewardState.Unlocked -> {
-                val hours = state.remainingMs / (1000 * 60 * 60)
-                val mins = (state.remainingMs % (1000 * 60 * 60)) / (1000 * 60)
-                "已解锁：剩余 ${hours}h ${mins}m"
-            }
-            is RewardState.TempPass -> {
-                val hours = state.remainingMs / (1000 * 60 * 60)
-                val mins = (state.remainingMs % (1000 * 60 * 60)) / (1000 * 60)
-                "临时通行：剩余 ${hours}h ${mins}m"
-            }
-            is RewardState.Locked -> "需观看广告解锁"
-            is RewardState.Loading -> "广告加载中..."
-            is RewardState.Unavailable -> "广告暂不可用"
-            else -> "未知状态"
-        }
-        view.findViewById<TextView>(R.id.tvStatus).text = statusText
-
-        // 观看广告按钮
-        val btnWatchAd = view.findViewById<Button>(R.id.btnWatchAd)
-        val canWatchMore = watchCount < 2 && !(state is RewardState.Unlocked || state is RewardState.TempPass)
-        btnWatchAd.isEnabled = canWatchMore
-        btnWatchAd.alpha = if (canWatchMore) 1f else 0.5f
-        btnWatchAd.text = if (watchCount >= 2) "已达上限（过期后可继续）" else "观看广告 (${watchCount + 1}/2)"
-
-        btnWatchAd.setOnClickListener {
-            if (!canWatchMore) return@setOnClickListener
-            RewardAdDialog.show(this) { success ->
-                if (success) {
-                    val newCount = adRewardManager.getAdWatchCount()
-                    val newState = adRewardManager.state
-                    val newStatusText = when (newState) {
-                        is RewardState.Unlocked -> {
-                            val hours = newState.remainingMs / (1000 * 60 * 60)
-                            val mins = (newState.remainingMs % (1000 * 60 * 60)) / (1000 * 60)
-                            "已解锁：剩余 ${hours}h ${mins}m"
-                        }
-                        is RewardState.TempPass -> {
-                            val hours = newState.remainingMs / (1000 * 60 * 60)
-                            val mins = (newState.remainingMs % (1000 * 60 * 60)) / (1000 * 60)
-                            "临时通行：剩余 ${hours}h ${mins}m"
-                        }
-                        else -> statusText
-                    }
-                    runOnUiThread {
-                        view.findViewById<TextView>(R.id.tvStatus).text = newStatusText
-                        val newProgressText = when (newCount) {
-                            0 -> "第 1 个广告：解锁 12 小时"
-                            1 -> "第 2 个广告：再解锁 12 小时（共 24 小时）"
-                            else -> "已达上限（24 小时），过期后可继续"
-                        }
-                        view.findViewById<TextView>(R.id.tvProgress).text = newProgressText
-                        progressBar.progress = newCount * 50
-                        btnWatchAd.isEnabled = newCount < 2 && !(newState is RewardState.Unlocked || newState is RewardState.TempPass)
-                        btnWatchAd.alpha = if (newCount < 2 && !(newState is RewardState.Unlocked || newState is RewardState.TempPass)) 1f else 0.5f
-                        btnWatchAd.text = if (newCount >= 2) "已达上限（过期后可继续）" else "观看广告 (${newCount + 1}/2)"
-                        Toast.makeText(this@MainActivity,
-                            if (newCount == 1) "第 1 个广告观看成功！已解锁 12 小时"
-                            else "第 2 个广告观看成功！累计解锁 24 小时",
-                            Toast.LENGTH_SHORT).show()
-                    }
-                }
-            }
-        }
-
-        AlertDialog.Builder(this)
-            .setTitle("广告奖励")
             .setView(view)
             .setNegativeButton(R.string.cancel, null)
             .show()
@@ -1336,10 +1013,5 @@ class MainActivity : AppCompatActivity() {
         val intent = Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url))
         intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         try { startActivity(intent) } catch (e: Exception) { Toast.makeText(this, "无法打开链接", Toast.LENGTH_SHORT).show() }
-    }
-
-    override fun onDestroy() {
-        super.onDestroy()
-        countdownBanner.unbind()
     }
 }
